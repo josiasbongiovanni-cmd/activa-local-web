@@ -246,6 +246,9 @@ function indexPage(businesses) {
   .box ul { margin: 0 0 4px; padding-left: 18px; } .box li { margin-bottom: 6px; }
   .price { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
   .price b { white-space: nowrap; }
+  .plans { margin-top: 28px; }
+  .plans .big { font-size: 40px; font-weight: 800; color: var(--sun); margin: 4px 0 10px; line-height: 1.1; } .plans .big small { font-size: 15px; color: #C3C7DA; font-weight: 600; }
+  .dark .price { border-color: #2A3160; }
   .dark { background: var(--navy); color: #fff; }
   .dark .lead, .dark .steps span { color: #C3C7DA; }
   .dark .box { background: #151B3D; border-color: #2A3160; }
@@ -352,6 +355,22 @@ function indexPage(businesses) {
       <li>Cadetes de la ciudad para tus envíos</li>
     </ul>
   </div>
+</div>
+<div class="wrap two plans" id="precios">
+  <div class="box">
+    <h3>Plan mensual</h3>
+    <p class="big">$20.000 <small>por mes</small></p>
+    <p>Los primeros 30 días son gratis. No hay débito automático: si no pagás el mes, no se renueva y tus datos quedan guardados.</p>
+    <p>En Android se paga con Mercado Pago desde la app. En iPhone, se coordina por WhatsApp.</p>
+  </div>
+  <div class="box">
+    <h3>Boosts: tu oferta del día</h3>
+    <p>Un Boost pone un producto tuyo como <strong>oferta del día</strong> en la pantalla principal de la app durante 24 horas.</p>
+    <div class="price"><span>1 Boost</span><b>$1.500</b></div>
+    <div class="price"><span>5 Boosts</span><b>$6.500</b></div>
+    <div class="price"><span>10 Boosts</span><b>$12.000</b></div>
+    <p>Arrancás con <strong>10 Boosts de regalo</strong>. Son opcionales y se compran aparte del plan.</p>
+  </div>
 </div></section>
 
 <section id="cadetes"><div class="wrap">
@@ -372,6 +391,8 @@ function indexPage(businesses) {
 <section style="padding-top:0"><div class="wrap">
   <h2>Preguntas frecuentes</h2>
   ${faq('¿Cuánto cuesta la app?', 'Descargarla y usarla como vecino es gratis. Pagás solo lo que comprás y el envío si lo pedís.')}
+  ${faq('¿Cuánto cuesta para un comercio?', 'Los primeros 30 días son gratis y después el plan sale $20.000 por mes.')}
+  ${faq('¿Qué es un Boost?', 'Es un crédito para publicar un producto como oferta del día, en la pantalla principal, durante 24 horas. Sale $1.500, o menos comprando de a 5 o de a 10.')}
   ${faq('¿Dónde funciona?', 'En la app podés elegir tu ciudad y ver sus comercios.')}
   ${faq('¿Cómo sé que el cadete es el correcto?', 'Cada pedido con envío tiene un número y un código de retiro.')}
   ${faq('¿Me pueden pedir la contraseña?', 'No. Nunca te vamos a pedir tu contraseña ni códigos por WhatsApp.')}
