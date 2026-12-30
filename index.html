@@ -77,6 +77,9 @@
   .nofee { font-size: clamp(30px, 4.4vw, 46px); font-weight: 800; line-height: 1.1; margin: 6px 0 16px; letter-spacing: -.01em; }
   .nofee span { color: var(--sun); }
   .plans .perday { font-weight: 700; color: #fff; margin-top: 0; }
+  .ride { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 8px; padding: 0; max-width: 760px; }
+  .ride li { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 18px 10px; text-align: center; }
+  .ride span { display: block; font-size: 52px; line-height: 1.2; } .ride strong { display: block; font-size: 15px; } .ride small { display: block; font-size: 13px; color: var(--muted); }
   .dark { background: var(--navy); color: #fff; }
   .dark .lead, .dark .steps span { color: #C3C7DA; }
   .dark .box { background: #151B3D; border-color: #2A3160; }
@@ -206,8 +209,13 @@
 </div></section>
 
 <section id="cadetes"><div class="wrap">
-  <h2>¿Querés repartir?</h2>
+  <h2>🛵📦 ¿Querés repartir?</h2>
   <p class="lead">Registrate como cadete desde la app. Trabajás de forma independiente, en moto o en auto, y el envío te lo paga el cliente directo.</p>
+  <ol class="ride">
+    <li><span aria-hidden="true">📦</span><strong>Retirás el paquete</strong><small>en el comercio</small></li>
+    <li><span aria-hidden="true">🛵</span><strong>Lo llevás</strong><small>en moto o en auto 🚗</small></li>
+    <li><span aria-hidden="true">💵</span><strong>Cobrás el envío</strong><small>directo del cliente</small></li>
+  </ol>
   <a class="btn" href="https://wa.me/5493417381220?text=Hola%2C%20quiero%20ser%20cadete%20de%20Activa%20Local.">Consultar por WhatsApp</a>
 </div></section>
 
