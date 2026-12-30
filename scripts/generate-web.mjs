@@ -86,6 +86,13 @@ function page({ title, description, bodyHtml }) {
   .price { font-weight: 600; color: var(--muted); }
   .footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 24px; }
   .footer a { color: var(--brand); font-weight: 600; }
+  .back { display: inline-block; font-size: 14px; font-weight: 600; color: var(--brand); margin-bottom: 12px; }
+  .catalog { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .item { display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; line-height: 1.35; overflow-wrap: anywhere; }
+  .item img, .item .noimg { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; background: var(--line); }
+  .item .noimg { display: flex; align-items: center; justify-content: center; font-size: 40px; }
+  .tag { align-self: flex-start; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--line); color: var(--muted); }
+  .tag.sale { background: #FFE7DA; color: #B84B1A; }
 </style>
 </head>
 <body>
@@ -101,19 +108,27 @@ function businessPage(biz, products) {
   const whatsapp = biz.phone
     ? `<a class="btn btn-green" href="${waLink(biz.phone, `Hola, te escribo desde tu página de Activa Local.`)}">Escribir por WhatsApp</a>`
     : '';
+  const card = (p) => {
+    const photo = p.image_url || p.images?.[0];
+    const onSale = p.offer && (!p.offer_until || new Date(p.offer_until) > new Date());
+    return `<div class="item" id="p-${esc(p.id)}">
+      ${photo ? `<a href="${esc(photo)}"><img src="${esc(photo)}" alt="${esc(p.name)}" loading="lazy" /></a>` : `<div class="noimg">${esc(p.emoji ?? '🛍️')}</div>`}
+      <span class="name">${esc(p.name)}</span>
+      <span class="price">${p.price > 0 ? formatARS(p.price) : 'Consultar'}</span>
+      ${p.in_stock === false ? '<span class="tag">Sin stock</span>' : onSale ? `<span class="tag sale">Oferta${p.discount ? ` ${esc(p.discount)}` : ''}</span>` : ''}
+    </div>`;
+  };
   const productsHtml = products.length
-    ? `<div class="card"><strong>Catálogo</strong>${products
-        .slice(0, 12)
-        .map((p) => `<div class="product" id="p-${esc(p.id)}"><span>${esc(p.name)}</span><span class="price">${p.price > 0 ? formatARS(p.price) : 'Consultar'}</span></div>`)
-        .join('')}</div>`
+    ? `<div class="card"><strong>Catálogo</strong><div class="catalog">${products.map(card).join('')}</div></div>`
     : '';
   const body = `
+<a class="back" href="../../">← Activa Local</a>
 <div class="card">
   <div class="header">
     ${biz.logo_url ? `<img class="logo" src="${esc(biz.logo_url)}" alt="${esc(biz.name)}" />` : `<div class="logo" style="display:flex;align-items:center;justify-content:center;font-size:28px;">${esc(biz.emoji ?? '🏪')}</div>`}
     <div>
       <h1>${esc(biz.name)}</h1>
-      <div class="cat">${esc(biz.cat)} · ${esc(biz.city)}</div>
+      <div class="cat">${esc(biz.cat)}</div>
     </div>
   </div>
   ${biz.description ? `<p class="desc">${esc(biz.description)}</p>` : ''}
@@ -123,37 +138,284 @@ function businessPage(biz, products) {
 ${productsHtml}
 ${whatsapp}
 <a class="btn btn-brand" href="activavgg://cliente/negocio/${biz.id}">Ver en la app Activa Local</a>
+<a class="btn btn-outline" href="${IOS_URL}">¿No la tenés? Descargar para iPhone</a>
+<a class="btn btn-outline" href="${ANDROID_URL}">Descargar para Android</a>
 `;
-  return page({ title: `${biz.name} · Activa Local`, description: biz.description || `${biz.name} en ${biz.city} — Activa Local`, bodyHtml: body });
+  return page({ title: `${biz.name} · Activa Local`, description: biz.description || `${biz.name} en Activa Local`, bodyHtml: body });
+}
+
+// ---- Página principal (index.html) ---------------------------------------------------------------
+// Se regenera cada hora junto con las páginas de negocios. Las imágenes están en /assets del repo de la web.
+const WEB_URL = 'https://josiasbongiovanni-cmd.github.io/activa-local-web/';
+const IOS_URL = 'https://apps.apple.com/ar/app/id6818667181';
+const ANDROID_URL = 'https://play.google.com/store/apps/details?id=com.activalocal.app';
+
+function storeButtons() {
+  return `<div class="stores">
+    <a class="store ios" href="${IOS_URL}"><small>Para iPhone</small><b>Descargar en App Store</b></a>
+    <a class="store android" href="${ANDROID_URL}"><small>Para Android</small><b>Descargar en Google Play</b></a>
+  </div>`;
+}
+
+function qrCodes() {
+  return `<div class="qrs">
+    <figure><img src="assets/qr-iphone.png" alt="Código QR para descargar en iPhone" /><figcaption>iPhone</figcaption></figure>
+    <figure><img src="assets/qr-android.png" alt="Código QR para descargar en Android" /><figcaption>Android</figcaption></figure>
+  </div>`;
 }
 
 function indexPage(businesses) {
-  const byCity = new Map();
-  for (const b of businesses) {
-    if (!byCity.has(b.city)) byCity.set(b.city, []);
-    byCity.get(b.city).push(b);
-  }
-  const sections = [...byCity.entries()]
-    .map(
-      ([city, list]) => `
-<div class="card">
-  <strong>${esc(city)}</strong>
-  ${list
-    .sort((a, b) => a.name.localeCompare(b.name))
-    .map((b) => `<div class="product"><a href="negocio/${b.id}/">${esc(b.name)}</a><span class="price">${esc(b.cat)}</span></div>`)
-    .join('')}
-</div>`
-    )
+  const waHelp = (text) => esc(waLink('5493417381220', text));
+  const cats = [...new Set(businesses.map((b) => b.cat).filter(Boolean))].sort((a, b) => a.localeCompare(b));
+  const cards = [...businesses]
+    .sort((a, b) => Number(!a.logo_url) - Number(!b.logo_url) || a.name.localeCompare(b.name))
+    .map((b) => `<a class="biz" href="negocio/${b.id}/" data-cat="${esc(b.cat)}" data-text="${esc(`${b.name} ${b.cat} ${b.description ?? ''}`)}">
+      ${b.logo_url ? `<img src="${esc(b.logo_url)}" alt="" loading="lazy" />` : `<span class="emoji">${esc(b.emoji ?? '🏪')}</span>`}
+      <span><strong>${esc(b.name)}</strong><em>${esc(b.cat)}</em></span>
+    </a>`)
     .join('');
-  const body = `
-<div class="card">
-  <h1>Activa Local</h1>
-  <p class="desc">Negocios y servicios de tu ciudad, todos en un solo lugar.</p>
-  <a class="btn btn-outline" href="activavgg://">Abrir la app</a>
-</div>
-${sections}
-`;
-  return page({ title: 'Activa Local — Negocios de tu ciudad', description: 'Directorio de negocios locales de Activa Local.', bodyHtml: body });
+  const feature = (img, title, text) => `<article class="feature"><img src="assets/${img}.jpg" alt="Pantalla de la app: ${title}" loading="lazy" width="600" /><h3>${title}</h3><p>${text}</p></article>`;
+  const steps = (list) => `<ol class="steps">${list.map(([t, d]) => `<li><strong>${t}</strong><span>${d}</span></li>`).join('')}</ol>`;
+  const faq = (q, a) => `<details><summary>${q}</summary><p>${a}</p></details>`;
+  const description = 'Activa Local, la App de tu ciudad: comercios, ofertas, pedidos y envíos. Descargala gratis en iPhone y Android.';
+
+  return `<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Activa Local — La App de tu ciudad</title>
+<meta name="description" content="${description}" />
+<meta name="apple-itunes-app" content="app-id=6818667181" />
+<meta name="theme-color" content="#F26A1B" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Activa Local — La App de tu ciudad" />
+<meta property="og:description" content="${description}" />
+<meta property="og:url" content="${WEB_URL}" />
+<meta property="og:image" content="${WEB_URL}assets/compartir.jpg" />
+<link rel="icon" href="assets/icon.png" />
+<link rel="apple-touch-icon" href="assets/icon.png" />
+<style>
+  :root { --orange: #F26A1B; --violet: #7C4CD6; --blue: #1F52E0; --navy: #0B102A; --ink: #171A24; --muted: #5F6577; --bg: #F6F5F2; --line: #E6E4EC; --sun: #FFCD3C; --grad: linear-gradient(135deg, #F26A1B, #7C4CD6 55%, #1F52E0); }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height: 1.55; }
+  img { max-width: 100%; }
+  a { color: inherit; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  nav { position: sticky; top: 0; z-index: 5; background: rgba(11,16,42,.95); color: #fff; }
+  nav .wrap { display: flex; align-items: center; gap: 18px; height: 62px; font-size: 14px; }
+  nav .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 17px; text-decoration: none; margin-right: auto; white-space: nowrap; }
+  nav .brand img { width: 34px; height: 34px; border-radius: 9px; }
+  nav a.l { text-decoration: none; opacity: .85; }
+  nav a.cta { background: var(--orange); padding: 8px 16px; border-radius: 999px; font-weight: 700; text-decoration: none; }
+  @media (max-width: 760px) { nav a.l { display: none; } }
+  header { background: var(--grad); color: #fff; overflow: hidden; }
+  header .wrap { display: grid; grid-template-columns: 1.25fr .75fr; gap: 32px; align-items: end; }
+  header .txt { padding: 64px 0; align-self: center; }
+  .city { display: inline-block; background: #fff; color: var(--navy); font-weight: 800; font-size: 13px; padding: 6px 14px; border-radius: 999px; }
+  h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.05; margin: 18px 0 14px; letter-spacing: -.02em; text-wrap: balance; }
+  h1 span { color: var(--sun); }
+  header p { font-size: 18px; max-width: 30em; margin: 0 0 26px; }
+  .phone { width: min(300px, 100%); justify-self: center; border: 10px solid #101018; border-bottom: 0; border-radius: 44px 44px 0 0; overflow: hidden; margin-top: 40px; max-height: 520px; box-shadow: 0 30px 60px rgba(0,0,40,.35); }
+  .phone img { display: block; width: 100%; }
+  @media (max-width: 820px) { header .wrap { grid-template-columns: 1fr; gap: 0; } header .txt { padding: 40px 0 8px; } .phone { max-height: 380px; margin-top: 24px; } }
+  .stores { display: flex; flex-wrap: wrap; gap: 12px; }
+  .store { display: flex; flex-direction: column; min-width: 230px; padding: 12px 20px; border-radius: 14px; background: var(--navy); color: #fff; text-decoration: none; border: 1px solid rgba(255,255,255,.25); transition: transform .15s ease; }
+  .store:hover { transform: translateY(-2px); }
+  .store small { font-size: 12px; opacity: .8; } .store b { font-size: 17px; }
+  html.is-ios .store.android, html.is-android .store.ios { opacity: .65; }
+  html.is-android .store.android { order: -1; }
+  section { padding: 64px 0; }
+  h2 { font-size: clamp(27px, 4vw, 38px); line-height: 1.15; margin: 0 0 10px; letter-spacing: -.01em; text-wrap: balance; }
+  .lead { color: var(--muted); font-size: 17px; margin: 0 0 30px; max-width: 40em; }
+  .features { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  @media (max-width: 900px) { .features { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 460px) { .features { grid-template-columns: 1fr; } }
+  .feature img { display: block; width: 100%; height: 340px; object-fit: cover; object-position: top; border-radius: 22px; border: 1px solid var(--line); background: #fff; }
+  .feature h3 { margin: 14px 0 4px; font-size: 18px; } .feature p { margin: 0; font-size: 14.5px; color: var(--muted); }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+  @media (max-width: 820px) { .two { grid-template-columns: 1fr; } }
+  .steps { list-style: none; counter-reset: s; margin: 0; padding: 0; }
+  .steps li { counter-increment: s; position: relative; padding: 0 0 18px 52px; }
+  .steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 36px; height: 36px; border-radius: 50%; background: var(--grad); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+  .steps strong { display: block; } .steps span { color: var(--muted); font-size: 14.5px; }
+  .box { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 24px; }
+  .box h3 { margin: 0 0 8px; font-size: 19px; }
+  .box ul { margin: 0 0 4px; padding-left: 18px; } .box li { margin-bottom: 6px; }
+  .price { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .price b { white-space: nowrap; }
+  .dark { background: var(--navy); color: #fff; }
+  .dark .lead, .dark .steps span { color: #C3C7DA; }
+  .dark .box { background: #151B3D; border-color: #2A3160; }
+  .btn { display: inline-block; background: var(--sun); color: var(--navy); font-weight: 800; padding: 13px 24px; border-radius: 12px; text-decoration: none; margin-top: 14px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 18px; }
+  .chip { font: inherit; font-size: 13px; border: 1px solid var(--line); background: #fff; color: var(--ink); padding: 7px 14px; border-radius: 999px; cursor: pointer; }
+  .chip.on { background: var(--navy); border-color: var(--navy); color: #fff; }
+  input[type=search] { font: inherit; width: 100%; padding: 13px 16px; border: 1px solid var(--line); border-radius: 14px; background: #fff; color: var(--ink); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+  .biz { display: flex; align-items: center; gap: 12px; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 12px; text-decoration: none; min-width: 0; }
+  .biz:hover { border-color: var(--violet); }
+  .biz img, .biz .emoji { width: 52px; height: 52px; flex: none; border-radius: 12px; object-fit: cover; background: var(--bg); display: flex; align-items: center; justify-content: center; font-size: 26px; }
+  .biz span:last-child { min-width: 0; }
+  .biz strong { display: block; font-size: 14.5px; line-height: 1.3; overflow-wrap: anywhere; } .biz em { display: block; font-style: normal; font-size: 12px; color: var(--muted); }
+  .hidden { display: none !important; }
+  details { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; margin-bottom: 10px; max-width: 760px; }
+  summary { cursor: pointer; font-weight: 700; } details p { margin: 10px 0 0; color: var(--muted); }
+  header .qrs { justify-content: flex-start; margin-top: 0; gap: 14px; }
+  header .qrs figure { width: 130px; padding: 8px; text-align: center; }
+  header p.scan { font-size: 14px; margin: 20px 0 10px; }
+  .qrs figcaption { text-align: center; }
+  .final { background: var(--grad); color: #fff; text-align: center; }
+  .final .stores { justify-content: center; text-align: left; }
+  .qrs { display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; margin-top: 30px; }
+  .qrs figure { margin: 0; background: #fff; color: var(--navy); border-radius: 18px; padding: 12px; width: 180px; font-weight: 700; font-size: 13px; }
+  .qrs img { display: block; width: 100%; }
+  footer { background: var(--navy); color: #C3C7DA; padding: 40px 0; font-size: 14px; }
+  footer a { color: #fff; }
+  footer .links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 16px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .store { transition: none; } }
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#"><img src="assets/icon.png" alt="" />Activa Local</a>
+  <a class="l" href="#vecinos">Vecinos</a><a class="l" href="#comercios">Comercios</a><a class="l" href="#cadetes">Cadetes</a><a class="l" href="#negocios">Negocios</a><a class="l" href="ayuda/">Ayuda</a>
+  <a class="cta" href="#descargar">Descargar</a>
+</div></nav>
+
+<header><div class="wrap">
+  <div class="txt">
+    <span class="city">Podés elegir tu ciudad</span>
+    <h1>La App de <span>tu ciudad</span></h1>
+    <p>Los comercios, las ofertas y los pedidos, en un solo lugar. Gratis para descargar.</p>
+    ${storeButtons()}
+    <p class="scan">O escaneá el código con la cámara del celular:</p>
+    ${qrCodes()}
+  </div>
+  <div class="phone"><img src="assets/inicio.jpg" alt="Pantalla de inicio de Activa Local" width="600" /></div>
+</div></header>
+
+<section id="vecinos"><div class="wrap">
+  <h2>Todo lo que podés hacer</h2>
+  <p class="lead">Buscá, compará y pedí sin salir a dar vueltas.</p>
+  <div class="features">
+    ${feature('inicio', 'Ofertas del día', 'Enterate de las promos de los comercios.')}
+    ${feature('moda', 'Catálogo con precios', 'Productos con fotos y precios, para elegir desde tu casa.')}
+    ${feature('familias', 'Buscá productos', 'Cada comercio ordena su catálogo y tenés buscador.')}
+    ${feature('catalogo', 'Contacto directo', 'Horarios, WhatsApp y cómo llegar a cada negocio.')}
+  </div>
+</div></section>
+
+<section><div class="wrap two">
+  <div>
+    <h2>Cómo pedir</h2>
+    <p class="lead">En cuatro pasos.</p>
+    ${steps([
+      ['Descargá la app', 'En iPhone o Android, y creá tu cuenta.'],
+      ['Elegí el comercio', 'Por rubro, buscando un producto o desde las ofertas.'],
+      ['Armá tu pedido', 'Retiralo en el local o pedí envío.'],
+      ['Seguilo y chateá', 'Ves el estado del pedido y hablás con el comercio y el cadete.'],
+    ])}
+  </div>
+  <div class="box">
+    <h3>Envíos</h3>
+    <div class="price"><span>Dentro de la ciudad, paquete chico o mediano</span><b>$3.000</b></div>
+    <div class="price"><span>Dentro de la ciudad, paquete grande</span><b>$4.000</b></div>
+    <p>Fuera de la ciudad cuesta más: la app te muestra el precio antes de pedir. El envío se le paga directo al cadete.</p>
+    <h3>Pagos</h3>
+    <p>Cada comercio elige cómo cobrar: Mercado Pago, transferencia u otros medios. Activa no toca tu plata ni cobra recargos.</p>
+  </div>
+</div></section>
+
+<section class="dark" id="comercios"><div class="wrap two">
+  <div>
+    <h2>¿Tenés un negocio?</h2>
+    <p class="lead">Sumalo desde el celular en 10 minutos. Los primeros 30 días son gratis y no hace falta cargar un medio de pago.</p>
+    ${steps([
+      ['Descargá la app y creá tu cuenta', 'Con tu correo.'],
+      ['Tocá «Tengo un negocio»', 'Y después «Registrar mi negocio».'],
+      ['Completá los datos', 'Nombre, rubro, horario y WhatsApp.'],
+      ['Enviá la solicitud', 'Tu negocio aparece apenas la enviás.'],
+    ])}
+    <a class="btn" href="${waHelp('Hola, quiero sumar mi negocio a Activa Local.')}">Consultar por WhatsApp</a>
+  </div>
+  <div class="box">
+    <h3>Qué tenés como comercio</h3>
+    <ul>
+      <li>Catálogo con fotos y precios, ordenado por familias</li>
+      <li>Ofertas del día para mostrar tus promos</li>
+      <li>Pedidos con chat dentro de la app</li>
+      <li>Cobrás como quieras, directo a tu cuenta</li>
+      <li>Tu propia página web y código QR para compartir</li>
+      <li>Cadetes de la ciudad para tus envíos</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="cadetes"><div class="wrap">
+  <h2>¿Querés repartir?</h2>
+  <p class="lead">Registrate como cadete desde la app. Trabajás de forma independiente, en moto o en auto, y el envío te lo paga el cliente directo.</p>
+  <a class="btn" href="${waHelp('Hola, quiero ser cadete de Activa Local.')}">Consultar por WhatsApp</a>
+</div></section>
+
+<section id="negocios" style="padding-top:0"><div class="wrap">
+  <h2>Negocios en Activa Local</h2>
+  <p class="lead">Ya son ${businesses.length}. Tocá uno para ver su página.</p>
+  <input id="q" type="search" placeholder="Buscar negocio o rubro" aria-label="Buscar negocio o rubro" autocomplete="off" />
+  <div class="filters"><button class="chip on" data-cat="">Todos</button>${cats.map((c) => `<button class="chip" data-cat="${esc(c)}">${esc(c)}</button>`).join('')}</div>
+  <div class="grid">${cards}</div>
+  <p id="empty" class="lead hidden">No encontramos negocios con esa búsqueda.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2>Preguntas frecuentes</h2>
+  ${faq('¿Cuánto cuesta la app?', 'Descargarla y usarla como vecino es gratis. Pagás solo lo que comprás y el envío si lo pedís.')}
+  ${faq('¿Dónde funciona?', 'En la app podés elegir tu ciudad y ver sus comercios.')}
+  ${faq('¿Cómo sé que el cadete es el correcto?', 'Cada pedido con envío tiene un número y un código de retiro.')}
+  ${faq('¿Me pueden pedir la contraseña?', 'No. Nunca te vamos a pedir tu contraseña ni códigos por WhatsApp.')}
+  <p><a href="ayuda/">Ver el Centro de Ayuda completo</a></p>
+</div></section>
+
+<section class="final" id="descargar"><div class="wrap">
+  <h2>Descargá Activa Local</h2>
+  <p>Tocá el botón de tu celular o escaneá el código.</p>
+  ${storeButtons()}
+  ${qrCodes()}
+</div></section>
+
+<footer><div class="wrap">
+  <strong>Activa Local</strong><br />
+  WhatsApp: <a href="${waHelp('Hola, tengo una consulta sobre Activa Local.')}">+54 9 341 738-1220</a> · Correo: <a href="mailto:admin.activavgg@gmail.com">admin.activavgg@gmail.com</a><br />
+  Atención: lunes a viernes, de 8 a 18 h · Instagram: <a href="https://www.instagram.com/activa.local/">@activa.local</a>
+  <div class="links"><a href="ayuda/">Ayuda</a><a href="soporte/">Soporte</a><a href="terminos/">Términos</a><a href="privacidad/">Privacidad</a><a href="eliminar-cuenta/">Eliminar cuenta</a></div>
+</div></footer>
+
+<script>
+  var ua = navigator.userAgent;
+  if (/iPhone|iPad|iPod/.test(ua)) document.documentElement.className = 'is-ios';
+  else if (/Android/.test(ua)) document.documentElement.className = 'is-android';
+  var norm = function (t) { return t.normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase(); };
+  var cat = '', q = document.getElementById('q');
+  function apply() {
+    var term = norm(q.value.trim()), shown = 0;
+    document.querySelectorAll('.biz').forEach(function (el) {
+      var ok = (!cat || el.dataset.cat === cat) && norm(el.dataset.text).indexOf(term) !== -1;
+      el.classList.toggle('hidden', !ok); if (ok) shown++;
+    });
+    document.getElementById('empty').classList.toggle('hidden', shown > 0);
+  }
+  q.addEventListener('input', apply);
+  document.querySelectorAll('.chip').forEach(function (b) {
+    b.addEventListener('click', function () {
+      cat = b.dataset.cat;
+      document.querySelectorAll('.chip').forEach(function (x) { x.classList.toggle('on', x === b); });
+      apply();
+    });
+  });
+</script>
+</body>
+</html>`;
 }
 
 // ---- Centro de Ayuda público (/ayuda) ------------------------------------------------------------
