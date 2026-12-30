@@ -27,26 +27,121 @@
   .price { font-weight: 600; color: var(--muted); }
   .footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 24px; }
   .footer a { color: var(--brand); font-weight: 600; }
+  .back { display: inline-block; font-size: 14px; font-weight: 600; color: var(--brand); margin-bottom: 12px; }
+  .catalog { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .item { display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; line-height: 1.35; overflow-wrap: anywhere; }
+  .item img, .item .noimg { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; background: var(--line); }
+  .item .noimg { display: flex; align-items: center; justify-content: center; font-size: 40px; }
+  .tag { align-self: flex-start; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--line); color: var(--muted); }
+  .tag.sale { background: #FFE7DA; color: #B84B1A; }
 </style>
 </head>
 <body>
 <div class="wrap">
 
+<a class="back" href="../../">← Activa Local</a>
 <div class="card">
   <div class="header">
     <img class="logo" src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/logos/1792340645128-kus494xqf.jpeg" alt="BR PERFUMES" />
     <div>
       <h1>BR PERFUMES</h1>
-      <div class="cat">Salud, Belleza y Cuidado Personal · Villa Gobernador Gálvez</div>
+      <div class="cat">Salud, Belleza y Cuidado Personal</div>
     </div>
   </div>
   <p class="desc">Los mejores perfumes los tenes acá😉😌</p>
   <div class="meta-row">🕒 Lun a Dom · 9:00 a 21:00</div>
   
 </div>
-<div class="card"><strong>Catálogo</strong><div class="product" id="p-060d3bb3-1bf9-4ddb-ac5c-2bc6bcc8d0ec"><span>Le Male Elixir”</span><span class="price">$ 4.500</span></div><div class="product" id="p-01715917-48af-45ef-9138-26fe426b097e"><span>&quot;Winner&quot;</span><span class="price">$ 4.500</span></div><div class="product" id="p-ed52d3d0-0457-4537-bc8d-c55b1df3824e"><span>2 Perfumes &quot;Le Male Elixir&quot;</span><span class="price">$ 8.500</span></div><div class="product" id="p-1e46a9e4-c4a8-488e-be18-f087f102addd"><span>Perfume de mujer &quot;Hawas For Her&quot;. Original de 100ml</span><span class="price">$ 65.000</span></div><div class="product" id="p-ed222c9a-969c-4644-8213-8c51b3220385"><span>Perfume de varón &quot;Fakar Silver&quot;. Original de 100ml</span><span class="price">$ 65.000</span></div><div class="product" id="p-77ebd831-1ed1-4d50-ba25-860c3fe0974e"><span>Perfume a bolilla &quot; Yara Candy&quot;</span><span class="price">$ 3.500</span></div><div class="product" id="p-9b0e8f30-9636-4026-832b-21ed781312db"><span>Perfume de Hombre &quot;9AM&quot;</span><span class="price">$ 4.500</span></div><div class="product" id="p-bb91ccec-cbce-488c-8cc6-533622bf746c"><span>Yara Rosa</span><span class="price">$ 4.500</span></div><div class="product" id="p-961c6292-fb9c-43a5-a5d9-87a922de0568"><span>Yara Naranja</span><span class="price">$ 4.500</span></div><div class="product" id="p-9e65e296-5aa9-4e2e-a627-f08741c20d03"><span>Odyssey Artisto</span><span class="price">$ 4.500</span></div><div class="product" id="p-683a9429-8f00-4b95-9f5f-b4df36f6a035"><span>Odyssey Tyrant</span><span class="price">$ 4.500</span></div><div class="product" id="p-e3071600-7c69-48de-a37f-5ecd817f758d"><span>Eclaire Pistache</span><span class="price">$ 4.500</span></div></div>
+<div class="card"><strong>Catálogo</strong><div class="catalog"><div class="item" id="p-060d3bb3-1bf9-4ddb-ac5c-2bc6bcc8d0ec">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1792371500698-aixjcew8dyp.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1792371500698-aixjcew8dyp.jpeg" alt="Le Male Elixir”" loading="lazy" /></a>
+      <span class="name">Le Male Elixir”</span>
+      <span class="price">$ 4.500</span>
+      
+    </div><div class="item" id="p-01715917-48af-45ef-9138-26fe426b097e">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1792371900549-zp8hz305epm.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1792371900549-zp8hz305epm.jpeg" alt="&quot;Winner&quot;" loading="lazy" /></a>
+      <span class="name">&quot;Winner&quot;</span>
+      <span class="price">$ 4.500</span>
+      
+    </div><div class="item" id="p-ed52d3d0-0457-4537-bc8d-c55b1df3824e">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1792466547740-2874uve9d6o.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1792466547740-2874uve9d6o.jpeg" alt="2 Perfumes &quot;Le Male Elixir&quot;" loading="lazy" /></a>
+      <span class="name">2 Perfumes &quot;Le Male Elixir&quot;</span>
+      <span class="price">$ 8.500</span>
+      
+    </div><div class="item" id="p-1e46a9e4-c4a8-488e-be18-f087f102addd">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793394969767-28qlbxxrfsdh.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793394969767-28qlbxxrfsdh.jpeg" alt="Perfume de mujer &quot;Hawas For Her&quot;. Original de 100ml" loading="lazy" /></a>
+      <span class="name">Perfume de mujer &quot;Hawas For Her&quot;. Original de 100ml</span>
+      <span class="price">$ 65.000</span>
+      
+    </div><div class="item" id="p-ed222c9a-969c-4644-8213-8c51b3220385">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793395037211-8ji6307ikf.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793395037211-8ji6307ikf.jpeg" alt="Perfume de varón &quot;Fakar Silver&quot;. Original de 100ml" loading="lazy" /></a>
+      <span class="name">Perfume de varón &quot;Fakar Silver&quot;. Original de 100ml</span>
+      <span class="price">$ 65.000</span>
+      
+    </div><div class="item" id="p-77ebd831-1ed1-4d50-ba25-860c3fe0974e">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793670715449-qm0ni4il07.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793670715449-qm0ni4il07.jpeg" alt="Perfume a bolilla &quot; Yara Candy&quot;" loading="lazy" /></a>
+      <span class="name">Perfume a bolilla &quot; Yara Candy&quot;</span>
+      <span class="price">$ 3.500</span>
+      
+    </div><div class="item" id="p-9b0e8f30-9636-4026-832b-21ed781312db">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793670758593-4340lts6jo2.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793670758593-4340lts6jo2.jpeg" alt="Perfume de Hombre &quot;9AM&quot;" loading="lazy" /></a>
+      <span class="name">Perfume de Hombre &quot;9AM&quot;</span>
+      <span class="price">$ 4.500</span>
+      
+    </div><div class="item" id="p-bb91ccec-cbce-488c-8cc6-533622bf746c">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793670833677-kkb6hvifxbf.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793670833677-kkb6hvifxbf.jpeg" alt="Yara Rosa" loading="lazy" /></a>
+      <span class="name">Yara Rosa</span>
+      <span class="price">$ 4.500</span>
+      
+    </div><div class="item" id="p-961c6292-fb9c-43a5-a5d9-87a922de0568">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793670865746-se0k668533a.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793670865746-se0k668533a.jpeg" alt="Yara Naranja" loading="lazy" /></a>
+      <span class="name">Yara Naranja</span>
+      <span class="price">$ 4.500</span>
+      
+    </div><div class="item" id="p-9e65e296-5aa9-4e2e-a627-f08741c20d03">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793670886076-ab2jx0sy1pc.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793670886076-ab2jx0sy1pc.jpeg" alt="Odyssey Artisto" loading="lazy" /></a>
+      <span class="name">Odyssey Artisto</span>
+      <span class="price">$ 4.500</span>
+      
+    </div><div class="item" id="p-683a9429-8f00-4b95-9f5f-b4df36f6a035">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793670940001-a1vh6vxn6v.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793670940001-a1vh6vxn6v.jpeg" alt="Odyssey Tyrant" loading="lazy" /></a>
+      <span class="name">Odyssey Tyrant</span>
+      <span class="price">$ 4.500</span>
+      
+    </div><div class="item" id="p-e3071600-7c69-48de-a37f-5ecd817f758d">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793670984515-113yki68op.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793670984515-113yki68op.jpeg" alt="Eclaire Pistache" loading="lazy" /></a>
+      <span class="name">Eclaire Pistache</span>
+      <span class="price">$ 4.500</span>
+      
+    </div><div class="item" id="p-0113bdaa-305b-47c8-ac93-69afc61c4c21">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793671016240-xtmmw1kcwve.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793671016240-xtmmw1kcwve.jpeg" alt="Hawas Pink" loading="lazy" /></a>
+      <span class="name">Hawas Pink</span>
+      <span class="price">$ 4.500</span>
+      
+    </div><div class="item" id="p-bba45ec0-9636-4975-bab8-6b44120a5ff3">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793671037069-gz07d7i6die.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793671037069-gz07d7i6die.jpeg" alt="Ice cream" loading="lazy" /></a>
+      <span class="name">Ice cream</span>
+      <span class="price">$ 4.500</span>
+      
+    </div><div class="item" id="p-a55b474b-5200-4cb6-aafc-5fc88e764545">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793671066875-0ra8uqawkc2.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793671066875-0ra8uqawkc2.jpeg" alt="Club de nuit Mistache" loading="lazy" /></a>
+      <span class="name">Club de nuit Mistache</span>
+      <span class="price">$ 4.500</span>
+      
+    </div><div class="item" id="p-8119c7f3-aea0-4c30-9677-3fbb085f1587">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793671095318-91qttems3c.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793671095318-91qttems3c.jpeg" alt="Pink venenium" loading="lazy" /></a>
+      <span class="name">Pink venenium</span>
+      <span class="price">$ 4.500</span>
+      
+    </div><div class="item" id="p-9330714a-465e-420a-8dcc-6042f2c532d0">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793671163182-e6m25aluwna.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/b4288756-8ac2-40ad-867f-cac7f28e1b16/products/1793671163182-e6m25aluwna.jpeg" alt="Perfume de mujer bolilla &quot;Odyssey Candee&quot;" loading="lazy" /></a>
+      <span class="name">Perfume de mujer bolilla &quot;Odyssey Candee&quot;</span>
+      <span class="price">$ 4.500</span>
+      
+    </div></div></div>
 <a class="btn btn-green" href="https://wa.me/3412832747?text=Hola%2C%20te%20escribo%20desde%20tu%20p%C3%A1gina%20de%20Activa%20Local.">Escribir por WhatsApp</a>
 <a class="btn btn-brand" href="activavgg://cliente/negocio/8f3c46ae-e457-40d0-996d-5439fa54b0ba">Ver en la app Activa Local</a>
+<a class="btn btn-outline" href="https://apps.apple.com/ar/app/id6818667181">¿No la tenés? Descargar para iPhone</a>
+<a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.activalocal.app">Descargar para Android</a>
 
 <p class="footer">Powered by <a href="https://github.com/josiasbongiovanni-cmd/activa-local-web">Activa Local</a></p>
 </div>

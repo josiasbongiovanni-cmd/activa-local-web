@@ -27,26 +27,171 @@
   .price { font-weight: 600; color: var(--muted); }
   .footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 24px; }
   .footer a { color: var(--brand); font-weight: 600; }
+  .back { display: inline-block; font-size: 14px; font-weight: 600; color: var(--brand); margin-bottom: 12px; }
+  .catalog { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .item { display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; line-height: 1.35; overflow-wrap: anywhere; }
+  .item img, .item .noimg { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; background: var(--line); }
+  .item .noimg { display: flex; align-items: center; justify-content: center; font-size: 40px; }
+  .tag { align-self: flex-start; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--line); color: var(--muted); }
+  .tag.sale { background: #FFE7DA; color: #B84B1A; }
 </style>
 </head>
 <body>
 <div class="wrap">
 
+<a class="back" href="../../">← Activa Local</a>
 <div class="card">
   <div class="header">
     <img class="logo" src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/logos/1790820079206-q66r4kmg6u7.jpeg" alt="AUBE | Maquillaje y accesorios" />
     <div>
       <h1>AUBE | Maquillaje y accesorios</h1>
-      <div class="cat">Salud, Belleza y Cuidado Personal · Villa Gobernador Gálvez</div>
+      <div class="cat">Salud, Belleza y Cuidado Personal</div>
     </div>
   </div>
   <p class="desc">Encontrarás maquillaje y accesorios seleccionados con dedicación, pensados para realzar tu esencia, cuidarte y regalar. Buscamos ofrecer opciones lindas, prácticas y accesibles, con una atención cercana y personalizada. ✨🤍</p>
   <div class="meta-row">🕒 Lun a Vie · 9:00 a 18:00</div>
   
 </div>
-<div class="card"><strong>Catálogo</strong><div class="product" id="p-436a9d38-c55f-41a4-9797-1e54c82bd40b"><span>Brochas para maquillaje</span><span class="price">$ 7.500</span></div><div class="product" id="p-56aa6fe1-83c3-4db0-b137-2da0a4c9cf80"><span>Aros perla</span><span class="price">$ 2.000</span></div><div class="product" id="p-e1fd40c5-0440-48ff-be38-4a79b68b8fbf"><span>Sombras Eloise Glitter</span><span class="price">$ 6.000</span></div><div class="product" id="p-869ebe56-cf0f-4dae-94cf-f037839726d4"><span>Aros Flor</span><span class="price">$ 2.000</span></div><div class="product" id="p-13275728-bc37-493b-bf3b-e205e55260b0"><span>Aros Cereza</span><span class="price">$ 3.000</span></div><div class="product" id="p-7e613f53-7157-42b6-8b08-b79e13a62bc1"><span>Aros Mariposas</span><span class="price">$ 3.800</span></div><div class="product" id="p-c27f29cc-5dff-41df-9691-8fe5e21ff5bb"><span>Esponja de Maquillaje</span><span class="price">$ 2.000</span></div><div class="product" id="p-a5556c8e-2e92-4b8b-ac58-ceb7af8ee1b1"><span>Sombras Eloise</span><span class="price">$ 5.000</span></div><div class="product" id="p-f10ed693-59c1-4eb6-b8b4-54ae1500baae"><span>Sombras Eloise</span><span class="price">$ 5.000</span></div><div class="product" id="p-b41b81f8-a8cd-47f2-96dd-2373aa9520c0"><span>Espejo</span><span class="price">$ 3.000</span></div><div class="product" id="p-fb4fd28f-f47f-472c-be02-6ccb41baff74"><span>Espejo</span><span class="price">$ 3.000</span></div><div class="product" id="p-89be2ab0-ecf3-4c62-91c5-f9f4f24f97b5"><span>Iluminador Skora</span><span class="price">$ 5.000</span></div></div>
+<div class="card"><strong>Catálogo</strong><div class="catalog"><div class="item" id="p-436a9d38-c55f-41a4-9797-1e54c82bd40b">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790818138811-zeo016fmq8l.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790818138811-zeo016fmq8l.jpeg" alt="Brochas para maquillaje" loading="lazy" /></a>
+      <span class="name">Brochas para maquillaje</span>
+      <span class="price">$ 7.500</span>
+      <span class="tag">Sin stock</span>
+    </div><div class="item" id="p-56aa6fe1-83c3-4db0-b137-2da0a4c9cf80">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790818303635-b1rc3rcnqw5.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790818303635-b1rc3rcnqw5.jpeg" alt="Aros perla" loading="lazy" /></a>
+      <span class="name">Aros perla</span>
+      <span class="price">$ 2.000</span>
+      <span class="tag">Sin stock</span>
+    </div><div class="item" id="p-e1fd40c5-0440-48ff-be38-4a79b68b8fbf">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790818558923-gsjnk8gucr.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790818558923-gsjnk8gucr.jpeg" alt="Sombras Eloise Glitter" loading="lazy" /></a>
+      <span class="name">Sombras Eloise Glitter</span>
+      <span class="price">$ 6.000</span>
+      
+    </div><div class="item" id="p-869ebe56-cf0f-4dae-94cf-f037839726d4">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790818792244-wwf1y2st5s.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790818792244-wwf1y2st5s.jpeg" alt="Aros Flor" loading="lazy" /></a>
+      <span class="name">Aros Flor</span>
+      <span class="price">$ 2.000</span>
+      
+    </div><div class="item" id="p-13275728-bc37-493b-bf3b-e205e55260b0">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790820223352-p8138tlz81.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790820223352-p8138tlz81.jpeg" alt="Aros Cereza" loading="lazy" /></a>
+      <span class="name">Aros Cereza</span>
+      <span class="price">$ 3.000</span>
+      
+    </div><div class="item" id="p-7e613f53-7157-42b6-8b08-b79e13a62bc1">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790820314063-wi34oa6h9h.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790820314063-wi34oa6h9h.jpeg" alt="Aros Mariposas" loading="lazy" /></a>
+      <span class="name">Aros Mariposas</span>
+      <span class="price">$ 3.800</span>
+      
+    </div><div class="item" id="p-c27f29cc-5dff-41df-9691-8fe5e21ff5bb">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790820378508-w6cv6c4ckhc.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790820378508-w6cv6c4ckhc.jpeg" alt="Esponja de Maquillaje" loading="lazy" /></a>
+      <span class="name">Esponja de Maquillaje</span>
+      <span class="price">$ 2.000</span>
+      <span class="tag">Sin stock</span>
+    </div><div class="item" id="p-a5556c8e-2e92-4b8b-ac58-ceb7af8ee1b1">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790821379045-9hlfjcomwge.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790821379045-9hlfjcomwge.jpeg" alt="Sombras Eloise" loading="lazy" /></a>
+      <span class="name">Sombras Eloise</span>
+      <span class="price">$ 5.000</span>
+      
+    </div><div class="item" id="p-f10ed693-59c1-4eb6-b8b4-54ae1500baae">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790821467283-lcsvla3vy1k.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790821467283-lcsvla3vy1k.jpeg" alt="Sombras Eloise" loading="lazy" /></a>
+      <span class="name">Sombras Eloise</span>
+      <span class="price">$ 5.000</span>
+      
+    </div><div class="item" id="p-b41b81f8-a8cd-47f2-96dd-2373aa9520c0">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790821555020-bvi8mbzqvus.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790821555020-bvi8mbzqvus.jpeg" alt="Espejo" loading="lazy" /></a>
+      <span class="name">Espejo</span>
+      <span class="price">$ 3.000</span>
+      <span class="tag">Sin stock</span>
+    </div><div class="item" id="p-fb4fd28f-f47f-472c-be02-6ccb41baff74">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790821610305-gq4avf9hjbj.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790821610305-gq4avf9hjbj.jpeg" alt="Espejo" loading="lazy" /></a>
+      <span class="name">Espejo</span>
+      <span class="price">$ 3.000</span>
+      
+    </div><div class="item" id="p-89be2ab0-ecf3-4c62-91c5-f9f4f24f97b5">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790821670265-azeqqiq2t6.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790821670265-azeqqiq2t6.jpeg" alt="Iluminador Skora" loading="lazy" /></a>
+      <span class="name">Iluminador Skora</span>
+      <span class="price">$ 5.000</span>
+      
+    </div><div class="item" id="p-03e18c5d-1d79-4521-8b78-9dcd16c657ba">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790821774761-vrtgu4zyo0n.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790821774761-vrtgu4zyo0n.jpeg" alt="Tinta para labios" loading="lazy" /></a>
+      <span class="name">Tinta para labios</span>
+      <span class="price">$ 4.200</span>
+      
+    </div><div class="item" id="p-f487feba-54a2-49e5-961f-130deb91cbd3">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790821849815-6nxi25po0pc.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790821849815-6nxi25po0pc.jpeg" alt="Labial líquido 03" loading="lazy" /></a>
+      <span class="name">Labial líquido 03</span>
+      <span class="price">$ 4.000</span>
+      
+    </div><div class="item" id="p-94c6f390-6e7f-4c75-9e56-857f58e717e3">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790821931907-39uzf067pdw.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790821931907-39uzf067pdw.jpeg" alt="Labial  Tei 17" loading="lazy" /></a>
+      <span class="name">Labial  Tei 17</span>
+      <span class="price">$ 4.300</span>
+      
+    </div><div class="item" id="p-b44b8f31-63f4-47f2-aabc-39aca03beffe">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822003850-fid2apqx08o.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822003850-fid2apqx08o.jpeg" alt="Tinta Rubor 03" loading="lazy" /></a>
+      <span class="name">Tinta Rubor 03</span>
+      <span class="price">$ 5.700</span>
+      
+    </div><div class="item" id="p-519a82bf-75c8-4c27-8c15-9df9a808faa9">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822071769-oba6w3z8us.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822071769-oba6w3z8us.jpeg" alt="Lip Gloss brillos" loading="lazy" /></a>
+      <span class="name">Lip Gloss brillos</span>
+      <span class="price">$ 4.200</span>
+      
+    </div><div class="item" id="p-75172a8d-a628-4324-8b5c-cdcdaf4cdd32">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822205643-6h67987q98m.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822205643-6h67987q98m.jpeg" alt="Lip oíl" loading="lazy" /></a>
+      <span class="name">Lip oíl</span>
+      <span class="price">$ 3.500</span>
+      
+    </div><div class="item" id="p-c8a62ea1-9fee-4782-b229-327aab71bbf1">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822266417-thw3etsfoaj.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822266417-thw3etsfoaj.jpeg" alt="Lápiz para ceja waterproof" loading="lazy" /></a>
+      <span class="name">Lápiz para ceja waterproof</span>
+      <span class="price">$ 3.800</span>
+      
+    </div><div class="item" id="p-56e96a66-0d07-4ce4-92c9-7e4738a9603b">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822369019-045rit5k1vfk.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822369019-045rit5k1vfk.jpeg" alt="Perfume 10 ml" loading="lazy" /></a>
+      <span class="name">Perfume 10 ml</span>
+      <span class="price">$ 3.000</span>
+      
+    </div><div class="item" id="p-7656a987-a1eb-440a-b76c-e55c0c65dde0">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822491547-jkgi9l4nkf.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822491547-jkgi9l4nkf.jpeg" alt="Lip Bálsamo" loading="lazy" /></a>
+      <span class="name">Lip Bálsamo</span>
+      <span class="price">$ 3.000</span>
+      <span class="tag">Sin stock</span>
+    </div><div class="item" id="p-db5f3cc4-efba-483e-9519-f789f360841b">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822567158-9f73532nk.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822567158-9f73532nk.jpeg" alt="Lip oíl" loading="lazy" /></a>
+      <span class="name">Lip oíl</span>
+      <span class="price">$ 4.500</span>
+      <span class="tag">Sin stock</span>
+    </div><div class="item" id="p-b951654e-d055-4579-a49c-fc1991f63b26">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822710445-6tsmxm1k26.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822710445-6tsmxm1k26.jpeg" alt="Escarapela bandera" loading="lazy" /></a>
+      <span class="name">Escarapela bandera</span>
+      <span class="price">$ 3.000</span>
+      
+    </div><div class="item" id="p-0f270988-2e3d-4826-a35e-03b9224ddc3f">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822782586-im2pdu4brbq.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822782586-im2pdu4brbq.jpeg" alt="Delineador waterproof" loading="lazy" /></a>
+      <span class="name">Delineador waterproof</span>
+      <span class="price">$ 4.800</span>
+      
+    </div><div class="item" id="p-3bebd249-23d9-4d68-8d1e-3d0834b719bb">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822854884-kak5ruh7tyj.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822854884-kak5ruh7tyj.jpeg" alt="Delineador" loading="lazy" /></a>
+      <span class="name">Delineador</span>
+      <span class="price">$ 3.800</span>
+      
+    </div><div class="item" id="p-6d1215f4-da13-441e-b5a6-59d4f0c09812">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822998526-avszrg4c2ru.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790822998526-avszrg4c2ru.jpeg" alt="Lápiz de labios waterproof" loading="lazy" /></a>
+      <span class="name">Lápiz de labios waterproof</span>
+      <span class="price">$ 2.500</span>
+      
+    </div><div class="item" id="p-f933e3a5-c71f-4153-83d7-e91494c1a45f">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790862041080-zk1yeil3jo.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/42810320-458e-4146-94bc-21d9d104e24f/products/1790862041080-zk1yeil3jo.jpeg" alt="Look completo" loading="lazy" /></a>
+      <span class="name">Look completo</span>
+      <span class="price">$ 17.000</span>
+      
+    </div></div></div>
 <a class="btn btn-green" href="https://wa.me/3417501317?text=Hola%2C%20te%20escribo%20desde%20tu%20p%C3%A1gina%20de%20Activa%20Local.">Escribir por WhatsApp</a>
 <a class="btn btn-brand" href="activavgg://cliente/negocio/f799d285-8568-4fa3-a5ea-39c423d271fc">Ver en la app Activa Local</a>
+<a class="btn btn-outline" href="https://apps.apple.com/ar/app/id6818667181">¿No la tenés? Descargar para iPhone</a>
+<a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.activalocal.app">Descargar para Android</a>
 
 <p class="footer">Powered by <a href="https://github.com/josiasbongiovanni-cmd/activa-local-web">Activa Local</a></p>
 </div>

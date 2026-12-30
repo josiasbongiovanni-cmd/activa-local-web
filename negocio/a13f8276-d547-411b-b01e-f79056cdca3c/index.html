@@ -28,17 +28,25 @@ Estampados y sublimación,dtf uv,dtf textil. Ventas por mayor y menor" />
   .price { font-weight: 600; color: var(--muted); }
   .footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 24px; }
   .footer a { color: var(--brand); font-weight: 600; }
+  .back { display: inline-block; font-size: 14px; font-weight: 600; color: var(--brand); margin-bottom: 12px; }
+  .catalog { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .item { display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; line-height: 1.35; overflow-wrap: anywhere; }
+  .item img, .item .noimg { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; background: var(--line); }
+  .item .noimg { display: flex; align-items: center; justify-content: center; font-size: 40px; }
+  .tag { align-self: flex-start; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--line); color: var(--muted); }
+  .tag.sale { background: #FFE7DA; color: #B84B1A; }
 </style>
 </head>
 <body>
 <div class="wrap">
 
+<a class="back" href="../../">← Activa Local</a>
 <div class="card">
   <div class="header">
     <img class="logo" src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/4edef403-2049-4a77-a910-9652c1b3d93a/logos/1791856974127-nzmmu8y7cj.jpeg" alt="LyM Tienda y Sublimación" />
     <div>
       <h1>LyM Tienda y Sublimación</h1>
-      <div class="cat">Venta de ropa femenina y sublimación · Villa Gobernador Gálvez</div>
+      <div class="cat">Venta de ropa femenina y sublimación</div>
     </div>
   </div>
   <p class="desc">Venta online de ropa femenina. 
@@ -46,9 +54,56 @@ Estampados y sublimación,dtf uv,dtf textil. Ventas por mayor y menor</p>
   <div class="meta-row">🕒 Lun a Sáb · 9:00 a 20:00</div>
   <div class="meta-row">📍 Pje Capuchino 2254,Villa Gobernador Gálvez</div>
 </div>
-<div class="card"><strong>Catálogo</strong><div class="product" id="p-61217b11-5e92-4770-bc3d-db890af5d8dc"><span>Mono micromorley</span><span class="price">$ 14.000</span></div><div class="product" id="p-081bcc9e-1894-4673-b415-7d55048895d6"><span>Short pollera sastrera</span><span class="price">$ 10.000</span></div><div class="product" id="p-c29de2c1-14fe-46d8-96cb-c0d802f063c1"><span>Short sastrero</span><span class="price">$ 10.000</span></div><div class="product" id="p-07cc9bb4-1824-481a-bea1-144c1df45560"><span>Bermudas sastreras</span><span class="price">$ 10.000</span></div><div class="product" id="p-a9b97c4c-6edb-4f7e-9a7a-ca31916b92d2"><span>Palazos lino cey</span><span class="price">$ 11.000</span></div><div class="product" id="p-8347f067-a902-45e5-bcd5-a2854b2c219f"><span>Vestidos fibrana</span><span class="price">$ 9.500</span></div><div class="product" id="p-b0ac5db6-824d-4ac5-abb2-7f9e039c37bc"><span>Remerones de dama</span><span class="price">$ 9.000</span></div><div class="product" id="p-96ae69c0-416e-4666-9f04-d0e8e52ba824"><span>Polleras largas batick</span><span class="price">$ 9.000</span></div><div class="product" id="p-de153299-71f7-43c3-a05c-c920b8c5ffc3"><span>Conjuntos sastreros</span><span class="price">$ 16.000</span></div></div>
+<div class="card"><strong>Catálogo</strong><div class="catalog"><div class="item" id="p-61217b11-5e92-4770-bc3d-db890af5d8dc">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/4edef403-2049-4a77-a910-9652c1b3d93a/products/1791857215455-6k775xxrpc4.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/4edef403-2049-4a77-a910-9652c1b3d93a/products/1791857215455-6k775xxrpc4.jpeg" alt="Mono micromorley" loading="lazy" /></a>
+      <span class="name">Mono micromorley</span>
+      <span class="price">$ 14.000</span>
+      
+    </div><div class="item" id="p-081bcc9e-1894-4673-b415-7d55048895d6">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/4edef403-2049-4a77-a910-9652c1b3d93a/products/1791857380478-27tf52iajwr.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/4edef403-2049-4a77-a910-9652c1b3d93a/products/1791857380478-27tf52iajwr.jpeg" alt="Short pollera sastrera" loading="lazy" /></a>
+      <span class="name">Short pollera sastrera</span>
+      <span class="price">$ 10.000</span>
+      
+    </div><div class="item" id="p-c29de2c1-14fe-46d8-96cb-c0d802f063c1">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/4edef403-2049-4a77-a910-9652c1b3d93a/products/1791857487622-u7yxhptiyvc.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/4edef403-2049-4a77-a910-9652c1b3d93a/products/1791857487622-u7yxhptiyvc.jpeg" alt="Short sastrero" loading="lazy" /></a>
+      <span class="name">Short sastrero</span>
+      <span class="price">$ 10.000</span>
+      
+    </div><div class="item" id="p-07cc9bb4-1824-481a-bea1-144c1df45560">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/4edef403-2049-4a77-a910-9652c1b3d93a/products/1791857652867-3epew6wpr8p.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/4edef403-2049-4a77-a910-9652c1b3d93a/products/1791857652867-3epew6wpr8p.jpeg" alt="Bermudas sastreras" loading="lazy" /></a>
+      <span class="name">Bermudas sastreras</span>
+      <span class="price">$ 10.000</span>
+      
+    </div><div class="item" id="p-a9b97c4c-6edb-4f7e-9a7a-ca31916b92d2">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/4edef403-2049-4a77-a910-9652c1b3d93a/products/1792023499440-djui8jroxge.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/4edef403-2049-4a77-a910-9652c1b3d93a/products/1792023499440-djui8jroxge.jpeg" alt="Palazos lino cey" loading="lazy" /></a>
+      <span class="name">Palazos lino cey</span>
+      <span class="price">$ 11.000</span>
+      
+    </div><div class="item" id="p-8347f067-a902-45e5-bcd5-a2854b2c219f">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/4edef403-2049-4a77-a910-9652c1b3d93a/products/1792023565663-duj9v12uaw4.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/4edef403-2049-4a77-a910-9652c1b3d93a/products/1792023565663-duj9v12uaw4.jpeg" alt="Vestidos fibrana" loading="lazy" /></a>
+      <span class="name">Vestidos fibrana</span>
+      <span class="price">$ 9.500</span>
+      
+    </div><div class="item" id="p-b0ac5db6-824d-4ac5-abb2-7f9e039c37bc">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/4edef403-2049-4a77-a910-9652c1b3d93a/products/1792023648401-n9rfx88nig.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/4edef403-2049-4a77-a910-9652c1b3d93a/products/1792023648401-n9rfx88nig.jpeg" alt="Remerones de dama" loading="lazy" /></a>
+      <span class="name">Remerones de dama</span>
+      <span class="price">$ 9.000</span>
+      
+    </div><div class="item" id="p-96ae69c0-416e-4666-9f04-d0e8e52ba824">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/4edef403-2049-4a77-a910-9652c1b3d93a/products/1792023739068-ka2dacciq0p.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/4edef403-2049-4a77-a910-9652c1b3d93a/products/1792023739068-ka2dacciq0p.jpeg" alt="Polleras largas batick" loading="lazy" /></a>
+      <span class="name">Polleras largas batick</span>
+      <span class="price">$ 9.000</span>
+      
+    </div><div class="item" id="p-de153299-71f7-43c3-a05c-c920b8c5ffc3">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/4edef403-2049-4a77-a910-9652c1b3d93a/products/1792255912487-7eq3271dnr.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/4edef403-2049-4a77-a910-9652c1b3d93a/products/1792255912487-7eq3271dnr.jpeg" alt="Conjuntos sastreros" loading="lazy" /></a>
+      <span class="name">Conjuntos sastreros</span>
+      <span class="price">$ 16.000</span>
+      
+    </div></div></div>
 <a class="btn btn-green" href="https://wa.me/3412587143?text=Hola%2C%20te%20escribo%20desde%20tu%20p%C3%A1gina%20de%20Activa%20Local.">Escribir por WhatsApp</a>
 <a class="btn btn-brand" href="activavgg://cliente/negocio/a13f8276-d547-411b-b01e-f79056cdca3c">Ver en la app Activa Local</a>
+<a class="btn btn-outline" href="https://apps.apple.com/ar/app/id6818667181">¿No la tenés? Descargar para iPhone</a>
+<a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.activalocal.app">Descargar para Android</a>
 
 <p class="footer">Powered by <a href="https://github.com/josiasbongiovanni-cmd/activa-local-web">Activa Local</a></p>
 </div>

@@ -30,17 +30,25 @@
   .price { font-weight: 600; color: var(--muted); }
   .footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 24px; }
   .footer a { color: var(--brand); font-weight: 600; }
+  .back { display: inline-block; font-size: 14px; font-weight: 600; color: var(--brand); margin-bottom: 12px; }
+  .catalog { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .item { display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; line-height: 1.35; overflow-wrap: anywhere; }
+  .item img, .item .noimg { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; background: var(--line); }
+  .item .noimg { display: flex; align-items: center; justify-content: center; font-size: 40px; }
+  .tag { align-self: flex-start; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--line); color: var(--muted); }
+  .tag.sale { background: #FFE7DA; color: #B84B1A; }
 </style>
 </head>
 <body>
 <div class="wrap">
 
+<a class="back" href="../../">← Activa Local</a>
 <div class="card">
   <div class="header">
     <img class="logo" src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/9f0276c4-c585-4f31-bab0-e78be61718df/logos/1793137137326-vyo72ecza4h.jpeg" alt="Cielo Hogar y Muebles" />
     <div>
       <h1>Cielo Hogar y Muebles</h1>
-      <div class="cat">Hogar, Muebles y Bazaar · Villa Gobernador Gálvez</div>
+      <div class="cat">Hogar, Muebles y Bazaar</div>
     </div>
   </div>
   <p class="desc">🛋️ Muebles para renovar tu hogar
@@ -50,9 +58,26 @@
   <div class="meta-row">🕒 Lun a Sáb · 9:00 a 20:00</div>
   <div class="meta-row">📍 Saenz peña 265</div>
 </div>
-<div class="card"><strong>Catálogo</strong><div class="product" id="p-dd6b7476-c0f4-410d-9f26-94175f8c337e"><span>SILLON CANELON</span><span class="price">$ 205.000</span></div><div class="product" id="p-2719603e-2937-485c-87c3-d21883b71ced"><span>SILLON VENECIA</span><span class="price">$ 175.000</span></div><div class="product" id="p-89194ae2-d62e-4af7-b607-8fe0c504d75e"><span>SILLON ITALIANO</span><span class="price">$ 250.000</span></div></div>
+<div class="card"><strong>Catálogo</strong><div class="catalog"><div class="item" id="p-dd6b7476-c0f4-410d-9f26-94175f8c337e">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/9f0276c4-c585-4f31-bab0-e78be61718df/products/1793137215816-kriw4bnc67j.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/9f0276c4-c585-4f31-bab0-e78be61718df/products/1793137215816-kriw4bnc67j.jpeg" alt="SILLON CANELON" loading="lazy" /></a>
+      <span class="name">SILLON CANELON</span>
+      <span class="price">$ 205.000</span>
+      
+    </div><div class="item" id="p-2719603e-2937-485c-87c3-d21883b71ced">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/9f0276c4-c585-4f31-bab0-e78be61718df/products/1793137544412-ftluebdth5i.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/9f0276c4-c585-4f31-bab0-e78be61718df/products/1793137544412-ftluebdth5i.jpeg" alt="SILLON VENECIA" loading="lazy" /></a>
+      <span class="name">SILLON VENECIA</span>
+      <span class="price">$ 175.000</span>
+      
+    </div><div class="item" id="p-89194ae2-d62e-4af7-b607-8fe0c504d75e">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/9f0276c4-c585-4f31-bab0-e78be61718df/products/1793137789549-2mjb1svqp5j.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/9f0276c4-c585-4f31-bab0-e78be61718df/products/1793137789549-2mjb1svqp5j.jpeg" alt="SILLON ITALIANO" loading="lazy" /></a>
+      <span class="name">SILLON ITALIANO</span>
+      <span class="price">$ 250.000</span>
+      
+    </div></div></div>
 <a class="btn btn-green" href="https://wa.me/3413590990?text=Hola%2C%20te%20escribo%20desde%20tu%20p%C3%A1gina%20de%20Activa%20Local.">Escribir por WhatsApp</a>
 <a class="btn btn-brand" href="activavgg://cliente/negocio/92b2226b-ea9f-4fd8-beb2-2f194f686b8c">Ver en la app Activa Local</a>
+<a class="btn btn-outline" href="https://apps.apple.com/ar/app/id6818667181">¿No la tenés? Descargar para iPhone</a>
+<a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.activalocal.app">Descargar para Android</a>
 
 <p class="footer">Powered by <a href="https://github.com/josiasbongiovanni-cmd/activa-local-web">Activa Local</a></p>
 </div>

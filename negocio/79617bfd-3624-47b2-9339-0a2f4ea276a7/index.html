@@ -30,17 +30,25 @@ Av. Filippini 2070 local 3 VGG 📍" />
   .price { font-weight: 600; color: var(--muted); }
   .footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 24px; }
   .footer a { color: var(--brand); font-weight: 600; }
+  .back { display: inline-block; font-size: 14px; font-weight: 600; color: var(--brand); margin-bottom: 12px; }
+  .catalog { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .item { display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; line-height: 1.35; overflow-wrap: anywhere; }
+  .item img, .item .noimg { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; background: var(--line); }
+  .item .noimg { display: flex; align-items: center; justify-content: center; font-size: 40px; }
+  .tag { align-self: flex-start; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--line); color: var(--muted); }
+  .tag.sale { background: #FFE7DA; color: #B84B1A; }
 </style>
 </head>
 <body>
 <div class="wrap">
 
+<a class="back" href="../../">← Activa Local</a>
 <div class="card">
   <div class="header">
     <img class="logo" src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/logos/1792445664933-0w4pkdc6naaf.jpeg" alt="ENERGIA POSITIVA" />
     <div>
       <h1>ENERGIA POSITIVA</h1>
-      <div class="cat">Moda y Calzado · Villa Gobernador Gálvez</div>
+      <div class="cat">Moda y Calzado</div>
     </div>
   </div>
   <p class="desc">Indumentaria para todos 🎀🎩
@@ -50,9 +58,241 @@ Av. Filippini 2070 local 3 VGG 📍</p>
   <div class="meta-row">🕒 Lun a Vier 16 a 20 hs, Sáb 9 a 13 hs y 16 a 20 hs</div>
   <div class="meta-row">📍 Av. Filippini 2070</div>
 </div>
-<div class="card"><strong>Catálogo</strong><div class="product" id="p-4247dbe6-c4a9-4c6e-971c-4c43dcd0d2d9"><span>Bermuda Mom Melange</span><span class="price">$ 45.000</span></div><div class="product" id="p-f358b160-2dd8-4614-8931-4613c01361d6"><span>Jean Mom</span><span class="price">$ 45.000</span></div><div class="product" id="p-7f772d04-d8ba-473e-ade9-b0debefefb20"><span>Remera Tejido Smith</span><span class="price">$ 18.000</span></div><div class="product" id="p-91c6fbf0-382f-4fa7-85b5-85bb098b000c"><span>Jogging Baggy Dama</span><span class="price">$ 22.000</span></div><div class="product" id="p-4194b189-cddf-4146-af04-f9ec133797b8"><span>Jogging Baggy Dama</span><span class="price">$ 22.000</span></div><div class="product" id="p-be1dee69-b899-46a9-9d06-6eb182a02091"><span>Jogging Baggy Unisex</span><span class="price">$ 22.000</span></div><div class="product" id="p-fd94349c-5423-4570-a5be-8490b2a9b8ab"><span>Remeron Encaje</span><span class="price">$ 14.000</span></div><div class="product" id="p-f1fc96e4-d0a9-484a-a035-65423e22b99e"><span>Remera Boxy FIT Encaje</span><span class="price">$ 14.000</span></div><div class="product" id="p-696a0ca4-75bf-48fa-ae29-9475c9e8001b"><span>Calza Oxford</span><span class="price">$ 16.000</span></div><div class="product" id="p-a7106286-b3f1-42d1-bbf0-84c6ed4b70fd"><span>Bermuda Mom Black</span><span class="price">$ 45.000</span></div><div class="product" id="p-2807d0a8-626e-43a3-a93e-22335814f85d"><span>Bermuda Mom Celeste</span><span class="price">$ 45.000</span></div><div class="product" id="p-ebd2f9ba-65bf-486c-b6d6-4bd985c47abe"><span>Conjunto Rayas</span><span class="price">$ 40.000</span></div></div>
+<div class="card"><strong>Catálogo</strong><div class="catalog"><div class="item" id="p-4247dbe6-c4a9-4c6e-971c-4c43dcd0d2d9">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792445224679-4sn64ka6bqt.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792445224679-4sn64ka6bqt.jpeg" alt="Bermuda Mom Melange" loading="lazy" /></a>
+      <span class="name">Bermuda Mom Melange</span>
+      <span class="price">$ 45.000</span>
+      
+    </div><div class="item" id="p-f358b160-2dd8-4614-8931-4613c01361d6">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792448388606-b15pq1xag1n.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792448388606-b15pq1xag1n.jpeg" alt="Jean Mom" loading="lazy" /></a>
+      <span class="name">Jean Mom</span>
+      <span class="price">$ 45.000</span>
+      
+    </div><div class="item" id="p-7f772d04-d8ba-473e-ade9-b0debefefb20">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792447923817-1xbg5t69p7a.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792447923817-1xbg5t69p7a.jpeg" alt="Remera Tejido Smith" loading="lazy" /></a>
+      <span class="name">Remera Tejido Smith</span>
+      <span class="price">$ 18.000</span>
+      
+    </div><div class="item" id="p-91c6fbf0-382f-4fa7-85b5-85bb098b000c">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792446956178-djlnf5opt8i.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792446956178-djlnf5opt8i.jpeg" alt="Jogging Baggy Dama" loading="lazy" /></a>
+      <span class="name">Jogging Baggy Dama</span>
+      <span class="price">$ 22.000</span>
+      
+    </div><div class="item" id="p-4194b189-cddf-4146-af04-f9ec133797b8">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792447001616-vgyjr76b94j.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792447001616-vgyjr76b94j.jpeg" alt="Jogging Baggy Dama" loading="lazy" /></a>
+      <span class="name">Jogging Baggy Dama</span>
+      <span class="price">$ 22.000</span>
+      
+    </div><div class="item" id="p-be1dee69-b899-46a9-9d06-6eb182a02091">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792447085166-cgjngnhgg7j.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792447085166-cgjngnhgg7j.jpeg" alt="Jogging Baggy Unisex" loading="lazy" /></a>
+      <span class="name">Jogging Baggy Unisex</span>
+      <span class="price">$ 22.000</span>
+      
+    </div><div class="item" id="p-fd94349c-5423-4570-a5be-8490b2a9b8ab">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792447193350-i06mc8c1yi.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792447193350-i06mc8c1yi.jpeg" alt="Remeron Encaje" loading="lazy" /></a>
+      <span class="name">Remeron Encaje</span>
+      <span class="price">$ 14.000</span>
+      
+    </div><div class="item" id="p-f1fc96e4-d0a9-484a-a035-65423e22b99e">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792447316473-8iu0on6pu0f.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792447316473-8iu0on6pu0f.jpeg" alt="Remera Boxy FIT Encaje" loading="lazy" /></a>
+      <span class="name">Remera Boxy FIT Encaje</span>
+      <span class="price">$ 14.000</span>
+      
+    </div><div class="item" id="p-696a0ca4-75bf-48fa-ae29-9475c9e8001b">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792447386233-c2k8auddhwq.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792447386233-c2k8auddhwq.jpeg" alt="Calza Oxford" loading="lazy" /></a>
+      <span class="name">Calza Oxford</span>
+      <span class="price">$ 16.000</span>
+      
+    </div><div class="item" id="p-a7106286-b3f1-42d1-bbf0-84c6ed4b70fd">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792533131595-onlz9okmz9.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792533131595-onlz9okmz9.jpeg" alt="Bermuda Mom Black" loading="lazy" /></a>
+      <span class="name">Bermuda Mom Black</span>
+      <span class="price">$ 45.000</span>
+      
+    </div><div class="item" id="p-2807d0a8-626e-43a3-a93e-22335814f85d">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792533152466-xnkw9pg1t3.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792533152466-xnkw9pg1t3.jpeg" alt="Bermuda Mom Celeste" loading="lazy" /></a>
+      <span class="name">Bermuda Mom Celeste</span>
+      <span class="price">$ 45.000</span>
+      
+    </div><div class="item" id="p-ebd2f9ba-65bf-486c-b6d6-4bd985c47abe">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792447839975-qjhu7huvog.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792447839975-qjhu7huvog.jpeg" alt="Conjunto Rayas" loading="lazy" /></a>
+      <span class="name">Conjunto Rayas</span>
+      <span class="price">$ 40.000</span>
+      
+    </div><div class="item" id="p-370e216e-3e58-4a3e-bae5-c57afdd8eb07">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792448079677-anutyo8gul.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792448079677-anutyo8gul.jpeg" alt="Jogging Baggy Dama" loading="lazy" /></a>
+      <span class="name">Jogging Baggy Dama</span>
+      <span class="price">$ 22.000</span>
+      
+    </div><div class="item" id="p-916b0a98-2303-4b4d-afc3-5921862b4302">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792447991324-oy1kpu21b3g.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792447991324-oy1kpu21b3g.jpeg" alt="Bermuda Scuba Alo" loading="lazy" /></a>
+      <span class="name">Bermuda Scuba Alo</span>
+      <span class="price">$ 24.000</span>
+      
+    </div><div class="item" id="p-a31121f6-d0e8-496b-8620-d562100df3c4">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792448253777-dvu5bww30mk.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792448253777-dvu5bww30mk.jpeg" alt="Sweater Wafle" loading="lazy" /></a>
+      <span class="name">Sweater Wafle</span>
+      <span class="price">$ 15.000</span>
+      
+    </div><div class="item" id="p-062500a4-5e54-4af9-a0eb-ee296d8a40ad">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792448442446-slnktmvcro.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792448442446-slnktmvcro.jpeg" alt="Jean Recto" loading="lazy" /></a>
+      <span class="name">Jean Recto</span>
+      <span class="price">$ 45.000</span>
+      
+    </div><div class="item" id="p-02ff71f3-ca9e-42dd-9c8d-ef49dd06e0c7">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792448493588-c7u1gt8bya8.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792448493588-c7u1gt8bya8.jpeg" alt="Jean Mom Black" loading="lazy" /></a>
+      <span class="name">Jean Mom Black</span>
+      <span class="price">$ 45.000</span>
+      
+    </div><div class="item" id="p-ac34dbe6-77a2-4cd8-b26d-05530f4870d5">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792448548593-dxoecr1wt4j.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792448548593-dxoecr1wt4j.jpeg" alt="Jean Baggy Ave" loading="lazy" /></a>
+      <span class="name">Jean Baggy Ave</span>
+      <span class="price">$ 45.000</span>
+      
+    </div><div class="item" id="p-f9f383b8-6a53-4d99-a0da-a55035cc6c35">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792448673145-y5msv3i0zvn.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792448673145-y5msv3i0zvn.jpeg" alt="Jean Baggy Melange" loading="lazy" /></a>
+      <span class="name">Jean Baggy Melange</span>
+      <span class="price">$ 45.000</span>
+      
+    </div><div class="item" id="p-23302c90-ed1a-4313-83ea-a7c7c6f6419c">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792448729208-8o62usl7s3.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792448729208-8o62usl7s3.jpeg" alt="Jean Mom Celeste" loading="lazy" /></a>
+      <span class="name">Jean Mom Celeste</span>
+      <span class="price">$ 45.000</span>
+      
+    </div><div class="item" id="p-6d5c31f5-e95a-4c09-9381-5c388b3e2339">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792449368890-h8ijo7abue9.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792449368890-h8ijo7abue9.jpeg" alt="Remera Wafle" loading="lazy" /></a>
+      <span class="name">Remera Wafle</span>
+      <span class="price">$ 12.000</span>
+      
+    </div><div class="item" id="p-205c9974-4096-4d0f-a76c-54cb09ea8583">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792448889745-0d4uhfjkcuml.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792448889745-0d4uhfjkcuml.jpeg" alt="Jean Mom Melange" loading="lazy" /></a>
+      <span class="name">Jean Mom Melange</span>
+      <span class="price">$ 45.000</span>
+      
+    </div><div class="item" id="p-5a1b3940-7891-432a-a2ee-f79274abf8e0">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792699918807-l59pveclex.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792699918807-l59pveclex.jpeg" alt="Remera Algodón/Lycra" loading="lazy" /></a>
+      <span class="name">Remera Algodón/Lycra</span>
+      <span class="price">$ 22.000</span>
+      
+    </div><div class="item" id="p-afb85d03-10e0-4102-99fc-e40e89bf27e0">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792449143185-p8wlq49937.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792449143185-p8wlq49937.jpeg" alt="Remera Oversice" loading="lazy" /></a>
+      <span class="name">Remera Oversice</span>
+      <span class="price">$ 22.000</span>
+      
+    </div><div class="item" id="p-667de699-65c4-4298-9a41-c69d42e1cb09">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792449236905-ieueugarq5.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792449236905-ieueugarq5.jpeg" alt="Remera con Botón" loading="lazy" /></a>
+      <span class="name">Remera con Botón</span>
+      <span class="price">$ 13.000</span>
+      
+    </div><div class="item" id="p-fe8c33e5-891a-4adf-9696-32ddbe2d8c6d">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792449412859-zziu8icv8s.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792449412859-zziu8icv8s.jpeg" alt="Remera Rhinos/Balance" loading="lazy" /></a>
+      <span class="name">Remera Rhinos/Balance</span>
+      <span class="price">$ 14.500</span>
+      
+    </div><div class="item" id="p-e851d8e7-8788-4d80-93f8-610b8e561d8f">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792449572318-6m3eu2yj093.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792449572318-6m3eu2yj093.jpeg" alt="Bermudas en Promo" loading="lazy" /></a>
+      <span class="name">Bermudas en Promo</span>
+      <span class="price">$ 20.000</span>
+      
+    </div><div class="item" id="p-d1e36632-c04d-4429-ae39-1f8dac44e315">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792449668159-u4nsfa6biok.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792449668159-u4nsfa6biok.jpeg" alt="Chombas" loading="lazy" /></a>
+      <span class="name">Chombas</span>
+      <span class="price">$ 17.000</span>
+      
+    </div><div class="item" id="p-1aa81728-2712-4c7b-ac0d-020a09fb38bd">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792449799303-jc0w6d6opvb.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792449799303-jc0w6d6opvb.jpeg" alt="Puperas Algodón" loading="lazy" /></a>
+      <span class="name">Puperas Algodón</span>
+      <span class="price">$ 11.000</span>
+      
+    </div><div class="item" id="p-3e54784c-8e69-4462-a749-ceafe2951fa6">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792449891862-5wdeyq0gzch.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792449891862-5wdeyq0gzch.jpeg" alt="Jogger Mom Cargo" loading="lazy" /></a>
+      <span class="name">Jogger Mom Cargo</span>
+      <span class="price">$ 36.000</span>
+      
+    </div><div class="item" id="p-bbf1b665-70e5-42fe-a985-998028f67cbf">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792450068548-xrbzireewz.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792450068548-xrbzireewz.jpeg" alt="Musculosa Wafle" loading="lazy" /></a>
+      <span class="name">Musculosa Wafle</span>
+      <span class="price">$ 15.000</span>
+      
+    </div><div class="item" id="p-d502bc0a-907b-43bb-8da5-8b7bd2e6ea2e">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792450193689-92agzb0w6qw.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792450193689-92agzb0w6qw.jpeg" alt="Babytees" loading="lazy" /></a>
+      <span class="name">Babytees</span>
+      <span class="price">$ 15.000</span>
+      
+    </div><div class="item" id="p-d742f8c6-b66b-45c3-8d45-1271c6a75fd7">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792698357367-47993e1mvu5.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792698357367-47993e1mvu5.jpeg" alt="Musculosa Frunce" loading="lazy" /></a>
+      <span class="name">Musculosa Frunce</span>
+      <span class="price">$ 15.000</span>
+      
+    </div><div class="item" id="p-81681f33-66da-4fe6-b8e9-5b19e73d4ffc">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792698445731-ljh7prtcgo.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792698445731-ljh7prtcgo.jpeg" alt="Musculosa Strass" loading="lazy" /></a>
+      <span class="name">Musculosa Strass</span>
+      <span class="price">$ 15.000</span>
+      
+    </div><div class="item" id="p-7a02a16d-d596-478e-8890-2dae85031cca">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792698514328-mjmx1u59g5h.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792698514328-mjmx1u59g5h.jpeg" alt="Musculosa Morley" loading="lazy" /></a>
+      <span class="name">Musculosa Morley</span>
+      <span class="price">$ 15.000</span>
+      
+    </div><div class="item" id="p-6ad3f762-590e-4479-b721-b087ab7b339a">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792698552689-jqcqojeo5a.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792698552689-jqcqojeo5a.jpeg" alt="Remera Floreada" loading="lazy" /></a>
+      <span class="name">Remera Floreada</span>
+      <span class="price">$ 15.000</span>
+      
+    </div><div class="item" id="p-4f603acb-73e2-490d-991f-cd6a356f4b9b">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792698732423-eauqowt7fl7.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792698732423-eauqowt7fl7.jpeg" alt="Remera Broderie Volados" loading="lazy" /></a>
+      <span class="name">Remera Broderie Volados</span>
+      <span class="price">$ 11.000</span>
+      
+    </div><div class="item" id="p-bb16ae11-7bc4-4064-9e8f-a96b4d94c976">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792869349034-hjn1vy43aiv.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792869349034-hjn1vy43aiv.jpeg" alt="Broderie Mangas Princesa" loading="lazy" /></a>
+      <span class="name">Broderie Mangas Princesa</span>
+      <span class="price">$ 11.000</span>
+      
+    </div><div class="item" id="p-37e2dc69-7bd5-472b-a593-e5a5af95fcc1">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792698868337-sjjti1v13he.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792698868337-sjjti1v13he.jpeg" alt="Modal Mangas Princesa" loading="lazy" /></a>
+      <span class="name">Modal Mangas Princesa</span>
+      <span class="price">$ 11.000</span>
+      
+    </div><div class="item" id="p-57283ed1-7764-4012-a3cd-25355ac15f10">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792699080009-nnqjogj8dpc.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792699080009-nnqjogj8dpc.jpeg" alt="Palazzo Cey Lino" loading="lazy" /></a>
+      <span class="name">Palazzo Cey Lino</span>
+      <span class="price">$ 16.000</span>
+      
+    </div><div class="item" id="p-be68666a-74d9-4f7d-b9d5-4482b4b22803">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792699180007-a07wlxluvxa.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792699180007-a07wlxluvxa.jpeg" alt="Babytees" loading="lazy" /></a>
+      <span class="name">Babytees</span>
+      <span class="price">$ 15.000</span>
+      
+    </div><div class="item" id="p-3106c3f0-9f09-47b5-b5fc-1e8a0750a5a6">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792699210013-ppzd83qtdao.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792699210013-ppzd83qtdao.jpeg" alt="Babytees" loading="lazy" /></a>
+      <span class="name">Babytees</span>
+      <span class="price">$ 15.000</span>
+      
+    </div><div class="item" id="p-f010661f-24d5-4e44-b1fb-ca2be852c452">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792699246072-bvlny78mpvl.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792699246072-bvlny78mpvl.jpeg" alt="Babytees" loading="lazy" /></a>
+      <span class="name">Babytees</span>
+      <span class="price">$ 15.000</span>
+      
+    </div><div class="item" id="p-e8ccfb73-cf4d-4047-a89a-f9b03febb850">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792699626456-65t6cc3jsc.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792699626456-65t6cc3jsc.jpeg" alt="Sweater + Remera" loading="lazy" /></a>
+      <span class="name">Sweater + Remera</span>
+      <span class="price">$ 22.000</span>
+      
+    </div><div class="item" id="p-69476e83-2d11-45eb-86bb-d5598655d1d3">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792870744550-eeepgtxum6c.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792870744550-eeepgtxum6c.jpeg" alt="Short Algodón Cargo" loading="lazy" /></a>
+      <span class="name">Short Algodón Cargo</span>
+      <span class="price">$ 17.000</span>
+      
+    </div><div class="item" id="p-c322a560-78be-4217-9f1c-974ac120b805">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792870806866-utrf71an3bk.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792870806866-utrf71an3bk.jpeg" alt="Short Algodón" loading="lazy" /></a>
+      <span class="name">Short Algodón</span>
+      <span class="price">$ 15.000</span>
+      
+    </div></div></div>
 <a class="btn btn-green" href="https://wa.me/3413015471?text=Hola%2C%20te%20escribo%20desde%20tu%20p%C3%A1gina%20de%20Activa%20Local.">Escribir por WhatsApp</a>
 <a class="btn btn-brand" href="activavgg://cliente/negocio/79617bfd-3624-47b2-9339-0a2f4ea276a7">Ver en la app Activa Local</a>
+<a class="btn btn-outline" href="https://apps.apple.com/ar/app/id6818667181">¿No la tenés? Descargar para iPhone</a>
+<a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.activalocal.app">Descargar para Android</a>
 
 <p class="footer">Powered by <a href="https://github.com/josiasbongiovanni-cmd/activa-local-web">Activa Local</a></p>
 </div>

@@ -27,17 +27,25 @@
   .price { font-weight: 600; color: var(--muted); }
   .footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 24px; }
   .footer a { color: var(--brand); font-weight: 600; }
+  .back { display: inline-block; font-size: 14px; font-weight: 600; color: var(--brand); margin-bottom: 12px; }
+  .catalog { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .item { display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; line-height: 1.35; overflow-wrap: anywhere; }
+  .item img, .item .noimg { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; background: var(--line); }
+  .item .noimg { display: flex; align-items: center; justify-content: center; font-size: 40px; }
+  .tag { align-self: flex-start; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--line); color: var(--muted); }
+  .tag.sale { background: #FFE7DA; color: #B84B1A; }
 </style>
 </head>
 <body>
 <div class="wrap">
 
+<a class="back" href="../../">← Activa Local</a>
 <div class="card">
   <div class="header">
     <img class="logo" src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5ca018e7-3e91-49c2-ba6b-4785d1684358/logos/1792548887404-4946unsiln3.jpeg" alt="Arelys-arts" />
     <div>
       <h1>Arelys-arts</h1>
-      <div class="cat">Papelería creativa · Villa Gobernador Gálvez</div>
+      <div class="cat">Papelería creativa</div>
     </div>
   </div>
   <p class="desc">💜 En Arelys-Arts hacemos realidad tus ideas con creaciones artesanales y personalizadas, diseñadas especialmente para vos. Ofrecemos papelería creativa, agendas, cuadernos, stickers, souvenirs, piñatas, toppers, cajitas y mucho más para regalar, celebrar y sorprender. ✨ ¡Elegí tu diseño y convertí cada detalle en algo único y especial!</p>
@@ -47,6 +55,8 @@
 
 <a class="btn btn-green" href="https://wa.me/3416720691?text=Hola%2C%20te%20escribo%20desde%20tu%20p%C3%A1gina%20de%20Activa%20Local.">Escribir por WhatsApp</a>
 <a class="btn btn-brand" href="activavgg://cliente/negocio/b05f333f-bc03-4d2a-bafd-f4ba70296384">Ver en la app Activa Local</a>
+<a class="btn btn-outline" href="https://apps.apple.com/ar/app/id6818667181">¿No la tenés? Descargar para iPhone</a>
+<a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.activalocal.app">Descargar para Android</a>
 
 <p class="footer">Powered by <a href="https://github.com/josiasbongiovanni-cmd/activa-local-web">Activa Local</a></p>
 </div>

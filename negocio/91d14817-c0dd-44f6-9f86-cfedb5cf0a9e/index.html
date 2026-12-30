@@ -27,26 +27,146 @@
   .price { font-weight: 600; color: var(--muted); }
   .footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 24px; }
   .footer a { color: var(--brand); font-weight: 600; }
+  .back { display: inline-block; font-size: 14px; font-weight: 600; color: var(--brand); margin-bottom: 12px; }
+  .catalog { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .item { display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; line-height: 1.35; overflow-wrap: anywhere; }
+  .item img, .item .noimg { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; background: var(--line); }
+  .item .noimg { display: flex; align-items: center; justify-content: center; font-size: 40px; }
+  .tag { align-self: flex-start; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--line); color: var(--muted); }
+  .tag.sale { background: #FFE7DA; color: #B84B1A; }
 </style>
 </head>
 <body>
 <div class="wrap">
 
+<a class="back" href="../../">← Activa Local</a>
 <div class="card">
   <div class="header">
     <img class="logo" src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/logos/1790768105612-e1z05p81czc.jpeg" alt="TiendaMari" />
     <div>
       <h1>TiendaMari</h1>
-      <div class="cat">Moda y Calzado · Villa Gobernador Gálvez</div>
+      <div class="cat">Moda y Calzado</div>
     </div>
   </div>
   <p class="desc">Hola gente linda!! En tiendaMari le ofrecemos desde ropa interior hasta calzados todo para la familia !!</p>
   <div class="meta-row">🕒 Lun a Sáb · 9:00 a 20:00</div>
   <div class="meta-row">📍 General López 100</div>
 </div>
-<div class="card"><strong>Catálogo</strong><div class="product" id="p-92e729f1-a2a6-4579-96e1-c6999445c33f"><span>Calza lycra</span><span class="price">$ 20.000</span></div><div class="product" id="p-26205aa6-2ea2-48a9-92a1-f428d8443f39"><span>Zapas Adidas</span><span class="price">$ 65.000</span></div><div class="product" id="p-e076d9d9-9cff-4248-8c4d-da8f13fbbb57"><span>Jogging frisa</span><span class="price">$ 25.000</span></div><div class="product" id="p-6eb04dfc-1e82-4114-8578-ff7dd589b62e"><span>Conjuntos juveniles - culotes</span><span class="price">$ 8.000</span></div><div class="product" id="p-4b582fa3-ae33-49a0-865f-7135e1e248f5"><span>Remeras Dama</span><span class="price">$ 16.000</span></div><div class="product" id="p-3f4f77fd-cb34-4d35-9bee-b3c8f3c896b9"><span>Remeras algodón varón</span><span class="price">$ 22.000</span></div><div class="product" id="p-203174a1-4347-4847-b373-2dd26d93e9f4"><span>Remeras dama</span><span class="price">$ 16.000</span></div><div class="product" id="p-b154cd29-f704-4557-a2cf-c514258b8704"><span>Chomba bebé de algodón</span><span class="price">$ 12.000</span></div><div class="product" id="p-3d0a4981-7487-466d-9fc5-b47577f2dc2b"><span>Sweter nene buso nene</span><span class="price">$ 10.000</span></div><div class="product" id="p-a36d1633-a93c-4ece-8272-ab220f5b4d91"><span>Zapas de niñ@s</span><span class="price">$ 30.000</span></div><div class="product" id="p-c94b4ce7-5c7f-4fbb-b88e-9595b8be17e4"><span>Zapas de niñ@s</span><span class="price">$ 35.000</span></div><div class="product" id="p-6311dc19-9099-4d3a-8918-bfe985c47f24"><span>Zapas con abrojos</span><span class="price">$ 25.000</span></div></div>
+<div class="card"><strong>Catálogo</strong><div class="catalog"><div class="item" id="p-92e729f1-a2a6-4579-96e1-c6999445c33f">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790696492123-189lowlcpe9.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790696492123-189lowlcpe9.jpeg" alt="Calza lycra" loading="lazy" /></a>
+      <span class="name">Calza lycra</span>
+      <span class="price">$ 20.000</span>
+      
+    </div><div class="item" id="p-26205aa6-2ea2-48a9-92a1-f428d8443f39">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790696697002-lqdcx4iqhy.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790696697002-lqdcx4iqhy.jpeg" alt="Zapas Adidas" loading="lazy" /></a>
+      <span class="name">Zapas Adidas</span>
+      <span class="price">$ 65.000</span>
+      
+    </div><div class="item" id="p-e076d9d9-9cff-4248-8c4d-da8f13fbbb57">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790697094067-9fyqezyr2f6.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790697094067-9fyqezyr2f6.jpeg" alt="Jogging frisa" loading="lazy" /></a>
+      <span class="name">Jogging frisa</span>
+      <span class="price">$ 25.000</span>
+      
+    </div><div class="item" id="p-6eb04dfc-1e82-4114-8578-ff7dd589b62e">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790700530027-aj2v14k09y.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790700530027-aj2v14k09y.jpeg" alt="Conjuntos juveniles - culotes" loading="lazy" /></a>
+      <span class="name">Conjuntos juveniles - culotes</span>
+      <span class="price">$ 8.000</span>
+      
+    </div><div class="item" id="p-4b582fa3-ae33-49a0-865f-7135e1e248f5">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790768417568-oqjkjs52s7.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790768417568-oqjkjs52s7.jpeg" alt="Remeras Dama" loading="lazy" /></a>
+      <span class="name">Remeras Dama</span>
+      <span class="price">$ 16.000</span>
+      
+    </div><div class="item" id="p-3f4f77fd-cb34-4d35-9bee-b3c8f3c896b9">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790768549672-7ivy3gd314c.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790768549672-7ivy3gd314c.jpeg" alt="Remeras algodón varón" loading="lazy" /></a>
+      <span class="name">Remeras algodón varón</span>
+      <span class="price">$ 22.000</span>
+      
+    </div><div class="item" id="p-203174a1-4347-4847-b373-2dd26d93e9f4">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790768692308-mi053mha5u9.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790768692308-mi053mha5u9.jpeg" alt="Remeras dama" loading="lazy" /></a>
+      <span class="name">Remeras dama</span>
+      <span class="price">$ 16.000</span>
+      
+    </div><div class="item" id="p-b154cd29-f704-4557-a2cf-c514258b8704">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790770095159-p41dt8m46m.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790770095159-p41dt8m46m.jpeg" alt="Chomba bebé de algodón" loading="lazy" /></a>
+      <span class="name">Chomba bebé de algodón</span>
+      <span class="price">$ 12.000</span>
+      
+    </div><div class="item" id="p-3d0a4981-7487-466d-9fc5-b47577f2dc2b">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790770542433-jy4hzbe4ove.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790770542433-jy4hzbe4ove.jpeg" alt="Sweter nene buso nene" loading="lazy" /></a>
+      <span class="name">Sweter nene buso nene</span>
+      <span class="price">$ 10.000</span>
+      
+    </div><div class="item" id="p-a36d1633-a93c-4ece-8272-ab220f5b4d91">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790770693516-0c1nn743fb5b.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790770693516-0c1nn743fb5b.jpeg" alt="Zapas de niñ@s" loading="lazy" /></a>
+      <span class="name">Zapas de niñ@s</span>
+      <span class="price">$ 30.000</span>
+      
+    </div><div class="item" id="p-c94b4ce7-5c7f-4fbb-b88e-9595b8be17e4">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790770935756-bfuc87oxv1i.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790770935756-bfuc87oxv1i.jpeg" alt="Zapas de niñ@s" loading="lazy" /></a>
+      <span class="name">Zapas de niñ@s</span>
+      <span class="price">$ 35.000</span>
+      
+    </div><div class="item" id="p-6311dc19-9099-4d3a-8918-bfe985c47f24">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790771371059-ktk0es8bxuo.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790771371059-ktk0es8bxuo.jpeg" alt="Zapas con abrojos" loading="lazy" /></a>
+      <span class="name">Zapas con abrojos</span>
+      <span class="price">$ 25.000</span>
+      
+    </div><div class="item" id="p-021a6e66-f61f-4519-82be-9bbdb3a83b16">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790773672997-hj51vbzfr69.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790773672997-hj51vbzfr69.jpeg" alt="Ropa interior medias y más" loading="lazy" /></a>
+      <span class="name">Ropa interior medias y más</span>
+      <span class="price">$ 3.000</span>
+      
+    </div><div class="item" id="p-79b54543-79a3-47af-b3bc-850a970b6fd0">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790783120678-a92okjhdh9l.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790783120678-a92okjhdh9l.jpeg" alt="Ropa interior de niñas" loading="lazy" /></a>
+      <span class="name">Ropa interior de niñas</span>
+      <span class="price">$ 3.000</span>
+      
+    </div><div class="item" id="p-5e2deeb6-2c93-422d-917e-0a2df4b7b1f5">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790810852807-k0qci9v2qem.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790810852807-k0qci9v2qem.jpeg" alt="Buso capucha y buso Minnie" loading="lazy" /></a>
+      <span class="name">Buso capucha y buso Minnie</span>
+      <span class="price">$ 10.000</span>
+      
+    </div><div class="item" id="p-76954331-f521-4b47-8d16-b73749ad8672">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790811156274-fhvj96eye2p.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790811156274-fhvj96eye2p.jpeg" alt="Remerones" loading="lazy" /></a>
+      <span class="name">Remerones</span>
+      <span class="price">$ 15.000</span>
+      
+    </div><div class="item" id="p-19c11718-ff8e-429a-9ce6-c5150d4fcc84">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790969950898-yy526o05ux9.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1790969950898-yy526o05ux9.jpeg" alt="Jeans - jogger" loading="lazy" /></a>
+      <span class="name">Jeans - jogger</span>
+      <span class="price">$ 25.000</span>
+      
+    </div><div class="item" id="p-8aa81af7-4dc1-465d-9670-f43ac86c6694">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1791471031081-afrivbcz57q.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1791471031081-afrivbcz57q.jpeg" alt="Gomones niños" loading="lazy" /></a>
+      <span class="name">Gomones niños</span>
+      <span class="price">$ 10.000</span>
+      
+    </div><div class="item" id="p-402dded6-2562-451e-9d50-902a9a86ec19">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1792151439975-tt62c89vie.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1792151439975-tt62c89vie.jpeg" alt="Remeras Dama" loading="lazy" /></a>
+      <span class="name">Remeras Dama</span>
+      <span class="price">$ 16.000</span>
+      
+    </div><div class="item" id="p-bd04b0fa-63d5-442c-9dbd-107d3fc054cb">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1794856260863-f7y57qsmqiv.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1794856260863-f7y57qsmqiv.jpeg" alt="Gomones de niños del 24 al 35" loading="lazy" /></a>
+      <span class="name">Gomones de niños del 24 al 35</span>
+      <span class="price">$ 10</span>
+      
+    </div><div class="item" id="p-58512b62-95be-4b78-9ac4-13e7794e9dc8">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1794856428543-ofev9wjmsdg.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1794856428543-ofev9wjmsdg.jpeg" alt="Gomones de niñ@s" loading="lazy" /></a>
+      <span class="name">Gomones de niñ@s</span>
+      <span class="price">$ 10</span>
+      
+    </div><div class="item" id="p-4e602f64-7088-4215-af9e-43fe34ab511f">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1794856428543-ofev9wjmsdg.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5786bef2-d829-4730-844c-a4bcaefd9a6a/products/1794856428543-ofev9wjmsdg.jpeg" alt="Gomones de niñ@s" loading="lazy" /></a>
+      <span class="name">Gomones de niñ@s</span>
+      <span class="price">$ 10</span>
+      
+    </div></div></div>
 <a class="btn btn-green" href="https://wa.me/543413375482?text=Hola%2C%20te%20escribo%20desde%20tu%20p%C3%A1gina%20de%20Activa%20Local.">Escribir por WhatsApp</a>
 <a class="btn btn-brand" href="activavgg://cliente/negocio/91d14817-c0dd-44f6-9f86-cfedb5cf0a9e">Ver en la app Activa Local</a>
+<a class="btn btn-outline" href="https://apps.apple.com/ar/app/id6818667181">¿No la tenés? Descargar para iPhone</a>
+<a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.activalocal.app">Descargar para Android</a>
 
 <p class="footer">Powered by <a href="https://github.com/josiasbongiovanni-cmd/activa-local-web">Activa Local</a></p>
 </div>

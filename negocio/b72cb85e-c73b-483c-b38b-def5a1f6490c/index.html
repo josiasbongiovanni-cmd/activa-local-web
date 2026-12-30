@@ -27,26 +27,361 @@
   .price { font-weight: 600; color: var(--muted); }
   .footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 24px; }
   .footer a { color: var(--brand); font-weight: 600; }
+  .back { display: inline-block; font-size: 14px; font-weight: 600; color: var(--brand); margin-bottom: 12px; }
+  .catalog { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .item { display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; line-height: 1.35; overflow-wrap: anywhere; }
+  .item img, .item .noimg { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; background: var(--line); }
+  .item .noimg { display: flex; align-items: center; justify-content: center; font-size: 40px; }
+  .tag { align-self: flex-start; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--line); color: var(--muted); }
+  .tag.sale { background: #FFE7DA; color: #B84B1A; }
 </style>
 </head>
 <body>
 <div class="wrap">
 
+<a class="back" href="../../">← Activa Local</a>
 <div class="card">
   <div class="header">
     <img class="logo" src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/logos/1792451141939-btxoir4dwq.jpeg" alt="IB TECHNOLOGY" />
     <div>
       <h1>IB TECHNOLOGY</h1>
-      <div class="cat">Tecnología y Electrónica · Villa Gobernador Gálvez</div>
+      <div class="cat">Tecnología y Electrónica</div>
     </div>
   </div>
   <p class="desc">Nos dedicamos a la comercialización de accesorios para celulares, artículos de informática, artículos electrónicos y venta de Celulares nacionales libres.</p>
   <div class="meta-row">🕒 Lunes a Sábado 9 a 13 y 16 a 20hs</div>
   <div class="meta-row">📍 Mitre 1317 o Filippini 2070 ó San Martín 1992</div>
 </div>
-<div class="card"><strong>Catálogo</strong><div class="product" id="p-98668a94-63d2-4359-ae46-634a1f5ec091"><span>RELOJ SMARTWATCH CON 7 MALLAS</span><span class="price">$ 22.000</span></div><div class="product" id="p-a7d169c1-f0c5-4919-a55e-7a5ab6b20be7"><span>Auricular manos libres para iphone</span><span class="price">$ 9.900</span></div><div class="product" id="p-b0c08296-d4cc-4594-8b6c-4f404308704c"><span>Cargador para celular iPhone</span><span class="price">$ 17.600</span></div><div class="product" id="p-54a42025-b2f1-4dba-be66-b26613fd7e60"><span>Cargador para celular iPhone</span><span class="price">$ 16.500</span></div><div class="product" id="p-9a64db89-ea6f-45f1-bada-5d4e60c61030"><span>Cargador Samsung 45w</span><span class="price">$ 22.000</span></div><div class="product" id="p-e7dc5cff-85ab-41ac-9227-0aea6bc22627"><span>Auricular manos libres Samsung Ficha Tipo C</span><span class="price">$ 9.900</span></div><div class="product" id="p-63d80fe4-869a-4dbf-9760-3461c03c47c6"><span>Joystick PS3</span><span class="price">$ 19.800</span></div><div class="product" id="p-b045514d-c318-4d97-8fe1-ac10ad81a2b8"><span>Joystick PS4</span><span class="price">$ 38.500</span></div><div class="product" id="p-3d448115-016d-4ec4-8486-c7ea60cbb758"><span>Reloj Smartwatch Cuadrado</span><span class="price">$ 16.500</span></div><div class="product" id="p-3b99daa1-1ebb-489c-b5cb-86540d9f972d"><span>Mate listo</span><span class="price">$ 24.200</span></div><div class="product" id="p-1fe390c8-5d1c-48a0-8f3a-80f967e68aa1"><span>Auricular M90PRO</span><span class="price">$ 14.300</span></div><div class="product" id="p-140ee653-2628-4a6f-9368-25adad662338"><span>Micrófono Corbatero</span><span class="price">$ 29.700</span></div></div>
+<div class="card"><strong>Catálogo</strong><div class="catalog"><div class="item" id="p-98668a94-63d2-4359-ae46-634a1f5ec091">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792449746589-1xm3uu93djb.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792449746589-1xm3uu93djb.jpeg" alt="RELOJ SMARTWATCH CON 7 MALLAS" loading="lazy" /></a>
+      <span class="name">RELOJ SMARTWATCH CON 7 MALLAS</span>
+      <span class="price">$ 22.000</span>
+      
+    </div><div class="item" id="p-a7d169c1-f0c5-4919-a55e-7a5ab6b20be7">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792449957188-ih52fa0nl0h.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792449957188-ih52fa0nl0h.jpeg" alt="Auricular manos libres para iphone" loading="lazy" /></a>
+      <span class="name">Auricular manos libres para iphone</span>
+      <span class="price">$ 9.900</span>
+      
+    </div><div class="item" id="p-b0c08296-d4cc-4594-8b6c-4f404308704c">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792450064152-e0rzrqhovkj.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792450064152-e0rzrqhovkj.jpeg" alt="Cargador para celular iPhone" loading="lazy" /></a>
+      <span class="name">Cargador para celular iPhone</span>
+      <span class="price">$ 17.600</span>
+      
+    </div><div class="item" id="p-54a42025-b2f1-4dba-be66-b26613fd7e60">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792450168232-6azje1zfhve.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792450168232-6azje1zfhve.jpeg" alt="Cargador para celular iPhone" loading="lazy" /></a>
+      <span class="name">Cargador para celular iPhone</span>
+      <span class="price">$ 16.500</span>
+      
+    </div><div class="item" id="p-9a64db89-ea6f-45f1-bada-5d4e60c61030">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792450321471-9aiako7axh8.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792450321471-9aiako7axh8.jpeg" alt="Cargador Samsung 45w" loading="lazy" /></a>
+      <span class="name">Cargador Samsung 45w</span>
+      <span class="price">$ 22.000</span>
+      
+    </div><div class="item" id="p-e7dc5cff-85ab-41ac-9227-0aea6bc22627">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792450573936-a9sd522bgm.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792450573936-a9sd522bgm.jpeg" alt="Auricular manos libres Samsung Ficha Tipo C" loading="lazy" /></a>
+      <span class="name">Auricular manos libres Samsung Ficha Tipo C</span>
+      <span class="price">$ 9.900</span>
+      
+    </div><div class="item" id="p-63d80fe4-869a-4dbf-9760-3461c03c47c6">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792505029755-oqvfm7ysu9.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792505029755-oqvfm7ysu9.jpeg" alt="Joystick PS3" loading="lazy" /></a>
+      <span class="name">Joystick PS3</span>
+      <span class="price">$ 19.800</span>
+      
+    </div><div class="item" id="p-b045514d-c318-4d97-8fe1-ac10ad81a2b8">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792506976010-bh9nr27pbi7.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792506976010-bh9nr27pbi7.jpeg" alt="Joystick PS4" loading="lazy" /></a>
+      <span class="name">Joystick PS4</span>
+      <span class="price">$ 38.500</span>
+      
+    </div><div class="item" id="p-3d448115-016d-4ec4-8486-c7ea60cbb758">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792507502555-ouhrxx1xsjn.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792507502555-ouhrxx1xsjn.jpeg" alt="Reloj Smartwatch Cuadrado" loading="lazy" /></a>
+      <span class="name">Reloj Smartwatch Cuadrado</span>
+      <span class="price">$ 16.500</span>
+      
+    </div><div class="item" id="p-3b99daa1-1ebb-489c-b5cb-86540d9f972d">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792507578465-92dhx1utb9l.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792507578465-92dhx1utb9l.jpeg" alt="Mate listo" loading="lazy" /></a>
+      <span class="name">Mate listo</span>
+      <span class="price">$ 24.200</span>
+      
+    </div><div class="item" id="p-1fe390c8-5d1c-48a0-8f3a-80f967e68aa1">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792507823042-8zvqf8wsxn.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792507823042-8zvqf8wsxn.jpeg" alt="Auricular M90PRO" loading="lazy" /></a>
+      <span class="name">Auricular M90PRO</span>
+      <span class="price">$ 14.300</span>
+      
+    </div><div class="item" id="p-140ee653-2628-4a6f-9368-25adad662338">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792507939946-zqbl2qd8l0b.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792507939946-zqbl2qd8l0b.jpeg" alt="Micrófono Corbatero" loading="lazy" /></a>
+      <span class="name">Micrófono Corbatero</span>
+      <span class="price">$ 29.700</span>
+      
+    </div><div class="item" id="p-d020055e-1c1e-4270-9f87-0b4c09303ed3">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792508063445-al9wi2uw9u.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792508063445-al9wi2uw9u.jpeg" alt="Combo Teclado + Mouse + Pad" loading="lazy" /></a>
+      <span class="name">Combo Teclado + Mouse + Pad</span>
+      <span class="price">$ 27.500</span>
+      
+    </div><div class="item" id="p-62a09f35-c437-49fe-ae3a-104133517158">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792508185672-i1t2j5rmp9.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792508185672-i1t2j5rmp9.jpeg" alt="Combo teclado + Mouse" loading="lazy" /></a>
+      <span class="name">Combo teclado + Mouse</span>
+      <span class="price">$ 23.100</span>
+      
+    </div><div class="item" id="p-ca7d14f6-1c25-40e5-93a0-924245b7aabc">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792508338977-u0cmhdvyo2s.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792508338977-u0cmhdvyo2s.jpeg" alt="Intercomunicador para moto" loading="lazy" /></a>
+      <span class="name">Intercomunicador para moto</span>
+      <span class="price">$ 29.700</span>
+      
+    </div><div class="item" id="p-d638febf-d3a7-4ca1-a547-fee9799fc3df">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792508483823-5xbamyo3oc5.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792508483823-5xbamyo3oc5.jpeg" alt="Auricular R12" loading="lazy" /></a>
+      <span class="name">Auricular R12</span>
+      <span class="price">$ 17.600</span>
+      
+    </div><div class="item" id="p-cd3f2de4-fb60-4bb5-b9ec-e74a61cf457f">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792508687091-hgt62savqqr.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792508687091-hgt62savqqr.jpeg" alt="Auricular Mixor Claridad" loading="lazy" /></a>
+      <span class="name">Auricular Mixor Claridad</span>
+      <span class="price">$ 22.000</span>
+      
+    </div><div class="item" id="p-db6e04e6-adb1-46e8-9335-be126b673a37">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792525044438-8s73lr3ndhp.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792525044438-8s73lr3ndhp.jpeg" alt="Combo Reloj + Auricular" loading="lazy" /></a>
+      <span class="name">Combo Reloj + Auricular</span>
+      <span class="price">$ 36.300</span>
+      
+    </div><div class="item" id="p-df4cb834-3803-4dc0-9fef-546dae6503e1">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792525322565-todpd0ot88a.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792525322565-todpd0ot88a.jpeg" alt="Teclado con Usb" loading="lazy" /></a>
+      <span class="name">Teclado con Usb</span>
+      <span class="price">$ 11.000</span>
+      
+    </div><div class="item" id="p-c6776e43-6012-427a-b09f-95ce77c90300">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792525359574-juqs595mcak.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792525359574-juqs595mcak.jpeg" alt="Teclado a Bluetooth inalámbrico" loading="lazy" /></a>
+      <span class="name">Teclado a Bluetooth inalámbrico</span>
+      <span class="price">$ 16.500</span>
+      
+    </div><div class="item" id="p-c3ac1358-4207-4598-8638-ff5cd65fc338">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792525431146-4w02qx3hrab.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792525431146-4w02qx3hrab.jpeg" alt="Auriculares de personajes a Bluetooth" loading="lazy" /></a>
+      <span class="name">Auriculares de personajes a Bluetooth</span>
+      <span class="price">$ 26.400</span>
+      
+    </div><div class="item" id="p-2d3321e2-aa97-4453-bb82-55426c598973">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792525947166-4on3kkvx705.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792525947166-4on3kkvx705.jpeg" alt="Auriculares JBL BUDS" loading="lazy" /></a>
+      <span class="name">Auriculares JBL BUDS</span>
+      <span class="price">$ 33.000</span>
+      
+    </div><div class="item" id="p-2caa40ae-9b67-4d44-98c7-2374ba6f5edd">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792526132080-6rkduj6zc7v.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792526132080-6rkduj6zc7v.jpeg" alt="Consola Game Stick" loading="lazy" /></a>
+      <span class="name">Consola Game Stick</span>
+      <span class="price">$ 66.000</span>
+      
+    </div><div class="item" id="p-d27ae574-3072-4773-b0b7-72a21d0355b6">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792526240877-q6256vfjxj.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792526240877-q6256vfjxj.jpeg" alt="Auricular de Vincha a Bluetooth" loading="lazy" /></a>
+      <span class="name">Auricular de Vincha a Bluetooth</span>
+      <span class="price">$ 8.800</span>
+      
+    </div><div class="item" id="p-c59c49cf-d41a-4677-b4fc-9d13539e707e">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792526574702-pgrqwbt9hl.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792526574702-pgrqwbt9hl.jpeg" alt="Joystick para Celular" loading="lazy" /></a>
+      <span class="name">Joystick para Celular</span>
+      <span class="price">$ 27.500</span>
+      
+    </div><div class="item" id="p-189b72a8-555e-4e5e-bd89-f591214c3bce">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792526653415-s3c4fe8842.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792526653415-s3c4fe8842.jpeg" alt="Parlante MOD003U" loading="lazy" /></a>
+      <span class="name">Parlante MOD003U</span>
+      <span class="price">$ 36.300</span>
+      
+    </div><div class="item" id="p-b3949776-a8ce-4b0f-ac6a-7de3334709a7">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792526782744-zq44vxy98l9.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792526782744-zq44vxy98l9.jpeg" alt="Parlante JBL FLIP 6" loading="lazy" /></a>
+      <span class="name">Parlante JBL FLIP 6</span>
+      <span class="price">$ 66.000</span>
+      
+    </div><div class="item" id="p-1ae44826-988f-42ff-83aa-ab4ea512f85e">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792526859257-t41febsggi.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792526859257-t41febsggi.jpeg" alt="Cabina de uñas" loading="lazy" /></a>
+      <span class="name">Cabina de uñas</span>
+      <span class="price">$ 33.000</span>
+      
+    </div><div class="item" id="p-e4a46990-8577-49e4-9900-92d186c19e58">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792526997368-668juuw1io8.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792526997368-668juuw1io8.jpeg" alt="Auricular vincha con orejas de Gatito" loading="lazy" /></a>
+      <span class="name">Auricular vincha con orejas de Gatito</span>
+      <span class="price">$ 17.600</span>
+      
+    </div><div class="item" id="p-45cc29c0-e274-4d00-9c3a-13945262e604">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792527232890-akd2bckfv6u.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792527232890-akd2bckfv6u.jpeg" alt="Mini impresora portátil" loading="lazy" /></a>
+      <span class="name">Mini impresora portátil</span>
+      <span class="price">$ 31.900</span>
+      
+    </div><div class="item" id="p-f9952b60-b2a8-4d89-acb5-4222d027e067">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792527565933-dr4sqd3dnfb.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792527565933-dr4sqd3dnfb.jpeg" alt="Combo reloj SmartWatch + Set de Joyas" loading="lazy" /></a>
+      <span class="name">Combo reloj SmartWatch + Set de Joyas</span>
+      <span class="price">$ 38.500</span>
+      
+    </div><div class="item" id="p-c48602aa-52ab-4f94-ad82-ccfaf0af7e4f">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792527800244-aca3d9vhp09.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792527800244-aca3d9vhp09.jpeg" alt="Micrófono corbatero" loading="lazy" /></a>
+      <span class="name">Micrófono corbatero</span>
+      <span class="price">$ 11.000</span>
+      
+    </div><div class="item" id="p-5df007ce-1fe4-4d14-8402-14ded77b23a0">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792530042879-yv348sftd1b.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792530042879-yv348sftd1b.jpeg" alt="Auricular JBL WAVE 380" loading="lazy" /></a>
+      <span class="name">Auricular JBL WAVE 380</span>
+      <span class="price">$ 33.000</span>
+      
+    </div><div class="item" id="p-704f6857-81d0-4dfb-81ae-690ecf137b99">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792530568575-tv1ql1qrego.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792530568575-tv1ql1qrego.jpeg" alt="Consola G5" loading="lazy" /></a>
+      <span class="name">Consola G5</span>
+      <span class="price">$ 27.500</span>
+      
+    </div><div class="item" id="p-c97131b5-0fd1-403b-b63e-e47be787241c">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792531012668-qf8cvouzha.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792531012668-qf8cvouzha.jpeg" alt="Power bank iphone" loading="lazy" /></a>
+      <span class="name">Power bank iphone</span>
+      <span class="price">$ 33.000</span>
+      
+    </div><div class="item" id="p-1fd74147-5226-40d2-a6d5-a2379743d048">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792532677240-3bbdwlck6yu.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792532677240-3bbdwlck6yu.jpeg" alt="Aro led con trípode" loading="lazy" /></a>
+      <span class="name">Aro led con trípode</span>
+      <span class="price">$ 22.000</span>
+      
+    </div><div class="item" id="p-13829468-beac-4c46-bdad-ab0fb375d0e6">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792533240274-v6bbqsc71ok.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792533240274-v6bbqsc71ok.jpeg" alt="Kit Streaming" loading="lazy" /></a>
+      <span class="name">Kit Streaming</span>
+      <span class="price">$ 16.500</span>
+      
+    </div><div class="item" id="p-290bb16f-e869-454f-b345-3a310ace71b2">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792533401557-7f6h5xw1y0j.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792533401557-7f6h5xw1y0j.jpeg" alt="Parlante JBL GO3" loading="lazy" /></a>
+      <span class="name">Parlante JBL GO3</span>
+      <span class="price">$ 33.000</span>
+      
+    </div><div class="item" id="p-0e061ad3-04a9-4c8f-bbc2-22b754c03961">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792533561997-ifkbu5ghm5q.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792533561997-ifkbu5ghm5q.jpeg" alt="Reloj SmartWatch Cuadrado" loading="lazy" /></a>
+      <span class="name">Reloj SmartWatch Cuadrado</span>
+      <span class="price">$ 8.800</span>
+      
+    </div><div class="item" id="p-c415f36d-ba10-4bbc-b848-1fa07908f9a2">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792534039324-0igurkq0jif.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792534039324-0igurkq0jif.jpeg" alt="Vaso cervecero Térmico" loading="lazy" /></a>
+      <span class="name">Vaso cervecero Térmico</span>
+      <span class="price">$ 20.900</span>
+      
+    </div><div class="item" id="p-50e57ce0-7e3e-43f9-8ba2-af22c1521b93">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792534350531-5tz2od5b4hg.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792534350531-5tz2od5b4hg.jpeg" alt="Botella Térmico 500/600ML" loading="lazy" /></a>
+      <span class="name">Botella Térmico 500/600ML</span>
+      <span class="price">$ 16.500</span>
+      
+    </div><div class="item" id="p-f344acbf-0984-4e74-8f2e-71fdf861dfaf">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792784648041-4bzuso3glcn.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792784648041-4bzuso3glcn.jpeg" alt="Cable Red 15 Metros" loading="lazy" /></a>
+      <span class="name">Cable Red 15 Metros</span>
+      <span class="price">$ 8.800</span>
+      
+    </div><div class="item" id="p-0a2da5fd-1853-489a-b463-d8ce0fdc21c2">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792792168022-66e2tev0uoh.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792792168022-66e2tev0uoh.jpeg" alt="Vidrio templado 9D" loading="lazy" /></a>
+      <span class="name">Vidrio templado 9D</span>
+      <span class="price">$ 4.400</span>
+      
+    </div><div class="item" id="p-0dfb8c17-44c2-43c0-86c3-8fb6b484353c">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792792594413-rt88ye9zed.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792792594413-rt88ye9zed.jpeg" alt="Vidrio templado común" loading="lazy" /></a>
+      <span class="name">Vidrio templado común</span>
+      <span class="price">$ 4.400</span>
+      
+    </div><div class="item" id="p-94abf417-e13d-4f73-aa82-9541d5c5b65c">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792792671566-k8p66tm1j7g.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792792671566-k8p66tm1j7g.jpeg" alt="Antena WIFI USB" loading="lazy" /></a>
+      <span class="name">Antena WIFI USB</span>
+      <span class="price">$ 9.900</span>
+      
+    </div><div class="item" id="p-3a7a1c79-14d8-4c58-a81c-eb3056166089">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792792754477-w91lrycqejj.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792792754477-w91lrycqejj.jpeg" alt="Cable USB-C a Lightning" loading="lazy" /></a>
+      <span class="name">Cable USB-C a Lightning</span>
+      <span class="price">$ 5.500</span>
+      
+    </div><div class="item" id="p-100218f7-4bc1-4c9d-b304-6b44e7c63921">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792792858984-3hb9dkgorwp.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792792858984-3hb9dkgorwp.jpeg" alt="Cable USB a Lightning" loading="lazy" /></a>
+      <span class="name">Cable USB a Lightning</span>
+      <span class="price">$ 5.500</span>
+      
+    </div><div class="item" id="p-bbf0e168-b7ca-4b2b-b818-dca7c8f3dcdc">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792792910197-wzaxzuv6hh.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792792910197-wzaxzuv6hh.jpeg" alt="Cable USB-c a USB-c" loading="lazy" /></a>
+      <span class="name">Cable USB-c a USB-c</span>
+      <span class="price">$ 6.600</span>
+      
+    </div><div class="item" id="p-de9ff3aa-dcc9-464e-b703-db2933b68374">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792793017021-d89y6uwtuig.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792793017021-d89y6uwtuig.jpeg" alt="Cable USB tipo C THOR" loading="lazy" /></a>
+      <span class="name">Cable USB tipo C THOR</span>
+      <span class="price">$ 5.500</span>
+      
+    </div><div class="item" id="p-d8591b9e-fa62-418c-841b-e01aa0016e84">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792793171277-h241n6261jl.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792793171277-h241n6261jl.jpeg" alt="Cable Mixor Vínculo USB a Type-C" loading="lazy" /></a>
+      <span class="name">Cable Mixor Vínculo USB a Type-C</span>
+      <span class="price">$ 4.400</span>
+      
+    </div><div class="item" id="p-def4713d-77ee-4d60-8cca-5cc3fdb7ac3e">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792793228945-qyfcdhnafi.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792793228945-qyfcdhnafi.jpeg" alt="Cable Micro USB Fast Charge (1 Metro)" loading="lazy" /></a>
+      <span class="name">Cable Micro USB Fast Charge (1 Metro)</span>
+      <span class="price">$ 3.300</span>
+      
+    </div><div class="item" id="p-347c78cf-7da7-40e9-9562-498360fa0dfb">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792793290577-nqb9grvvoua.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792793290577-nqb9grvvoua.jpeg" alt="Cable Micro USB Fast Charge (2 metros)" loading="lazy" /></a>
+      <span class="name">Cable Micro USB Fast Charge (2 metros)</span>
+      <span class="price">$ 4.950</span>
+      
+    </div><div class="item" id="p-45443a00-251c-4b46-bbce-bb99d01a0ca5">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848354342-uc9jr21e7t.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848354342-uc9jr21e7t.jpeg" alt="Memoria Micro Sd 32GB" loading="lazy" /></a>
+      <span class="name">Memoria Micro Sd 32GB</span>
+      <span class="price">$ 22.000</span>
+      
+    </div><div class="item" id="p-a5f71cd4-c700-4bbb-b537-2477302ebf07">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848469705-r7yj0l5hq1g.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848469705-r7yj0l5hq1g.jpeg" alt="Memoria Micro Sd 64GB" loading="lazy" /></a>
+      <span class="name">Memoria Micro Sd 64GB</span>
+      <span class="price">$ 33.000</span>
+      
+    </div><div class="item" id="p-c1879d8d-d8cf-4004-922c-148fb2297883">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848492472-9pb8fhd9ubn.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848492472-9pb8fhd9ubn.jpeg" alt="Memoria Micro Sd 128GB" loading="lazy" /></a>
+      <span class="name">Memoria Micro Sd 128GB</span>
+      <span class="price">$ 66.000</span>
+      
+    </div><div class="item" id="p-9469d9fb-d40a-4fda-82e9-b3b612fc8590">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848511494-sw7gfd0yr1t.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848511494-sw7gfd0yr1t.jpeg" alt="Pendrive Kingston 64GB" loading="lazy" /></a>
+      <span class="name">Pendrive Kingston 64GB</span>
+      <span class="price">$ 33.000</span>
+      
+    </div><div class="item" id="p-2c1b8c77-f056-4c97-95fa-9ddfe75a66cf">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848544530-qze6tcflal.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848544530-qze6tcflal.jpeg" alt="Pendrive Adata 64GB" loading="lazy" /></a>
+      <span class="name">Pendrive Adata 64GB</span>
+      <span class="price">$ 33.000</span>
+      
+    </div><div class="item" id="p-6147e694-5e8f-4c2f-87f0-56a194b9b285">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848582539-ahq21pju2xb.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848582539-ahq21pju2xb.jpeg" alt="Promo 2 x 1 Adaptador Leyenda 65W" loading="lazy" /></a>
+      <span class="name">Promo 2 x 1 Adaptador Leyenda 65W</span>
+      <span class="price">$ 11.000</span>
+      
+    </div><div class="item" id="p-a9d8884b-07b4-43d0-b78b-6ae61ff8bcc3">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848671886-8onmk40on1e.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848671886-8onmk40on1e.jpeg" alt="Cargador Raptor Tipo C" loading="lazy" /></a>
+      <span class="name">Cargador Raptor Tipo C</span>
+      <span class="price">$ 11.000</span>
+      
+    </div><div class="item" id="p-447a74a1-0aa3-4d9f-8b05-f75f3b05c940">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848692928-v06lmpwfosa.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848692928-v06lmpwfosa.jpeg" alt="Cargadores Realidad Mixor" loading="lazy" /></a>
+      <span class="name">Cargadores Realidad Mixor</span>
+      <span class="price">$ 7.700</span>
+      
+    </div><div class="item" id="p-e3ec4e19-c2bd-4584-a92b-1599ec7a8265">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848793860-ycx8ainephm.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848793860-ycx8ainephm.jpeg" alt="Cargador Samsung 15W Micro USB (V8)" loading="lazy" /></a>
+      <span class="name">Cargador Samsung 15W Micro USB (V8)</span>
+      <span class="price">$ 8.800</span>
+      
+    </div><div class="item" id="p-04c0139f-87d0-4357-a3b6-f5ba1ffcab07">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848822540-ryexu9mcqed.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848822540-ryexu9mcqed.jpeg" alt="Cargador inalámbrico imantado XPIRAL" loading="lazy" /></a>
+      <span class="name">Cargador inalámbrico imantado XPIRAL</span>
+      <span class="price">$ 11.000</span>
+      
+    </div><div class="item" id="p-c7446bee-f8ef-407a-a09c-42276db16c7f">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848878697-9282qva63xf.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848878697-9282qva63xf.jpeg" alt="Adaptador Optimum con entrada Tipo C" loading="lazy" /></a>
+      <span class="name">Adaptador Optimum con entrada Tipo C</span>
+      <span class="price">$ 8.800</span>
+      
+    </div><div class="item" id="p-25578273-f0f8-4131-b123-f72daeffe9d7">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848926508-xvs522ujujj.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792848926508-xvs522ujujj.jpeg" alt="Soporte TV Giratorio 32-55 pulgadas" loading="lazy" /></a>
+      <span class="name">Soporte TV Giratorio 32-55 pulgadas</span>
+      <span class="price">$ 19.800</span>
+      
+    </div><div class="item" id="p-01cdba6b-dd12-4bcb-8150-945d1b60b6b3">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792856670270-vkeng8mgsck.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/703f783b-7bfd-4bd4-bbc0-fa11c7e86f03/products/1792856670270-vkeng8mgsck.jpeg" alt="Soporte TV Fijo 26-63 pulgadas" loading="lazy" /></a>
+      <span class="name">Soporte TV Fijo 26-63 pulgadas</span>
+      <span class="price">$ 12.100</span>
+      
+    </div></div></div>
 <a class="btn btn-green" href="https://wa.me/3415635868?text=Hola%2C%20te%20escribo%20desde%20tu%20p%C3%A1gina%20de%20Activa%20Local.">Escribir por WhatsApp</a>
 <a class="btn btn-brand" href="activavgg://cliente/negocio/b72cb85e-c73b-483c-b38b-def5a1f6490c">Ver en la app Activa Local</a>
+<a class="btn btn-outline" href="https://apps.apple.com/ar/app/id6818667181">¿No la tenés? Descargar para iPhone</a>
+<a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.activalocal.app">Descargar para Android</a>
 
 <p class="footer">Powered by <a href="https://github.com/josiasbongiovanni-cmd/activa-local-web">Activa Local</a></p>
 </div>

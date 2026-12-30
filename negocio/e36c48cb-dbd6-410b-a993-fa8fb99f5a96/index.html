@@ -32,17 +32,25 @@
   .price { font-weight: 600; color: var(--muted); }
   .footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 24px; }
   .footer a { color: var(--brand); font-weight: 600; }
+  .back { display: inline-block; font-size: 14px; font-weight: 600; color: var(--brand); margin-bottom: 12px; }
+  .catalog { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .item { display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; line-height: 1.35; overflow-wrap: anywhere; }
+  .item img, .item .noimg { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; background: var(--line); }
+  .item .noimg { display: flex; align-items: center; justify-content: center; font-size: 40px; }
+  .tag { align-self: flex-start; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--line); color: var(--muted); }
+  .tag.sale { background: #FFE7DA; color: #B84B1A; }
 </style>
 </head>
 <body>
 <div class="wrap">
 
+<a class="back" href="../../">← Activa Local</a>
 <div class="card">
   <div class="header">
     <img class="logo" src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/logos/1790721356995-e0ye9cv0vgl.jpeg" alt="A puro mate.ma" />
     <div>
       <h1>A puro mate.ma</h1>
-      <div class="cat">Venta de todo tipo de elementos materos · Villa Gobernador Gálvez</div>
+      <div class="cat">Venta de todo tipo de elementos materos</div>
     </div>
   </div>
   <p class="desc">🧉 Todo para tu ritual matero | Mates • Termos • Yerbas • Bombillas • Canastos y más 🤎 Calidad, variedad y mucho amor por el mate🧉✨️📩
@@ -54,9 +62,151 @@
   <div class="meta-row">🕒 Lunes a viernes 10 a 18 y sábados 10 a 14</div>
   
 </div>
-<div class="card"><strong>Catálogo</strong><div class="product" id="p-1edb3424-d29a-4e86-acfc-c938e4c7e73b"><span>Camionero de algarrobo con virola de acero</span><span class="price">$ 19.260</span></div><div class="product" id="p-6328f9d9-88c8-41d1-bf02-59a52e5327ae"><span>Camionero deluxe con cuero liso</span><span class="price">$ 26.000</span></div><div class="product" id="p-48003c24-65a2-4419-8596-96e7b9e9d11f"><span>Camionero de calabaza con curro liso y virola de acero lisa</span><span class="price">$ 27.350</span></div><div class="product" id="p-c6aa1682-19ec-4033-a44d-76ecf098e92b"><span>Camionero de calabaza con virola cincelada y cuero liso</span><span class="price">$ 31.950</span></div><div class="product" id="p-9283e39a-a5cf-488e-b53c-bf5442b1bca3"><span>Imperial de calabaza,cuero liso,virola de acero y guarda de alpaca cincelada</span><span class="price">$ 26.950</span></div><div class="product" id="p-84c2e7a4-74ac-4a9a-952e-d554e91b4adf"><span>Imperial cuero liso,virola y guarda de acero cincelada</span><span class="price">$ 27.950</span></div><div class="product" id="p-fa075798-f14c-4ff9-9a89-6c619bc63bff"><span>Imperial premium,cuero dibujado,virola de alpaca cincelada y guarda cincelada con cuero dibujado</span><span class="price">$ 59.940</span></div><div class="product" id="p-d91f9676-c61c-436d-8ad5-09e0f88e6e7e"><span>Imperial roma,cuero dibujado,guarda de acero cincelado y virola de alpaca lisa</span><span class="price">$ 54.850</span></div><div class="product" id="p-0f9c478a-8aa6-43fc-8965-032267fc630d"><span>Imperial base de cuero dibujado,guarda cincelada y virola lisa</span><span class="price">$ 58.500</span></div><div class="product" id="p-0323eed3-ad15-430c-b42b-088a8504252d"><span>Imperial cuero liso guarda con clip del sol y guarda cincelada y virola lisa</span><span class="price">$ 59.760</span></div><div class="product" id="p-706d87de-6a95-4492-9aa6-7b054e61e4cf"><span>Imperial calabaza cuero argentina guarda cincelada y virola lisa</span><span class="price">$ 50.400</span></div><div class="product" id="p-0adcd31d-688b-4c10-9989-58d32b61cb19"><span>Imperial calabaza,cuero argentina clip 10,guarda cincelada y virola lisa</span><span class="price">$ 57.800</span></div></div>
+<div class="card"><strong>Catálogo</strong><div class="catalog"><div class="item" id="p-1edb3424-d29a-4e86-acfc-c938e4c7e73b">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790716999908-d5h03xqi9sr.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790716999908-d5h03xqi9sr.jpeg" alt="Camionero de algarrobo con virola de acero" loading="lazy" /></a>
+      <span class="name">Camionero de algarrobo con virola de acero</span>
+      <span class="price">$ 19.260</span>
+      
+    </div><div class="item" id="p-6328f9d9-88c8-41d1-bf02-59a52e5327ae">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790717387743-ricn4raootf.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790717387743-ricn4raootf.jpeg" alt="Camionero deluxe con cuero liso" loading="lazy" /></a>
+      <span class="name">Camionero deluxe con cuero liso</span>
+      <span class="price">$ 26.000</span>
+      
+    </div><div class="item" id="p-48003c24-65a2-4419-8596-96e7b9e9d11f">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790717529279-6qr3tcon4d8.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790717529279-6qr3tcon4d8.jpeg" alt="Camionero de calabaza con curro liso y virola de acero lisa" loading="lazy" /></a>
+      <span class="name">Camionero de calabaza con curro liso y virola de acero lisa</span>
+      <span class="price">$ 27.350</span>
+      
+    </div><div class="item" id="p-c6aa1682-19ec-4033-a44d-76ecf098e92b">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790717627870-zartzabpie.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790717627870-zartzabpie.jpeg" alt="Camionero de calabaza con virola cincelada y cuero liso" loading="lazy" /></a>
+      <span class="name">Camionero de calabaza con virola cincelada y cuero liso</span>
+      <span class="price">$ 31.950</span>
+      
+    </div><div class="item" id="p-9283e39a-a5cf-488e-b53c-bf5442b1bca3">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790717735751-5vzxnerj757.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790717735751-5vzxnerj757.jpeg" alt="Imperial de calabaza,cuero liso,virola de acero y guarda de alpaca cincelada" loading="lazy" /></a>
+      <span class="name">Imperial de calabaza,cuero liso,virola de acero y guarda de alpaca cincelada</span>
+      <span class="price">$ 26.950</span>
+      
+    </div><div class="item" id="p-84c2e7a4-74ac-4a9a-952e-d554e91b4adf">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790717923021-ftl6y2vmw7.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790717923021-ftl6y2vmw7.jpeg" alt="Imperial cuero liso,virola y guarda de acero cincelada" loading="lazy" /></a>
+      <span class="name">Imperial cuero liso,virola y guarda de acero cincelada</span>
+      <span class="price">$ 27.950</span>
+      
+    </div><div class="item" id="p-fa075798-f14c-4ff9-9a89-6c619bc63bff">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790718146214-p4y9kzb0v6s.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790718146214-p4y9kzb0v6s.jpeg" alt="Imperial premium,cuero dibujado,virola de alpaca cincelada y guarda cincelada con cuero dibujado" loading="lazy" /></a>
+      <span class="name">Imperial premium,cuero dibujado,virola de alpaca cincelada y guarda cincelada con cuero dibujado</span>
+      <span class="price">$ 59.940</span>
+      
+    </div><div class="item" id="p-d91f9676-c61c-436d-8ad5-09e0f88e6e7e">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790718424430-jcri4v0c2q.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790718424430-jcri4v0c2q.jpeg" alt="Imperial roma,cuero dibujado,guarda de acero cincelado y virola de alpaca lisa" loading="lazy" /></a>
+      <span class="name">Imperial roma,cuero dibujado,guarda de acero cincelado y virola de alpaca lisa</span>
+      <span class="price">$ 54.850</span>
+      
+    </div><div class="item" id="p-0f9c478a-8aa6-43fc-8965-032267fc630d">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790718786258-2ozpclys6yq.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790718786258-2ozpclys6yq.jpeg" alt="Imperial base de cuero dibujado,guarda cincelada y virola lisa" loading="lazy" /></a>
+      <span class="name">Imperial base de cuero dibujado,guarda cincelada y virola lisa</span>
+      <span class="price">$ 58.500</span>
+      
+    </div><div class="item" id="p-0323eed3-ad15-430c-b42b-088a8504252d">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790718938943-krldii19ej.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790718938943-krldii19ej.jpeg" alt="Imperial cuero liso guarda con clip del sol y guarda cincelada y virola lisa" loading="lazy" /></a>
+      <span class="name">Imperial cuero liso guarda con clip del sol y guarda cincelada y virola lisa</span>
+      <span class="price">$ 59.760</span>
+      
+    </div><div class="item" id="p-706d87de-6a95-4492-9aa6-7b054e61e4cf">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790719133522-qzl3ebcka6q.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790719133522-qzl3ebcka6q.jpeg" alt="Imperial calabaza cuero argentina guarda cincelada y virola lisa" loading="lazy" /></a>
+      <span class="name">Imperial calabaza cuero argentina guarda cincelada y virola lisa</span>
+      <span class="price">$ 50.400</span>
+      
+    </div><div class="item" id="p-0adcd31d-688b-4c10-9989-58d32b61cb19">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790719299336-0twrl7vymto.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790719299336-0twrl7vymto.jpeg" alt="Imperial calabaza,cuero argentina clip 10,guarda cincelada y virola lisa" loading="lazy" /></a>
+      <span class="name">Imperial calabaza,cuero argentina clip 10,guarda cincelada y virola lisa</span>
+      <span class="price">$ 57.800</span>
+      
+    </div><div class="item" id="p-1c752ad8-b507-4444-adb7-49a9ed6c604a">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790719430172-2nf1a6t031t.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790719430172-2nf1a6t031t.jpeg" alt="Torpedo cuero liso y virola de acero" loading="lazy" /></a>
+      <span class="name">Torpedo cuero liso y virola de acero</span>
+      <span class="price">$ 30.000</span>
+      
+    </div><div class="item" id="p-0ea2f127-ca23-4a6e-86ca-c5904315ca40">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790719550282-y45h9co20xd.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790719550282-y45h9co20xd.jpeg" alt="Torpedo cuero liso y virola de alpaca cincelada" loading="lazy" /></a>
+      <span class="name">Torpedo cuero liso y virola de alpaca cincelada</span>
+      <span class="price">$ 33.555</span>
+      
+    </div><div class="item" id="p-68a0cc48-bc52-4dea-94be-19f7cb63a269">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790719632431-lv3cjf6fhj.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790719632431-lv3cjf6fhj.jpeg" alt="Topedo calabaza cuero lacre y virola de alpaca cincelada" loading="lazy" /></a>
+      <span class="name">Topedo calabaza cuero lacre y virola de alpaca cincelada</span>
+      <span class="price">$ 69.390</span>
+      
+    </div><div class="item" id="p-e80ffcfb-8043-472d-96db-e45b7c525044">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790719732005-8dt49ezozsm.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790719732005-8dt49ezozsm.jpeg" alt="Imperial calabaza,guarda cincelada,virola lisa y botitas" loading="lazy" /></a>
+      <span class="name">Imperial calabaza,guarda cincelada,virola lisa y botitas</span>
+      <span class="price">$ 52.800</span>
+      
+    </div><div class="item" id="p-9c3b4256-18ab-44e3-a785-b11e555122b7">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790719884957-x6a0t719g0f.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790719884957-x6a0t719g0f.jpeg" alt="Imperial calabaza guarda de bronce cincelada,virola lisa y botitas de bronce" loading="lazy" /></a>
+      <span class="name">Imperial calabaza guarda de bronce cincelada,virola lisa y botitas de bronce</span>
+      <span class="price">$ 55.800</span>
+      
+    </div><div class="item" id="p-9e5c171a-181b-4488-a5e8-38d8b167e51b">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790719981991-qt39sw37o9.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790719981991-qt39sw37o9.jpeg" alt="Torpedo calabaza, botitas de bronce,virola cincelada de bronce y curro dibujado" loading="lazy" /></a>
+      <span class="name">Torpedo calabaza, botitas de bronce,virola cincelada de bronce y curro dibujado</span>
+      <span class="price">$ 49.980</span>
+      
+    </div><div class="item" id="p-c007a3ed-ad59-4957-9302-e7c917168ada">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790720113271-t283p2aouy.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790720113271-t283p2aouy.jpeg" alt="Torpedo calabaza,virola bronce cincelada" loading="lazy" /></a>
+      <span class="name">Torpedo calabaza,virola bronce cincelada</span>
+      <span class="price">$ 36.200</span>
+      
+    </div><div class="item" id="p-464fbd98-7506-4fa0-bb8c-a51b60391b4c">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790720305073-tb41hbv2ksg.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790720305073-tb41hbv2ksg.jpeg" alt="Torpedo roma calabaza,cuero dibujado,virola de alpaca cincelada" loading="lazy" /></a>
+      <span class="name">Torpedo roma calabaza,cuero dibujado,virola de alpaca cincelada</span>
+      <span class="price">$ 49.860</span>
+      
+    </div><div class="item" id="p-66d305bd-8780-4264-a3cc-825da2ad6bd7">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790720471597-xdf52aoeagi.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790720471597-xdf52aoeagi.jpeg" alt="Bombilla de alpaca corta" loading="lazy" /></a>
+      <span class="name">Bombilla de alpaca corta</span>
+      <span class="price">$ 28.800</span>
+      
+    </div><div class="item" id="p-495a2fba-a229-4dd2-9fb8-144d73d21334">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790720558400-mly2hw3d4z.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790720558400-mly2hw3d4z.jpeg" alt="Torpedo calabaza,cuero argentina y virola alpaca cincelada" loading="lazy" /></a>
+      <span class="name">Torpedo calabaza,cuero argentina y virola alpaca cincelada</span>
+      <span class="price">$ 54.400</span>
+      
+    </div><div class="item" id="p-f6c0fc52-07f7-4e24-b7a4-9802441dc982">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790720714597-j9nc79os7qn.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790720714597-j9nc79os7qn.jpeg" alt="Torpedo calabaza cuero argentina clip 10 virola alpaca cincelada" loading="lazy" /></a>
+      <span class="name">Torpedo calabaza cuero argentina clip 10 virola alpaca cincelada</span>
+      <span class="price">$ 59.860</span>
+      
+    </div><div class="item" id="p-f5351e8f-0b78-4051-9819-dde81f613234">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790720833361-eomfs76dbl5.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790720833361-eomfs76dbl5.jpeg" alt="Torpedo calabaza cuero dibujado,virola de bronce cincelado" loading="lazy" /></a>
+      <span class="name">Torpedo calabaza cuero dibujado,virola de bronce cincelado</span>
+      <span class="price">$ 41.100</span>
+      
+    </div><div class="item" id="p-7b284fcb-c5cd-4acd-b6c9-7a9f2d040912">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790720950937-7xuhl8fvnpl.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790720950937-7xuhl8fvnpl.jpeg" alt="Torpedo calabaza cuero dibujado,virola de alpaca cincelada" loading="lazy" /></a>
+      <span class="name">Torpedo calabaza cuero dibujado,virola de alpaca cincelada</span>
+      <span class="price">$ 41.100</span>
+      
+    </div><div class="item" id="p-380e1256-2988-4a89-80af-aa448aaaf400">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790721092481-rlsae48neb.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790721092481-rlsae48neb.jpeg" alt="Ranchero" loading="lazy" /></a>
+      <span class="name">Ranchero</span>
+      <span class="price">$ 36.000</span>
+      
+    </div><div class="item" id="p-049235db-5e7e-4d68-a68a-df0c4318dd08">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790721215902-fu5qhk5xgp.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790721215902-fu5qhk5xgp.jpeg" alt="Yerberas" loading="lazy" /></a>
+      <span class="name">Yerberas</span>
+      <span class="price">$ 10.000</span>
+      
+    </div><div class="item" id="p-ce8de482-ba25-4d09-8d36-89b174ebcf21">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790721448298-rxn5q3nt8uq.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/0697e1d2-143e-4634-baa8-c005ee271d50/products/1790721448298-rxn5q3nt8uq.jpeg" alt="Termo stanley system" loading="lazy" /></a>
+      <span class="name">Termo stanley system</span>
+      <span class="price">$ 50.000</span>
+      
+    </div></div></div>
 <a class="btn btn-green" href="https://wa.me/3412815834?text=Hola%2C%20te%20escribo%20desde%20tu%20p%C3%A1gina%20de%20Activa%20Local.">Escribir por WhatsApp</a>
 <a class="btn btn-brand" href="activavgg://cliente/negocio/e36c48cb-dbd6-410b-a993-fa8fb99f5a96">Ver en la app Activa Local</a>
+<a class="btn btn-outline" href="https://apps.apple.com/ar/app/id6818667181">¿No la tenés? Descargar para iPhone</a>
+<a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.activalocal.app">Descargar para Android</a>
 
 <p class="footer">Powered by <a href="https://github.com/josiasbongiovanni-cmd/activa-local-web">Activa Local</a></p>
 </div>

@@ -29,17 +29,25 @@ Diseñamos y hacemos realidad tus ideas en papel." />
   .price { font-weight: 600; color: var(--muted); }
   .footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 24px; }
   .footer a { color: var(--brand); font-weight: 600; }
+  .back { display: inline-block; font-size: 14px; font-weight: 600; color: var(--brand); margin-bottom: 12px; }
+  .catalog { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .item { display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; line-height: 1.35; overflow-wrap: anywhere; }
+  .item img, .item .noimg { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; background: var(--line); }
+  .item .noimg { display: flex; align-items: center; justify-content: center; font-size: 40px; }
+  .tag { align-self: flex-start; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--line); color: var(--muted); }
+  .tag.sale { background: #FFE7DA; color: #B84B1A; }
 </style>
 </head>
 <body>
 <div class="wrap">
 
+<a class="back" href="../../">← Activa Local</a>
 <div class="card">
   <div class="header">
     <img class="logo" src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/153000ce-efb5-4313-86cb-0513ace4de6e/logos/1790643719476-12hr34krbsp.jpeg" alt="Hijas del Rey | Papelería creativa" />
     <div>
       <h1>Hijas del Rey | Papelería creativa</h1>
-      <div class="cat">Papeleria para negocios, eventos, y escolar. · Villa Gobernador Gálvez</div>
+      <div class="cat">Papeleria para negocios, eventos, y escolar.</div>
     </div>
   </div>
   <p class="desc">✨️ Imprimimos tus ideas
@@ -48,9 +56,36 @@ Diseñamos y hacemos realidad tus ideas en papel.</p>
   <div class="meta-row">🕒 Lun a Vie · 9:00 a 18:00</div>
   
 </div>
-<div class="card"><strong>Catálogo</strong><div class="product" id="p-3ab7e7e6-35ea-4b67-b5e8-d39452edec2a"><span>Tarjetas QR Instacard</span><span class="price">$ 20.000</span></div><div class="product" id="p-5451fe92-c258-40d6-a1f4-b3275076d083"><span>Tarjetas agradecimiento</span><span class="price">$ 15.000</span></div><div class="product" id="p-443e1262-6e1b-482c-a762-531009d86a39"><span>Tarjetas Instructivos</span><span class="price">$ 15.000</span></div><div class="product" id="p-244e227e-af3e-4884-8d24-c57046bfa9bb"><span>Stickers cierra bolsas</span><span class="price">$ 7.000</span></div><div class="product" id="p-460b811c-6812-4d7a-ad08-cb9f0b0ad471"><span>Tags Etiquetas</span><span class="price">$ 13.000</span></div></div>
+<div class="card"><strong>Catálogo</strong><div class="catalog"><div class="item" id="p-3ab7e7e6-35ea-4b67-b5e8-d39452edec2a">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/153000ce-efb5-4313-86cb-0513ace4de6e/products/1790696872710-cu14tckk6u.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/153000ce-efb5-4313-86cb-0513ace4de6e/products/1790696872710-cu14tckk6u.jpeg" alt="Tarjetas QR Instacard" loading="lazy" /></a>
+      <span class="name">Tarjetas QR Instacard</span>
+      <span class="price">$ 20.000</span>
+      
+    </div><div class="item" id="p-5451fe92-c258-40d6-a1f4-b3275076d083">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/153000ce-efb5-4313-86cb-0513ace4de6e/products/1790697019448-7nsys4u8id7.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/153000ce-efb5-4313-86cb-0513ace4de6e/products/1790697019448-7nsys4u8id7.jpeg" alt="Tarjetas agradecimiento" loading="lazy" /></a>
+      <span class="name">Tarjetas agradecimiento</span>
+      <span class="price">$ 15.000</span>
+      
+    </div><div class="item" id="p-443e1262-6e1b-482c-a762-531009d86a39">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/153000ce-efb5-4313-86cb-0513ace4de6e/products/1790697102000-l6vxi3plf2.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/153000ce-efb5-4313-86cb-0513ace4de6e/products/1790697102000-l6vxi3plf2.jpeg" alt="Tarjetas Instructivos" loading="lazy" /></a>
+      <span class="name">Tarjetas Instructivos</span>
+      <span class="price">$ 15.000</span>
+      
+    </div><div class="item" id="p-244e227e-af3e-4884-8d24-c57046bfa9bb">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/153000ce-efb5-4313-86cb-0513ace4de6e/products/1790697273657-hw7l08fjug.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/153000ce-efb5-4313-86cb-0513ace4de6e/products/1790697273657-hw7l08fjug.jpeg" alt="Stickers cierra bolsas" loading="lazy" /></a>
+      <span class="name">Stickers cierra bolsas</span>
+      <span class="price">$ 7.000</span>
+      
+    </div><div class="item" id="p-460b811c-6812-4d7a-ad08-cb9f0b0ad471">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/153000ce-efb5-4313-86cb-0513ace4de6e/products/1790697356692-g5pg844brvu.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/153000ce-efb5-4313-86cb-0513ace4de6e/products/1790697356692-g5pg844brvu.jpeg" alt="Tags Etiquetas" loading="lazy" /></a>
+      <span class="name">Tags Etiquetas</span>
+      <span class="price">$ 13.000</span>
+      
+    </div></div></div>
 <a class="btn btn-green" href="https://wa.me/3416270300?text=Hola%2C%20te%20escribo%20desde%20tu%20p%C3%A1gina%20de%20Activa%20Local.">Escribir por WhatsApp</a>
 <a class="btn btn-brand" href="activavgg://cliente/negocio/445dcfb0-c88f-4502-a148-3dddeb700409">Ver en la app Activa Local</a>
+<a class="btn btn-outline" href="https://apps.apple.com/ar/app/id6818667181">¿No la tenés? Descargar para iPhone</a>
+<a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.activalocal.app">Descargar para Android</a>
 
 <p class="footer">Powered by <a href="https://github.com/josiasbongiovanni-cmd/activa-local-web">Activa Local</a></p>
 </div>

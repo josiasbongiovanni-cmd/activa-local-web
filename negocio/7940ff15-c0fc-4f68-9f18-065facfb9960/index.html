@@ -29,17 +29,25 @@ Elegí tu accesorio favorito o hacé un regalito especial 🎀✨
   .price { font-weight: 600; color: var(--muted); }
   .footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 24px; }
   .footer a { color: var(--brand); font-weight: 600; }
+  .back { display: inline-block; font-size: 14px; font-weight: 600; color: var(--brand); margin-bottom: 12px; }
+  .catalog { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .item { display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; line-height: 1.35; overflow-wrap: anywhere; }
+  .item img, .item .noimg { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; background: var(--line); }
+  .item .noimg { display: flex; align-items: center; justify-content: center; font-size: 40px; }
+  .tag { align-self: flex-start; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--line); color: var(--muted); }
+  .tag.sale { background: #FFE7DA; color: #B84B1A; }
 </style>
 </head>
 <body>
 <div class="wrap">
 
+<a class="back" href="../../">← Activa Local</a>
 <div class="card">
   <div class="header">
     <img class="logo" src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/logos/1792534049580-ojdts288x6a.jpeg" alt="Lu accesorios" />
     <div>
       <h1>Lu accesorios</h1>
-      <div class="cat">Salud, Belleza y Cuidado Personal · Villa Gobernador Gálvez</div>
+      <div class="cat">Salud, Belleza y Cuidado Personal</div>
     </div>
   </div>
   <p class="desc">💎 Joyería, Bijouterie &amp; Belleza 💅🏻
@@ -48,9 +56,146 @@ Elegí tu accesorio favorito o hacé un regalito especial 🎀✨
   <div class="meta-row">🕒 Lun a Sáb · 9:00 a 20:00</div>
   
 </div>
-<div class="card"><strong>Catálogo</strong><div class="product" id="p-17a0afbe-6b8f-4453-9227-62dd1e3b61d9"><span>Collar Tulipán 🌷 Acero Blanco✨</span><span class="price">$ 5.000</span></div><div class="product" id="p-d270df4c-8719-48bc-b69d-96e3c9b0abfc"><span>Collar Strass Acero quirúrgico 🤍</span><span class="price">$ 5.500</span></div><div class="product" id="p-4f57677a-57ac-4cab-83f2-5bc25f84a9b7"><span>Conjunto Darla gota Rosa</span><span class="price">$ 3.800</span></div><div class="product" id="p-52d16f86-9995-44ae-8984-105326e2a72d"><span>Collar Flor</span><span class="price">$ 4.500</span></div><div class="product" id="p-11afa648-2a89-4b15-b547-7d480899d550"><span>Conjunto Acero Blanco Uma</span><span class="price">$ 4.800</span></div><div class="product" id="p-d9e82414-693f-49c5-a19a-e0868cea9d2f"><span>Collar Acero Dorado</span><span class="price">$ 4.800</span></div><div class="product" id="p-b17341e3-4b16-49de-a3a9-12e7f21d8655"><span>Collar corazón</span><span class="price">$ 4.000</span></div><div class="product" id="p-f7aca8b8-3fdc-4746-bde7-3b68bf910c95"><span>Collar butterfly</span><span class="price">$ 3.800</span></div><div class="product" id="p-ea1d30d3-e2cb-4c39-b0e9-2dba1f005270"><span>Pulsera bolitas</span><span class="price">$ 2.500</span></div><div class="product" id="p-a75f9430-3210-4614-9dca-1901cc497546"><span>Pulsera Strass con corazoncitos grabados 💛✨</span><span class="price">$ 4.500</span></div><div class="product" id="p-600c354a-8c29-425f-93aa-280f92f15a27"><span>Pulsera Acero Dorado</span><span class="price">$ 3.000</span></div><div class="product" id="p-d4c4f117-1499-4f32-9d71-b59639887e90"><span>Pulseras Acero (Blanco/quirúrgico)🤍✨</span><span class="price">$ 2.500</span></div></div>
+<div class="card"><strong>Catálogo</strong><div class="catalog"><div class="item" id="p-17a0afbe-6b8f-4453-9227-62dd1e3b61d9">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792548277126-479jye27ouw.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792548277126-479jye27ouw.jpeg" alt="Collar Tulipán 🌷 Acero Blanco✨" loading="lazy" /></a>
+      <span class="name">Collar Tulipán 🌷 Acero Blanco✨</span>
+      <span class="price">$ 5.000</span>
+      
+    </div><div class="item" id="p-d270df4c-8719-48bc-b69d-96e3c9b0abfc">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792548102843-2ldipocs3dm.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792548102843-2ldipocs3dm.jpeg" alt="Collar Strass Acero quirúrgico 🤍" loading="lazy" /></a>
+      <span class="name">Collar Strass Acero quirúrgico 🤍</span>
+      <span class="price">$ 5.500</span>
+      
+    </div><div class="item" id="p-4f57677a-57ac-4cab-83f2-5bc25f84a9b7">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792622355660-vjvoh8lczt.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792622355660-vjvoh8lczt.jpeg" alt="Conjunto Darla gota Rosa" loading="lazy" /></a>
+      <span class="name">Conjunto Darla gota Rosa</span>
+      <span class="price">$ 3.800</span>
+      
+    </div><div class="item" id="p-52d16f86-9995-44ae-8984-105326e2a72d">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792637214163-u2aohtmc0em.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792637214163-u2aohtmc0em.jpeg" alt="Collar Flor" loading="lazy" /></a>
+      <span class="name">Collar Flor</span>
+      <span class="price">$ 4.500</span>
+      
+    </div><div class="item" id="p-11afa648-2a89-4b15-b547-7d480899d550">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792534890220-9sjbfqehm89.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792534890220-9sjbfqehm89.jpeg" alt="Conjunto Acero Blanco Uma" loading="lazy" /></a>
+      <span class="name">Conjunto Acero Blanco Uma</span>
+      <span class="price">$ 4.800</span>
+      
+    </div><div class="item" id="p-d9e82414-693f-49c5-a19a-e0868cea9d2f">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792546733107-3pnrr8eigp9.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792546733107-3pnrr8eigp9.jpeg" alt="Collar Acero Dorado" loading="lazy" /></a>
+      <span class="name">Collar Acero Dorado</span>
+      <span class="price">$ 4.800</span>
+      
+    </div><div class="item" id="p-b17341e3-4b16-49de-a3a9-12e7f21d8655">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792636078208-9ylrbtvmst5.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792636078208-9ylrbtvmst5.jpeg" alt="Collar corazón" loading="lazy" /></a>
+      <span class="name">Collar corazón</span>
+      <span class="price">$ 4.000</span>
+      
+    </div><div class="item" id="p-f7aca8b8-3fdc-4746-bde7-3b68bf910c95">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792549287870-ni2tjj9j81.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792549287870-ni2tjj9j81.jpeg" alt="Collar butterfly" loading="lazy" /></a>
+      <span class="name">Collar butterfly</span>
+      <span class="price">$ 3.800</span>
+      
+    </div><div class="item" id="p-ea1d30d3-e2cb-4c39-b0e9-2dba1f005270">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792549025717-d0jtakmcek9.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792549025717-d0jtakmcek9.jpeg" alt="Pulsera bolitas" loading="lazy" /></a>
+      <span class="name">Pulsera bolitas</span>
+      <span class="price">$ 2.500</span>
+      
+    </div><div class="item" id="p-a75f9430-3210-4614-9dca-1901cc497546">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792548850708-535013f4fmq.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792548850708-535013f4fmq.jpeg" alt="Pulsera Strass con corazoncitos grabados 💛✨" loading="lazy" /></a>
+      <span class="name">Pulsera Strass con corazoncitos grabados 💛✨</span>
+      <span class="price">$ 4.500</span>
+      
+    </div><div class="item" id="p-600c354a-8c29-425f-93aa-280f92f15a27">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792534928709-sw0j4pjcqah.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792534928709-sw0j4pjcqah.jpeg" alt="Pulsera Acero Dorado" loading="lazy" /></a>
+      <span class="name">Pulsera Acero Dorado</span>
+      <span class="price">$ 3.000</span>
+      
+    </div><div class="item" id="p-d4c4f117-1499-4f32-9d71-b59639887e90">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792547697950-x7ouyt17gkb.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792547697950-x7ouyt17gkb.jpeg" alt="Pulseras Acero (Blanco/quirúrgico)🤍✨" loading="lazy" /></a>
+      <span class="name">Pulseras Acero (Blanco/quirúrgico)🤍✨</span>
+      <span class="price">$ 2.500</span>
+      
+    </div><div class="item" id="p-4e1addb4-27b5-4b4d-aee3-45c086f0b740">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792622617405-vll2w2vwdw9.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792622617405-vll2w2vwdw9.jpeg" alt="Pulsera eslabon" loading="lazy" /></a>
+      <span class="name">Pulsera eslabon</span>
+      <span class="price">$ 3.800</span>
+      
+    </div><div class="item" id="p-deec4def-db3c-40c0-a2b3-9e5bacbbebdc">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792622043827-p4ugjsnx4.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792622043827-p4ugjsnx4.jpeg" alt="Pulsera Acero quirúrgico ✨" loading="lazy" /></a>
+      <span class="name">Pulsera Acero quirúrgico ✨</span>
+      <span class="price">$ 2.500</span>
+      
+    </div><div class="item" id="p-ed5ecdb9-676e-4b7e-80cc-2da67a723651">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792549510225-vo6cih8j7k.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792549510225-vo6cih8j7k.jpeg" alt="Aros Aura strass (Rosa)" loading="lazy" /></a>
+      <span class="name">Aros Aura strass (Rosa)</span>
+      <span class="price">$ 5.000</span>
+      
+    </div><div class="item" id="p-a1cd524f-a38c-405b-8173-1cdc63621cc6">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792547541233-c1pz0ddi1vk.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792547541233-c1pz0ddi1vk.jpeg" alt="Aros clip doble trébol Acero dorado" loading="lazy" /></a>
+      <span class="name">Aros clip doble trébol Acero dorado</span>
+      <span class="price">$ 4.800</span>
+      
+    </div><div class="item" id="p-9a52c44f-ac91-4baa-9f76-5c0ad17ceea6">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792535023647-utzwdsyvjs.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792535023647-utzwdsyvjs.jpeg" alt="Aros Acero Dorado Strass" loading="lazy" /></a>
+      <span class="name">Aros Acero Dorado Strass</span>
+      <span class="price">$ 5.000</span>
+      
+    </div><div class="item" id="p-c7cb1165-a507-4eff-a51e-651e0094901f">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792636246178-rcn8d7gxvvo.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792636246178-rcn8d7gxvvo.jpeg" alt="Aros Glos corazón Resina" loading="lazy" /></a>
+      <span class="name">Aros Glos corazón Resina</span>
+      <span class="price">$ 3.500</span>
+      
+    </div><div class="item" id="p-f9f25401-5654-4e94-9760-e5db003c4a1a">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792548589683-hg8l62w44zi.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792548589683-hg8l62w44zi.jpeg" alt="Argollitas Strass ✨" loading="lazy" /></a>
+      <span class="name">Argollitas Strass ✨</span>
+      <span class="price">$ 5.000</span>
+      
+    </div><div class="item" id="p-150da087-66ec-4442-9fb6-73bc297ccfd2">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792549199681-f2zanqk8h64.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792549199681-f2zanqk8h64.jpeg" alt="Aros clip corazón Strass" loading="lazy" /></a>
+      <span class="name">Aros clip corazón Strass</span>
+      <span class="price">$ 5.500</span>
+      
+    </div><div class="item" id="p-225f940c-3221-4b27-beb8-2e62e67f5733">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792621801007-c7ck8rkeol.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792621801007-c7ck8rkeol.jpeg" alt="Aros triple gota ✨" loading="lazy" /></a>
+      <span class="name">Aros triple gota ✨</span>
+      <span class="price">$ 5.500</span>
+      
+    </div><div class="item" id="p-24e70d77-7557-4be0-82e5-3e53f52eaf9b">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792547979256-tcqcmlg6see.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792547979256-tcqcmlg6see.jpeg" alt="Anillo Acero Blanco corazones" loading="lazy" /></a>
+      <span class="name">Anillo Acero Blanco corazones</span>
+      <span class="price">$ 3.800</span>
+      
+    </div><div class="item" id="p-e0ae15c8-bfca-402b-b6c5-36c4e6126daa">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792549661002-4xkm6t2dxg5.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792549661002-4xkm6t2dxg5.jpeg" alt="Anillo florcitas con Strass" loading="lazy" /></a>
+      <span class="name">Anillo florcitas con Strass</span>
+      <span class="price">$ 3.500</span>
+      
+    </div><div class="item" id="p-07777906-e44e-4eef-80a3-335616621d5b">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792622187505-3dfyr8fu07c.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792622187505-3dfyr8fu07c.jpeg" alt="Anillo ✨" loading="lazy" /></a>
+      <span class="name">Anillo ✨</span>
+      <span class="price">$ 4.500</span>
+      
+    </div><div class="item" id="p-00d4cbad-8a37-44a6-be7b-05f5e09ac992">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792623199223-ql6nbiu5b8.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792623199223-ql6nbiu5b8.jpeg" alt="Chokers Corazón" loading="lazy" /></a>
+      <span class="name">Chokers Corazón</span>
+      <span class="price">$ 2.500</span>
+      
+    </div><div class="item" id="p-613f4f96-844a-4edb-865a-4e1698912011">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792637395224-vatnmksmc8.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1792637395224-vatnmksmc8.jpeg" alt="Cadenas acero quirúrgico" loading="lazy" /></a>
+      <span class="name">Cadenas acero quirúrgico</span>
+      <span class="price">$ 3.000</span>
+      
+    </div><div class="item" id="p-b23c70e4-3f8e-4c20-b3e6-54e9c578be08">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1793210990832-krx8d98pzjm.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/3c996ad7-d1aa-4690-95c9-f224b8586d11/products/1793210990832-krx8d98pzjm.jpeg" alt="Argollitas Clásicas" loading="lazy" /></a>
+      <span class="name">Argollitas Clásicas</span>
+      <span class="price">$ 2.800</span>
+      
+    </div></div></div>
 <a class="btn btn-green" href="https://wa.me/3416902210?text=Hola%2C%20te%20escribo%20desde%20tu%20p%C3%A1gina%20de%20Activa%20Local.">Escribir por WhatsApp</a>
 <a class="btn btn-brand" href="activavgg://cliente/negocio/7940ff15-c0fc-4f68-9f18-065facfb9960">Ver en la app Activa Local</a>
+<a class="btn btn-outline" href="https://apps.apple.com/ar/app/id6818667181">¿No la tenés? Descargar para iPhone</a>
+<a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.activalocal.app">Descargar para Android</a>
 
 <p class="footer">Powered by <a href="https://github.com/josiasbongiovanni-cmd/activa-local-web">Activa Local</a></p>
 </div>

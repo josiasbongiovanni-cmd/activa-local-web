@@ -28,17 +28,25 @@ Panes • Pepas • Budines • Muffins • Cookies" />
   .price { font-weight: 600; color: var(--muted); }
   .footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 24px; }
   .footer a { color: var(--brand); font-weight: 600; }
+  .back { display: inline-block; font-size: 14px; font-weight: 600; color: var(--brand); margin-bottom: 12px; }
+  .catalog { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .item { display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; line-height: 1.35; overflow-wrap: anywhere; }
+  .item img, .item .noimg { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; background: var(--line); }
+  .item .noimg { display: flex; align-items: center; justify-content: center; font-size: 40px; }
+  .tag { align-self: flex-start; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--line); color: var(--muted); }
+  .tag.sale { background: #FFE7DA; color: #B84B1A; }
 </style>
 </head>
 <body>
 <div class="wrap">
 
+<a class="back" href="../../">← Activa Local</a>
 <div class="card">
   <div class="header">
     <img class="logo" src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/9010387b-114b-4390-b06c-9787effc5339/logos/1790726625007-nhv8zde4pfq.jpeg" alt="Bienestar Nutrición" />
     <div>
       <h1>Bienestar Nutrición</h1>
-      <div class="cat">Dietética · Villa Gobernador Gálvez</div>
+      <div class="cat">Dietética</div>
     </div>
   </div>
   <p class="desc">Productos integrales 🌾
@@ -46,9 +54,36 @@ Panes • Pepas • Budines • Muffins • Cookies</p>
   <div class="meta-row">🕒 Lun a Dom · 9:00 a 18:00</div>
   
 </div>
-<div class="card"><strong>Catálogo</strong><div class="product" id="p-848fa08d-82b0-4c66-b8f0-aa59d3b1586e"><span>Galletitas de avena sabor naranja con chips X 10 u</span><span class="price">$ 5.000</span></div><div class="product" id="p-03a16b85-bda2-4a62-9db8-318ffce70502"><span>Pepas integrales membrillo/batata X 10 u</span><span class="price">$ 5.000</span></div><div class="product" id="p-23002731-5aa8-49d2-9ffa-20f3b7ba64a0"><span>Pan 100% integral X 850 grs</span><span class="price">$ 6.000</span></div><div class="product" id="p-aeae506f-134c-4511-8569-764517b13580"><span>Muffins de banana con chips X 10 u</span><span class="price">$ 6.000</span></div><div class="product" id="p-c825fb98-cfa7-40ee-8322-27fa5e7b840e"><span>Budín de fruta a elección</span><span class="price">$ 5.500</span></div></div>
+<div class="card"><strong>Catálogo</strong><div class="catalog"><div class="item" id="p-848fa08d-82b0-4c66-b8f0-aa59d3b1586e">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/9010387b-114b-4390-b06c-9787effc5339/products/1791471076837-7dm1pczoa6g.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/9010387b-114b-4390-b06c-9787effc5339/products/1791471076837-7dm1pczoa6g.jpeg" alt="Galletitas de avena sabor naranja con chips X 10 u" loading="lazy" /></a>
+      <span class="name">Galletitas de avena sabor naranja con chips X 10 u</span>
+      <span class="price">$ 5.000</span>
+      
+    </div><div class="item" id="p-03a16b85-bda2-4a62-9db8-318ffce70502">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/9010387b-114b-4390-b06c-9787effc5339/products/1791470892300-0fkm66m3tgk.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/9010387b-114b-4390-b06c-9787effc5339/products/1791470892300-0fkm66m3tgk.jpeg" alt="Pepas integrales membrillo/batata X 10 u" loading="lazy" /></a>
+      <span class="name">Pepas integrales membrillo/batata X 10 u</span>
+      <span class="price">$ 5.000</span>
+      <span class="tag">Sin stock</span>
+    </div><div class="item" id="p-23002731-5aa8-49d2-9ffa-20f3b7ba64a0">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/9010387b-114b-4390-b06c-9787effc5339/products/1791471126412-95i4w9uuiw.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/9010387b-114b-4390-b06c-9787effc5339/products/1791471126412-95i4w9uuiw.jpeg" alt="Pan 100% integral X 850 grs" loading="lazy" /></a>
+      <span class="name">Pan 100% integral X 850 grs</span>
+      <span class="price">$ 6.000</span>
+      <span class="tag">Sin stock</span>
+    </div><div class="item" id="p-aeae506f-134c-4511-8569-764517b13580">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/9010387b-114b-4390-b06c-9787effc5339/products/1791471142668-cd6gr87fupq.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/9010387b-114b-4390-b06c-9787effc5339/products/1791471142668-cd6gr87fupq.jpeg" alt="Muffins de banana con chips X 10 u" loading="lazy" /></a>
+      <span class="name">Muffins de banana con chips X 10 u</span>
+      <span class="price">$ 6.000</span>
+      <span class="tag">Sin stock</span>
+    </div><div class="item" id="p-c825fb98-cfa7-40ee-8322-27fa5e7b840e">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/9010387b-114b-4390-b06c-9787effc5339/products/1791471253395-ajhdfqrn5v6.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/9010387b-114b-4390-b06c-9787effc5339/products/1791471253395-ajhdfqrn5v6.jpeg" alt="Budín de fruta a elección" loading="lazy" /></a>
+      <span class="name">Budín de fruta a elección</span>
+      <span class="price">$ 5.500</span>
+      <span class="tag">Sin stock</span>
+    </div></div></div>
 <a class="btn btn-green" href="https://wa.me/3416160094?text=Hola%2C%20te%20escribo%20desde%20tu%20p%C3%A1gina%20de%20Activa%20Local.">Escribir por WhatsApp</a>
 <a class="btn btn-brand" href="activavgg://cliente/negocio/00a0770d-a7f0-4d85-845c-280e90013b58">Ver en la app Activa Local</a>
+<a class="btn btn-outline" href="https://apps.apple.com/ar/app/id6818667181">¿No la tenés? Descargar para iPhone</a>
+<a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.activalocal.app">Descargar para Android</a>
 
 <p class="footer">Powered by <a href="https://github.com/josiasbongiovanni-cmd/activa-local-web">Activa Local</a></p>
 </div>

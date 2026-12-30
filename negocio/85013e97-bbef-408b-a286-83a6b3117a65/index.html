@@ -29,17 +29,25 @@
   .price { font-weight: 600; color: var(--muted); }
   .footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 24px; }
   .footer a { color: var(--brand); font-weight: 600; }
+  .back { display: inline-block; font-size: 14px; font-weight: 600; color: var(--brand); margin-bottom: 12px; }
+  .catalog { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .item { display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; line-height: 1.35; overflow-wrap: anywhere; }
+  .item img, .item .noimg { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; background: var(--line); }
+  .item .noimg { display: flex; align-items: center; justify-content: center; font-size: 40px; }
+  .tag { align-self: flex-start; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--line); color: var(--muted); }
+  .tag.sale { background: #FFE7DA; color: #B84B1A; }
 </style>
 </head>
 <body>
 <div class="wrap">
 
+<a class="back" href="../../">← Activa Local</a>
 <div class="card">
   <div class="header">
     <img class="logo" src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/logos/1790722338266-cy98mrp71fm.png" alt="Luar indumentaria🌙" />
     <div>
       <h1>Luar indumentaria🌙</h1>
-      <div class="cat">Moda y Calzado · Villa Gobernador Gálvez</div>
+      <div class="cat">Moda y Calzado</div>
     </div>
   </div>
   <p class="desc">Luar🌙
@@ -48,9 +56,121 @@
   <div class="meta-row">🕒 Lun a Sáb · 9:00 a 20:00</div>
   <div class="meta-row">📍 Santa rosa 535</div>
 </div>
-<div class="card"><strong>Catálogo</strong><div class="product" id="p-02168b3e-1244-4c15-ac71-dd4fa39d46d3"><span>Ojotas LaCoste</span><span class="price">$ 20.000</span></div><div class="product" id="p-9b7a2390-35f3-46d3-a129-642c8417c3af"><span>Ojotas LaCoste</span><span class="price">$ 20.000</span></div><div class="product" id="p-d98d9196-0341-4470-b2f1-d3b28a7751c2"><span>Zapatillas infantiles</span><span class="price">$ 35.500</span></div><div class="product" id="p-b0320853-4a1c-4aed-ae40-c083dfa1d62e"><span>Zapatillas Adidas nizza animal print</span><span class="price">$ 35.500</span></div><div class="product" id="p-88de039b-849a-40f9-8f2b-fd3b418fa9bf"><span>Ojotas Adidas adilet 22</span><span class="price">$ 22.000</span></div><div class="product" id="p-ca4c731a-8d27-4802-83fb-3886746c09df"><span>Ojotas Adidas adilet</span><span class="price">$ 22.000</span></div><div class="product" id="p-5e10fc48-a3a3-411a-b024-847fdd0ad4a3"><span>Zapatillas Vans U hylane</span><span class="price">$ 36.900</span></div><div class="product" id="p-502bf834-fa15-4206-842e-0dc1dfc8d25b"><span>Zapatillas Vans U hylane</span><span class="price">$ 36.900</span></div><div class="product" id="p-de20f348-27d1-4efc-92ca-1196fbd8ef0f"><span>Zapatillas Vans U hylane</span><span class="price">$ 36.900</span></div><div class="product" id="p-add1a36c-2052-43df-b068-3e8434089d7d"><span>Zapatillas Nike quest</span><span class="price">$ 35.900</span></div><div class="product" id="p-2b1add2d-ce52-4018-83c4-70e37e1d0e44"><span>Zapatillas Nike dunk red</span><span class="price">$ 32.500</span></div><div class="product" id="p-726ab00a-75df-42e1-a3ec-ccc4ca8bfc71"><span>Zapatillas Nike dunk</span><span class="price">$ 32.500</span></div></div>
+<div class="card"><strong>Catálogo</strong><div class="catalog"><div class="item" id="p-02168b3e-1244-4c15-ac71-dd4fa39d46d3">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790720438082-4ij8zhnm4i8.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790720438082-4ij8zhnm4i8.jpeg" alt="Ojotas LaCoste" loading="lazy" /></a>
+      <span class="name">Ojotas LaCoste</span>
+      <span class="price">$ 20.000</span>
+      
+    </div><div class="item" id="p-9b7a2390-35f3-46d3-a129-642c8417c3af">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790720991641-zmmq19qdbq.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790720991641-zmmq19qdbq.jpeg" alt="Ojotas LaCoste" loading="lazy" /></a>
+      <span class="name">Ojotas LaCoste</span>
+      <span class="price">$ 20.000</span>
+      
+    </div><div class="item" id="p-d98d9196-0341-4470-b2f1-d3b28a7751c2">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790721045792-nmx8gdxn11f.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790721045792-nmx8gdxn11f.jpeg" alt="Zapatillas infantiles" loading="lazy" /></a>
+      <span class="name">Zapatillas infantiles</span>
+      <span class="price">$ 35.500</span>
+      
+    </div><div class="item" id="p-b0320853-4a1c-4aed-ae40-c083dfa1d62e">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790721112717-kjqo5nq76t.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790721112717-kjqo5nq76t.jpeg" alt="Zapatillas Adidas nizza animal print" loading="lazy" /></a>
+      <span class="name">Zapatillas Adidas nizza animal print</span>
+      <span class="price">$ 35.500</span>
+      
+    </div><div class="item" id="p-88de039b-849a-40f9-8f2b-fd3b418fa9bf">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790721324012-l2wrbucwg3.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790721324012-l2wrbucwg3.jpeg" alt="Ojotas Adidas adilet 22" loading="lazy" /></a>
+      <span class="name">Ojotas Adidas adilet 22</span>
+      <span class="price">$ 22.000</span>
+      
+    </div><div class="item" id="p-ca4c731a-8d27-4802-83fb-3886746c09df">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790721623072-ae6e71aoyz.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790721623072-ae6e71aoyz.jpeg" alt="Ojotas Adidas adilet" loading="lazy" /></a>
+      <span class="name">Ojotas Adidas adilet</span>
+      <span class="price">$ 22.000</span>
+      
+    </div><div class="item" id="p-5e10fc48-a3a3-411a-b024-847fdd0ad4a3">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790721667078-qe1d4yz86zh.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790721667078-qe1d4yz86zh.jpeg" alt="Zapatillas Vans U hylane" loading="lazy" /></a>
+      <span class="name">Zapatillas Vans U hylane</span>
+      <span class="price">$ 36.900</span>
+      
+    </div><div class="item" id="p-502bf834-fa15-4206-842e-0dc1dfc8d25b">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790721728847-shuk1rw60aq.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790721728847-shuk1rw60aq.jpeg" alt="Zapatillas Vans U hylane" loading="lazy" /></a>
+      <span class="name">Zapatillas Vans U hylane</span>
+      <span class="price">$ 36.900</span>
+      
+    </div><div class="item" id="p-de20f348-27d1-4efc-92ca-1196fbd8ef0f">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790721786257-230xsmv7onw.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790721786257-230xsmv7onw.jpeg" alt="Zapatillas Vans U hylane" loading="lazy" /></a>
+      <span class="name">Zapatillas Vans U hylane</span>
+      <span class="price">$ 36.900</span>
+      
+    </div><div class="item" id="p-add1a36c-2052-43df-b068-3e8434089d7d">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790721850132-6clak8ovw0l.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790721850132-6clak8ovw0l.jpeg" alt="Zapatillas Nike quest" loading="lazy" /></a>
+      <span class="name">Zapatillas Nike quest</span>
+      <span class="price">$ 35.900</span>
+      
+    </div><div class="item" id="p-2b1add2d-ce52-4018-83c4-70e37e1d0e44">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790721903202-lhqxs104apl.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790721903202-lhqxs104apl.jpeg" alt="Zapatillas Nike dunk red" loading="lazy" /></a>
+      <span class="name">Zapatillas Nike dunk red</span>
+      <span class="price">$ 32.500</span>
+      
+    </div><div class="item" id="p-726ab00a-75df-42e1-a3ec-ccc4ca8bfc71">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790722207268-zb1ogfpqtfk.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790722207268-zb1ogfpqtfk.jpeg" alt="Zapatillas Nike dunk" loading="lazy" /></a>
+      <span class="name">Zapatillas Nike dunk</span>
+      <span class="price">$ 32.500</span>
+      
+    </div><div class="item" id="p-85b60078-ad9e-4f7e-ade0-66322e65ede5">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790722261997-p6nnoo6vu5.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790722261997-p6nnoo6vu5.jpeg" alt="Zapatillas Nike dunk" loading="lazy" /></a>
+      <span class="name">Zapatillas Nike dunk</span>
+      <span class="price">$ 32.500</span>
+      
+    </div><div class="item" id="p-da6a26bd-ae66-4d9c-b207-d3e88d99cebd">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790722497629-d1t6cidsqxa.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790722497629-d1t6cidsqxa.jpeg" alt="Bermudas baggy" loading="lazy" /></a>
+      <span class="name">Bermudas baggy</span>
+      <span class="price">$ 25.000</span>
+      
+    </div><div class="item" id="p-740b67c9-842c-450c-97ab-dc4938008096">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790722604153-x5xr7lrger.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790722604153-x5xr7lrger.jpeg" alt="Bermudas cargo" loading="lazy" /></a>
+      <span class="name">Bermudas cargo</span>
+      <span class="price">$ 22.000</span>
+      
+    </div><div class="item" id="p-69b76808-6d63-41b2-9e30-429243a5a355">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790722847923-nfdi3zq25h.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790722847923-nfdi3zq25h.jpeg" alt="Bermudas rigidas" loading="lazy" /></a>
+      <span class="name">Bermudas rigidas</span>
+      <span class="price">$ 25.000</span>
+      
+    </div><div class="item" id="p-322a1132-bf55-40d7-aa2d-88adda25319e">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790722892549-f42j3t5a2vt.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790722892549-f42j3t5a2vt.jpeg" alt="Bermudas rigidas" loading="lazy" /></a>
+      <span class="name">Bermudas rigidas</span>
+      <span class="price">$ 25.000</span>
+      
+    </div><div class="item" id="p-73cfa453-218d-4cb9-ae55-5d9e86607c85">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790722937572-gf32s0cdl7i.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790722937572-gf32s0cdl7i.jpeg" alt="Camisola" loading="lazy" /></a>
+      <span class="name">Camisola</span>
+      <span class="price">$ 16.900</span>
+      
+    </div><div class="item" id="p-6bc91ba4-7c61-4e54-93b8-06bdf21af895">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790723029153-gfqk753yghp.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790723029153-gfqk753yghp.jpeg" alt="Campera de jeans bomber" loading="lazy" /></a>
+      <span class="name">Campera de jeans bomber</span>
+      <span class="price">$ 36.000</span>
+      
+    </div><div class="item" id="p-e698c807-544e-421a-94bf-ed6cd0c74fff">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790723066119-4z4svno504u.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1790723066119-4z4svno504u.jpeg" alt="Campera de jeans bomber" loading="lazy" /></a>
+      <span class="name">Campera de jeans bomber</span>
+      <span class="price">$ 36.000</span>
+      
+    </div><div class="item" id="p-4d6518b9-9f42-493b-8782-84af9f2a7fcf">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1791917157987-h13wj4wglkd.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1791917157987-h13wj4wglkd.jpeg" alt="Zapatillas Nike dunk chocolate" loading="lazy" /></a>
+      <span class="name">Zapatillas Nike dunk chocolate</span>
+      <span class="price">$ 48.000</span>
+      
+    </div><div class="item" id="p-faf89d30-8b7f-4775-aaa1-723756c14ca9">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1791917319433-sm1n8vy30bp.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/5c77d235-87c6-44e6-929a-7ddbdbdd7e2a/products/1791917319433-sm1n8vy30bp.jpeg" alt="Zapatillas Nike dunk negras" loading="lazy" /></a>
+      <span class="name">Zapatillas Nike dunk negras</span>
+      <span class="price">$ 48.000</span>
+      
+    </div></div></div>
 <a class="btn btn-green" href="https://wa.me/3417810887?text=Hola%2C%20te%20escribo%20desde%20tu%20p%C3%A1gina%20de%20Activa%20Local.">Escribir por WhatsApp</a>
 <a class="btn btn-brand" href="activavgg://cliente/negocio/85013e97-bbef-408b-a286-83a6b3117a65">Ver en la app Activa Local</a>
+<a class="btn btn-outline" href="https://apps.apple.com/ar/app/id6818667181">¿No la tenés? Descargar para iPhone</a>
+<a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.activalocal.app">Descargar para Android</a>
 
 <p class="footer">Powered by <a href="https://github.com/josiasbongiovanni-cmd/activa-local-web">Activa Local</a></p>
 </div>

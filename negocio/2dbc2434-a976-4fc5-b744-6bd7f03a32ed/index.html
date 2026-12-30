@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Del Heber · Activa Local</title>
-<meta name="description" content="Del Heber en Villa Gobernador Gálvez — Activa Local" />
+<meta name="description" content="Del Heber en Activa Local" />
 <style>
   :root { --brand: #2E5CFF; --ink: #171A24; --muted: #787D8C; --line: #E9EBF3; --bg: #F4F5FA; --panel: #FFFFFF; --green: #1FAE6E; }
   * { box-sizing: border-box; }
@@ -27,26 +27,41 @@
   .price { font-weight: 600; color: var(--muted); }
   .footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 24px; }
   .footer a { color: var(--brand); font-weight: 600; }
+  .back { display: inline-block; font-size: 14px; font-weight: 600; color: var(--brand); margin-bottom: 12px; }
+  .catalog { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .item { display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; line-height: 1.35; overflow-wrap: anywhere; }
+  .item img, .item .noimg { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; background: var(--line); }
+  .item .noimg { display: flex; align-items: center; justify-content: center; font-size: 40px; }
+  .tag { align-self: flex-start; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--line); color: var(--muted); }
+  .tag.sale { background: #FFE7DA; color: #B84B1A; }
 </style>
 </head>
 <body>
 <div class="wrap">
 
+<a class="back" href="../../">← Activa Local</a>
 <div class="card">
   <div class="header">
     <div class="logo" style="display:flex;align-items:center;justify-content:center;font-size:28px;">🏪</div>
     <div>
       <h1>Del Heber</h1>
-      <div class="cat">Barberia · Villa Gobernador Gálvez</div>
+      <div class="cat">Barberia</div>
     </div>
   </div>
   
   <div class="meta-row">🕒 Lun a Vie de 9 a 18 . Sábados de 9 a 20</div>
   <div class="meta-row">📍 Guido spano 2336</div>
 </div>
-<div class="card"><strong>Catálogo</strong><div class="product" id="p-53dcfd5d-623d-4ada-8238-1a508d3b1882"><span>Corte de pelo</span><span class="price">$ 10</span></div></div>
+<div class="card"><strong>Catálogo</strong><div class="catalog"><div class="item" id="p-53dcfd5d-623d-4ada-8238-1a508d3b1882">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/465f4757-9649-46c0-a9a9-193381228a56/products/1790797954936-y23td4nwxd.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/465f4757-9649-46c0-a9a9-193381228a56/products/1790797954936-y23td4nwxd.jpeg" alt="Corte de pelo" loading="lazy" /></a>
+      <span class="name">Corte de pelo</span>
+      <span class="price">$ 10</span>
+      
+    </div></div></div>
 <a class="btn btn-green" href="https://wa.me/3415488529?text=Hola%2C%20te%20escribo%20desde%20tu%20p%C3%A1gina%20de%20Activa%20Local.">Escribir por WhatsApp</a>
 <a class="btn btn-brand" href="activavgg://cliente/negocio/2dbc2434-a976-4fc5-b744-6bd7f03a32ed">Ver en la app Activa Local</a>
+<a class="btn btn-outline" href="https://apps.apple.com/ar/app/id6818667181">¿No la tenés? Descargar para iPhone</a>
+<a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.activalocal.app">Descargar para Android</a>
 
 <p class="footer">Powered by <a href="https://github.com/josiasbongiovanni-cmd/activa-local-web">Activa Local</a></p>
 </div>

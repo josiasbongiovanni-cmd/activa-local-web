@@ -41,17 +41,25 @@ La Esquina del Sabor — dulzura casera para cada ocasión. 🏡✨" />
   .price { font-weight: 600; color: var(--muted); }
   .footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 24px; }
   .footer a { color: var(--brand); font-weight: 600; }
+  .back { display: inline-block; font-size: 14px; font-weight: 600; color: var(--brand); margin-bottom: 12px; }
+  .catalog { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .item { display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; line-height: 1.35; overflow-wrap: anywhere; }
+  .item img, .item .noimg { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; background: var(--line); }
+  .item .noimg { display: flex; align-items: center; justify-content: center; font-size: 40px; }
+  .tag { align-self: flex-start; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--line); color: var(--muted); }
+  .tag.sale { background: #FFE7DA; color: #B84B1A; }
 </style>
 </head>
 <body>
 <div class="wrap">
 
+<a class="back" href="../../">← Activa Local</a>
 <div class="card">
   <div class="header">
     <img class="logo" src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/f0115e48-691c-48f0-bd6f-e2fe1bf37bca/logos/1790709712085-gp616316yv.jpeg" alt="La Esquina del Sabor" />
     <div>
       <h1>La Esquina del Sabor</h1>
-      <div class="cat">Gastronomía y Delivery · Villa Gobernador Gálvez</div>
+      <div class="cat">Gastronomía y Delivery</div>
     </div>
   </div>
   <p class="desc">🍰 La Esquina del Sabor 🍰
@@ -72,9 +80,41 @@ La Esquina del Sabor — dulzura casera para cada ocasión. 🏡✨</p>
   <div class="meta-row">🕒 Lun a Sáb · 9:00 a 20:00</div>
   <div class="meta-row">📍 Pasaje juana azurduy 853</div>
 </div>
-<div class="card"><strong>Catálogo</strong><div class="product" id="p-343beef8-fdb7-4f6c-a477-8f38e13c9b7b"><span>Alfajores de maicena grandes</span><span class="price">$ 2.000</span></div><div class="product" id="p-3ce5b1f1-d435-4d79-b919-5740485a81d9"><span>Bandeja de 15 alfajores medianos</span><span class="price">$ 6.500</span></div><div class="product" id="p-9842b7ee-2392-407c-8039-403de9e739b1"><span>Mini de maicena y conitos 16 unidades</span><span class="price">$ 3.500</span></div><div class="product" id="p-40ea08e1-ecf7-415c-9fa8-a585e43403bf"><span>Alfajor sublime</span><span class="price">$ 1.500</span></div><div class="product" id="p-bb4c6d43-755b-4d76-87f5-58e14d550727"><span>Espumita de naranja o limón</span><span class="price">$ 6.000</span></div><div class="product" id="p-0854e169-a897-43fb-a959-807772e0b2ab"><span>Budín integral clásico</span><span class="price">$ 6.000</span></div></div>
+<div class="card"><strong>Catálogo</strong><div class="catalog"><div class="item" id="p-343beef8-fdb7-4f6c-a477-8f38e13c9b7b">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/f0115e48-691c-48f0-bd6f-e2fe1bf37bca/products/1790693395549-pddrpcmtt7a.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/f0115e48-691c-48f0-bd6f-e2fe1bf37bca/products/1790693395549-pddrpcmtt7a.jpeg" alt="Alfajores de maicena grandes" loading="lazy" /></a>
+      <span class="name">Alfajores de maicena grandes</span>
+      <span class="price">$ 2.000</span>
+      
+    </div><div class="item" id="p-3ce5b1f1-d435-4d79-b919-5740485a81d9">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/f0115e48-691c-48f0-bd6f-e2fe1bf37bca/products/1790693498662-rwyw68gw369.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/f0115e48-691c-48f0-bd6f-e2fe1bf37bca/products/1790693498662-rwyw68gw369.jpeg" alt="Bandeja de 15 alfajores medianos" loading="lazy" /></a>
+      <span class="name">Bandeja de 15 alfajores medianos</span>
+      <span class="price">$ 6.500</span>
+      
+    </div><div class="item" id="p-9842b7ee-2392-407c-8039-403de9e739b1">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/f0115e48-691c-48f0-bd6f-e2fe1bf37bca/products/1790693539037-b51dg7imd1j.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/f0115e48-691c-48f0-bd6f-e2fe1bf37bca/products/1790693539037-b51dg7imd1j.jpeg" alt="Mini de maicena y conitos 16 unidades" loading="lazy" /></a>
+      <span class="name">Mini de maicena y conitos 16 unidades</span>
+      <span class="price">$ 3.500</span>
+      
+    </div><div class="item" id="p-40ea08e1-ecf7-415c-9fa8-a585e43403bf">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/f0115e48-691c-48f0-bd6f-e2fe1bf37bca/products/1790693603307-34pr8oc3y3v.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/f0115e48-691c-48f0-bd6f-e2fe1bf37bca/products/1790693603307-34pr8oc3y3v.jpeg" alt="Alfajor sublime" loading="lazy" /></a>
+      <span class="name">Alfajor sublime</span>
+      <span class="price">$ 1.500</span>
+      
+    </div><div class="item" id="p-bb4c6d43-755b-4d76-87f5-58e14d550727">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/f0115e48-691c-48f0-bd6f-e2fe1bf37bca/products/1790693635425-up6af6bupys.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/f0115e48-691c-48f0-bd6f-e2fe1bf37bca/products/1790693635425-up6af6bupys.jpeg" alt="Espumita de naranja o limón" loading="lazy" /></a>
+      <span class="name">Espumita de naranja o limón</span>
+      <span class="price">$ 6.000</span>
+      
+    </div><div class="item" id="p-0854e169-a897-43fb-a959-807772e0b2ab">
+      <a href="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/f0115e48-691c-48f0-bd6f-e2fe1bf37bca/products/1790693678644-io9t6vavqm.jpeg"><img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/f0115e48-691c-48f0-bd6f-e2fe1bf37bca/products/1790693678644-io9t6vavqm.jpeg" alt="Budín integral clásico" loading="lazy" /></a>
+      <span class="name">Budín integral clásico</span>
+      <span class="price">$ 6.000</span>
+      
+    </div></div></div>
 <a class="btn btn-green" href="https://wa.me/5493413858027?text=Hola%2C%20te%20escribo%20desde%20tu%20p%C3%A1gina%20de%20Activa%20Local.">Escribir por WhatsApp</a>
 <a class="btn btn-brand" href="activavgg://cliente/negocio/bc2e3abd-4518-4211-8465-e1aff1550a2d">Ver en la app Activa Local</a>
+<a class="btn btn-outline" href="https://apps.apple.com/ar/app/id6818667181">¿No la tenés? Descargar para iPhone</a>
+<a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.activalocal.app">Descargar para Android</a>
 
 <p class="footer">Powered by <a href="https://github.com/josiasbongiovanni-cmd/activa-local-web">Activa Local</a></p>
 </div>
