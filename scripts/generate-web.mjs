@@ -164,7 +164,8 @@ function qrCodes() {
   </div>`;
 }
 
-function indexPage(businesses) {
+function indexPage(allBusinesses) {
+  const businesses = allBusinesses.filter((b) => b.logo_url);
   const waHelp = (text) => esc(waLink('5493417381220', text));
   const cats = [...new Set(businesses.map((b) => b.cat).filter(Boolean))].sort((a, b) => a.localeCompare(b));
   const cards = [...businesses]
@@ -215,7 +216,7 @@ function indexPage(businesses) {
   header .wrap { display: grid; grid-template-columns: 1.25fr .75fr; gap: 32px; align-items: end; }
   header .txt { padding: 64px 0; align-self: center; }
   .city { display: inline-block; background: #fff; color: var(--navy); font-weight: 800; font-size: 13px; padding: 6px 14px; border-radius: 999px; }
-  h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.05; margin: 18px 0 14px; letter-spacing: -.02em; text-wrap: balance; }
+  h1 { font-size: clamp(32px, 4.6vw, 50px); line-height: 1.05; margin: 18px 0 14px; letter-spacing: -.02em; text-wrap: balance; }
   h1 span { color: var(--sun); }
   header p { font-size: 18px; max-width: 30em; margin: 0 0 26px; }
   .phone { width: min(300px, 100%); justify-self: center; border: 10px solid #101018; border-bottom: 0; border-radius: 44px 44px 0 0; overflow: hidden; margin-top: 40px; max-height: 520px; box-shadow: 0 30px 60px rgba(0,0,40,.35); }
@@ -249,6 +250,15 @@ function indexPage(businesses) {
   .plans { margin-top: 28px; }
   .plans .big { font-size: 40px; font-weight: 800; color: var(--sun); margin: 4px 0 10px; line-height: 1.1; } .plans .big small { font-size: 15px; color: #C3C7DA; font-weight: 600; }
   .dark .price { border-color: #2A3160; }
+  .paths { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 4px; }
+  .path { display: flex; flex-direction: column; min-width: 230px; padding: 14px 22px; border-radius: 14px; text-decoration: none; transition: transform .15s ease; }
+  .path:hover { transform: translateY(-2px); }
+  .path b { font-size: 20px; } .path small { font-size: 13px; }
+  .path.buy { background: #fff; color: var(--navy); }
+  .path.sell { background: var(--sun); color: var(--navy); }
+  .nofee { font-size: clamp(30px, 4.4vw, 46px); font-weight: 800; line-height: 1.1; margin: 6px 0 16px; letter-spacing: -.01em; }
+  .nofee span { color: var(--sun); }
+  .plans .perday { font-weight: 700; color: #fff; margin-top: 0; }
   .dark { background: var(--navy); color: #fff; }
   .dark .lead, .dark .steps span { color: #C3C7DA; }
   .dark .box { background: #151B3D; border-color: #2A3160; }
@@ -291,20 +301,25 @@ function indexPage(businesses) {
 <header><div class="wrap">
   <div class="txt">
     <span class="city">Podés elegir tu ciudad</span>
-    <h1>La App de <span>tu ciudad</span></h1>
-    <p>Los comercios, las ofertas y los pedidos, en un solo lugar. Gratis para descargar.</p>
+    <h1>Comprá a los comercios de <span>tu ciudad</span>, sin salir de casa</h1>
+    <p>Mirá productos y precios, y pedí con envío o retiro. La app es gratis.</p>
+    <div class="paths">
+      <a class="path buy" href="#vecinos"><b>Quiero comprar</b><small>Mirá lo que podés pedir</small></a>
+      <a class="path sell" href="#comercios"><b>Quiero vender</b><small>Sin comisión por venta</small></a>
+    </div>
+    <p class="scan">Descargá la app:</p>
     ${storeButtons()}
     <p class="scan">O escaneá el código con la cámara del celular:</p>
     ${qrCodes()}
   </div>
-  <div class="phone"><img src="assets/inicio.jpg" alt="Pantalla de inicio de Activa Local" width="600" /></div>
+  <div class="phone"><img src="assets/principal.jpg" alt="Pantalla de inicio de Activa Local" width="600" /></div>
 </div></header>
 
 <section id="vecinos"><div class="wrap">
   <h2>Todo lo que podés hacer</h2>
   <p class="lead">Buscá, compará y pedí sin salir a dar vueltas.</p>
   <div class="features">
-    ${feature('inicio', 'Ofertas del día', 'Enterate de las promos de los comercios.')}
+    ${feature('principal', 'Ofertas del día', 'Enterate de las promos de los comercios.')}
     ${feature('moda', 'Catálogo con precios', 'Productos con fotos y precios, para elegir desde tu casa.')}
     ${feature('familias', 'Buscá productos', 'Cada comercio ordena su catálogo y tenés buscador.')}
     ${feature('catalogo', 'Contacto directo', 'Horarios, WhatsApp y cómo llegar a cada negocio.')}
@@ -335,6 +350,7 @@ function indexPage(businesses) {
 <section class="dark" id="comercios"><div class="wrap two">
   <div>
     <h2>¿Tenés un negocio?</h2>
+    <p class="nofee">Vendé <span>sin comisión</span> por venta</p>
     <p class="lead">Sumalo desde el celular en 10 minutos. Los primeros 30 días son gratis y no hace falta cargar un medio de pago.</p>
     ${steps([
       ['Descargá la app y creá tu cuenta', 'Con tu correo.'],
@@ -350,6 +366,7 @@ function indexPage(businesses) {
       <li>Catálogo con fotos y precios, ordenado por familias</li>
       <li>Ofertas del día para mostrar tus promos</li>
       <li>Pedidos con chat dentro de la app</li>
+      <li><strong>Activa no cobra comisión por tus ventas</strong></li>
       <li>Cobrás como quieras, directo a tu cuenta</li>
       <li>Tu propia página web y código QR para compartir</li>
       <li>Cadetes de la ciudad para tus envíos</li>
@@ -360,6 +377,7 @@ function indexPage(businesses) {
   <div class="box">
     <h3>Plan mensual</h3>
     <p class="big">$20.000 <small>por mes</small></p>
+    <p class="perday">Menos de $700 por día, y sin comisión por venta.</p>
     <p>Los primeros 30 días son gratis. No hay débito automático: si no pagás el mes, no se renueva y tus datos quedan guardados.</p>
     <p>En Android se paga con Mercado Pago desde la app. En iPhone, se coordina por WhatsApp.</p>
   </div>
@@ -381,7 +399,7 @@ function indexPage(businesses) {
 
 <section id="negocios" style="padding-top:0"><div class="wrap">
   <h2>Negocios en Activa Local</h2>
-  <p class="lead">Ya son ${businesses.length}. Tocá uno para ver su página.</p>
+  <p class="lead">Tocá uno para ver su página y sus productos.</p>
   <input id="q" type="search" placeholder="Buscar negocio o rubro" aria-label="Buscar negocio o rubro" autocomplete="off" />
   <div class="filters"><button class="chip on" data-cat="">Todos</button>${cats.map((c) => `<button class="chip" data-cat="${esc(c)}">${esc(c)}</button>`).join('')}</div>
   <div class="grid">${cards}</div>
@@ -392,6 +410,7 @@ function indexPage(businesses) {
   <h2>Preguntas frecuentes</h2>
   ${faq('¿Cuánto cuesta la app?', 'Descargarla y usarla como vecino es gratis. Pagás solo lo que comprás y el envío si lo pedís.')}
   ${faq('¿Cuánto cuesta para un comercio?', 'Los primeros 30 días son gratis y después el plan sale $20.000 por mes.')}
+  ${faq('¿Cobran comisión por las ventas?', 'No. Activa no cobra comisión por tus ventas.')}
   ${faq('¿Qué es un Boost?', 'Es un crédito para publicar un producto como oferta del día, en la pantalla principal, durante 24 horas. Sale $1.500, o menos comprando de a 5 o de a 10.')}
   ${faq('¿Dónde funciona?', 'En la app podés elegir tu ciudad y ver sus comercios.')}
   ${faq('¿Cómo sé que el cadete es el correcto?', 'Cada pedido con envío tiene un número y un código de retiro.')}

@@ -34,7 +34,7 @@
   header .wrap { display: grid; grid-template-columns: 1.25fr .75fr; gap: 32px; align-items: end; }
   header .txt { padding: 64px 0; align-self: center; }
   .city { display: inline-block; background: #fff; color: var(--navy); font-weight: 800; font-size: 13px; padding: 6px 14px; border-radius: 999px; }
-  h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.05; margin: 18px 0 14px; letter-spacing: -.02em; text-wrap: balance; }
+  h1 { font-size: clamp(32px, 4.6vw, 50px); line-height: 1.05; margin: 18px 0 14px; letter-spacing: -.02em; text-wrap: balance; }
   h1 span { color: var(--sun); }
   header p { font-size: 18px; max-width: 30em; margin: 0 0 26px; }
   .phone { width: min(300px, 100%); justify-self: center; border: 10px solid #101018; border-bottom: 0; border-radius: 44px 44px 0 0; overflow: hidden; margin-top: 40px; max-height: 520px; box-shadow: 0 30px 60px rgba(0,0,40,.35); }
@@ -68,6 +68,15 @@
   .plans { margin-top: 28px; }
   .plans .big { font-size: 40px; font-weight: 800; color: var(--sun); margin: 4px 0 10px; line-height: 1.1; } .plans .big small { font-size: 15px; color: #C3C7DA; font-weight: 600; }
   .dark .price { border-color: #2A3160; }
+  .paths { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 4px; }
+  .path { display: flex; flex-direction: column; min-width: 230px; padding: 14px 22px; border-radius: 14px; text-decoration: none; transition: transform .15s ease; }
+  .path:hover { transform: translateY(-2px); }
+  .path b { font-size: 20px; } .path small { font-size: 13px; }
+  .path.buy { background: #fff; color: var(--navy); }
+  .path.sell { background: var(--sun); color: var(--navy); }
+  .nofee { font-size: clamp(30px, 4.4vw, 46px); font-weight: 800; line-height: 1.1; margin: 6px 0 16px; letter-spacing: -.01em; }
+  .nofee span { color: var(--sun); }
+  .plans .perday { font-weight: 700; color: #fff; margin-top: 0; }
   .dark { background: var(--navy); color: #fff; }
   .dark .lead, .dark .steps span { color: #C3C7DA; }
   .dark .box { background: #151B3D; border-color: #2A3160; }
@@ -110,8 +119,13 @@
 <header><div class="wrap">
   <div class="txt">
     <span class="city">Podés elegir tu ciudad</span>
-    <h1>La App de <span>tu ciudad</span></h1>
-    <p>Los comercios, las ofertas y los pedidos, en un solo lugar. Gratis para descargar.</p>
+    <h1>Comprá a los comercios de <span>tu ciudad</span>, sin salir de casa</h1>
+    <p>Mirá productos y precios, y pedí con envío o retiro. La app es gratis.</p>
+    <div class="paths">
+      <a class="path buy" href="#vecinos"><b>Quiero comprar</b><small>Mirá lo que podés pedir</small></a>
+      <a class="path sell" href="#comercios"><b>Quiero vender</b><small>Sin comisión por venta</small></a>
+    </div>
+    <p class="scan">Descargá la app:</p>
     <div class="stores">
     <a class="store ios" href="https://apps.apple.com/ar/app/id6818667181"><small>Para iPhone</small><b>Descargar en App Store</b></a>
     <a class="store android" href="https://play.google.com/store/apps/details?id=com.activalocal.app"><small>Para Android</small><b>Descargar en Google Play</b></a>
@@ -122,14 +136,14 @@
     <figure><img src="assets/qr-android.png" alt="Código QR para descargar en Android" /><figcaption>Android</figcaption></figure>
   </div>
   </div>
-  <div class="phone"><img src="assets/inicio.jpg" alt="Pantalla de inicio de Activa Local" width="600" /></div>
+  <div class="phone"><img src="assets/principal.jpg" alt="Pantalla de inicio de Activa Local" width="600" /></div>
 </div></header>
 
 <section id="vecinos"><div class="wrap">
   <h2>Todo lo que podés hacer</h2>
   <p class="lead">Buscá, compará y pedí sin salir a dar vueltas.</p>
   <div class="features">
-    <article class="feature"><img src="assets/inicio.jpg" alt="Pantalla de la app: Ofertas del día" loading="lazy" width="600" /><h3>Ofertas del día</h3><p>Enterate de las promos de los comercios.</p></article>
+    <article class="feature"><img src="assets/principal.jpg" alt="Pantalla de la app: Ofertas del día" loading="lazy" width="600" /><h3>Ofertas del día</h3><p>Enterate de las promos de los comercios.</p></article>
     <article class="feature"><img src="assets/moda.jpg" alt="Pantalla de la app: Catálogo con precios" loading="lazy" width="600" /><h3>Catálogo con precios</h3><p>Productos con fotos y precios, para elegir desde tu casa.</p></article>
     <article class="feature"><img src="assets/familias.jpg" alt="Pantalla de la app: Buscá productos" loading="lazy" width="600" /><h3>Buscá productos</h3><p>Cada comercio ordena su catálogo y tenés buscador.</p></article>
     <article class="feature"><img src="assets/catalogo.jpg" alt="Pantalla de la app: Contacto directo" loading="lazy" width="600" /><h3>Contacto directo</h3><p>Horarios, WhatsApp y cómo llegar a cada negocio.</p></article>
@@ -155,6 +169,7 @@
 <section class="dark" id="comercios"><div class="wrap two">
   <div>
     <h2>¿Tenés un negocio?</h2>
+    <p class="nofee">Vendé <span>sin comisión</span> por venta</p>
     <p class="lead">Sumalo desde el celular en 10 minutos. Los primeros 30 días son gratis y no hace falta cargar un medio de pago.</p>
     <ol class="steps"><li><strong>Descargá la app y creá tu cuenta</strong><span>Con tu correo.</span></li><li><strong>Tocá «Tengo un negocio»</strong><span>Y después «Registrar mi negocio».</span></li><li><strong>Completá los datos</strong><span>Nombre, rubro, horario y WhatsApp.</span></li><li><strong>Enviá la solicitud</strong><span>Tu negocio aparece apenas la enviás.</span></li></ol>
     <a class="btn" href="https://wa.me/5493417381220?text=Hola%2C%20quiero%20sumar%20mi%20negocio%20a%20Activa%20Local.">Consultar por WhatsApp</a>
@@ -165,6 +180,7 @@
       <li>Catálogo con fotos y precios, ordenado por familias</li>
       <li>Ofertas del día para mostrar tus promos</li>
       <li>Pedidos con chat dentro de la app</li>
+      <li><strong>Activa no cobra comisión por tus ventas</strong></li>
       <li>Cobrás como quieras, directo a tu cuenta</li>
       <li>Tu propia página web y código QR para compartir</li>
       <li>Cadetes de la ciudad para tus envíos</li>
@@ -175,6 +191,7 @@
   <div class="box">
     <h3>Plan mensual</h3>
     <p class="big">$20.000 <small>por mes</small></p>
+    <p class="perday">Menos de $700 por día, y sin comisión por venta.</p>
     <p>Los primeros 30 días son gratis. No hay débito automático: si no pagás el mes, no se renueva y tus datos quedan guardados.</p>
     <p>En Android se paga con Mercado Pago desde la app. En iPhone, se coordina por WhatsApp.</p>
   </div>
@@ -196,9 +213,9 @@
 
 <section id="negocios" style="padding-top:0"><div class="wrap">
   <h2>Negocios en Activa Local</h2>
-  <p class="lead">Ya son 42. Tocá uno para ver su página.</p>
+  <p class="lead">Tocá uno para ver su página y sus productos.</p>
   <input id="q" type="search" placeholder="Buscar negocio o rubro" aria-label="Buscar negocio o rubro" autocomplete="off" />
-  <div class="filters"><button class="chip on" data-cat="">Todos</button><button class="chip" data-cat="Barberia">Barberia</button><button class="chip" data-cat="Bazar, artículos de limpieza">Bazar, artículos de limpieza</button><button class="chip" data-cat="Bebés y Niños">Bebés y Niños</button><button class="chip" data-cat="Dietética">Dietética</button><button class="chip" data-cat="Gastronomía y Delivery">Gastronomía y Delivery</button><button class="chip" data-cat="Hogar, Muebles y Bazaar">Hogar, Muebles y Bazaar</button><button class="chip" data-cat="Lavadero de Autos en general">Lavadero de Autos en general</button><button class="chip" data-cat="Lencería">Lencería</button><button class="chip" data-cat="Mascotas">Mascotas</button><button class="chip" data-cat="Moda y Calzado">Moda y Calzado</button><button class="chip" data-cat="Papelería creativa">Papelería creativa</button><button class="chip" data-cat="Papeleria para negocios, eventos, y escolar.">Papeleria para negocios, eventos, y escolar.</button><button class="chip" data-cat="Papelería y Encuadernación">Papelería y Encuadernación</button><button class="chip" data-cat="Repuestos para motos">Repuestos para motos</button><button class="chip" data-cat="Salud, Belleza y Cuidado Personal">Salud, Belleza y Cuidado Personal</button><button class="chip" data-cat="Servicios y Profesionales">Servicios y Profesionales</button><button class="chip" data-cat="Supermercado y Almacén">Supermercado y Almacén</button><button class="chip" data-cat="Tecnología y Electrónica">Tecnología y Electrónica</button><button class="chip" data-cat="Venta de ropa femenina y sublimación">Venta de ropa femenina y sublimación</button><button class="chip" data-cat="Venta de todo tipo de elementos materos">Venta de todo tipo de elementos materos</button></div>
+  <div class="filters"><button class="chip on" data-cat="">Todos</button><button class="chip" data-cat="Bazar, artículos de limpieza">Bazar, artículos de limpieza</button><button class="chip" data-cat="Bebés y Niños">Bebés y Niños</button><button class="chip" data-cat="Dietética">Dietética</button><button class="chip" data-cat="Gastronomía y Delivery">Gastronomía y Delivery</button><button class="chip" data-cat="Hogar, Muebles y Bazaar">Hogar, Muebles y Bazaar</button><button class="chip" data-cat="Lavadero de Autos en general">Lavadero de Autos en general</button><button class="chip" data-cat="Moda y Calzado">Moda y Calzado</button><button class="chip" data-cat="Papelería creativa">Papelería creativa</button><button class="chip" data-cat="Papeleria para negocios, eventos, y escolar.">Papeleria para negocios, eventos, y escolar.</button><button class="chip" data-cat="Papelería y Encuadernación">Papelería y Encuadernación</button><button class="chip" data-cat="Repuestos para motos">Repuestos para motos</button><button class="chip" data-cat="Salud, Belleza y Cuidado Personal">Salud, Belleza y Cuidado Personal</button><button class="chip" data-cat="Servicios y Profesionales">Servicios y Profesionales</button><button class="chip" data-cat="Tecnología y Electrónica">Tecnología y Electrónica</button><button class="chip" data-cat="Venta de ropa femenina y sublimación">Venta de ropa femenina y sublimación</button><button class="chip" data-cat="Venta de todo tipo de elementos materos">Venta de todo tipo de elementos materos</button></div>
   <div class="grid"><a class="biz" href="negocio/e36c48cb-dbd6-410b-a993-fa8fb99f5a96/" data-cat="Venta de todo tipo de elementos materos" data-text="A puro mate.ma Venta de todo tipo de elementos materos 🧉 Todo para tu ritual matero | Mates • Termos • Yerbas • Bombillas • Canastos y más 🤎 Calidad, variedad y mucho amor por el mate🧉✨️📩
 🛍️ DESCUENTOS EN TODAS TUS COMPRAS
 ✨ En cualquiera de nuestros productos para tu ritual matero.
@@ -373,48 +390,6 @@ Devolvemos la transparencia, el brillo y la máxima potencia de iluminación a l
 📍 Servicio rápido y garantizado. ¡Cotiza tu auto hoy!">
       <img src="https://wydayvywmqulnofvjcmr.supabase.co/storage/v1/object/public/media/6107c75a-31ad-447b-81c4-b068987db131/logos/1790727382849-crba57gvl.jpeg" alt="" loading="lazy" />
       <span><strong>Visión Drive</strong><em>Servicios y Profesionales</em></span>
-    </a><a class="biz" href="negocio/2dbc2434-a976-4fc5-b744-6bd7f03a32ed/" data-cat="Barberia" data-text="Del Heber Barberia ">
-      <span class="emoji">🏪</span>
-      <span><strong>Del Heber</strong><em>Barberia</em></span>
-    </a><a class="biz" href="negocio/1da1bd02-842e-4269-949d-bee25bc71aa9/" data-cat="Salud, Belleza y Cuidado Personal" data-text="Divina Fragancia Salud, Belleza y Cuidado Personal ">
-      <span class="emoji">🏪</span>
-      <span><strong>Divina Fragancia</strong><em>Salud, Belleza y Cuidado Personal</em></span>
-    </a><a class="biz" href="negocio/9ae04eb3-1996-4500-ae44-b81d90db7023/" data-cat="Servicios y Profesionales" data-text="DR servicios integrales Servicios y Profesionales ">
-      <span class="emoji">🏪</span>
-      <span><strong>DR servicios integrales</strong><em>Servicios y Profesionales</em></span>
-    </a><a class="biz" href="negocio/efd2919e-19a9-4c8e-b899-fdc13479be68/" data-cat="Gastronomía y Delivery" data-text="El gigante Verdulería y Pollería Gastronomía y Delivery ">
-      <span class="emoji">🏪</span>
-      <span><strong>El gigante Verdulería y Pollería</strong><em>Gastronomía y Delivery</em></span>
-    </a><a class="biz" href="negocio/dd1966ef-98d3-4df9-bc79-91af2d5b2439/" data-cat="Moda y Calzado" data-text="Indumentaria ryi Moda y Calzado ">
-      <span class="emoji">🏪</span>
-      <span><strong>Indumentaria ryi</strong><em>Moda y Calzado</em></span>
-    </a><a class="biz" href="negocio/c14ca0c6-b69f-4ab7-a66f-f4b42093702b/" data-cat="Mascotas" data-text="Jp Mascotas ">
-      <span class="emoji">🏪</span>
-      <span><strong>Jp</strong><em>Mascotas</em></span>
-    </a><a class="biz" href="negocio/5ce1c226-41c7-4827-a852-78486e29dc24/" data-cat="Moda y Calzado" data-text="Kairos — Estampados y sublimación Moda y Calzado ">
-      <span class="emoji">🏪</span>
-      <span><strong>Kairos — Estampados y sublimación</strong><em>Moda y Calzado</em></span>
-    </a><a class="biz" href="negocio/fd9413f1-7c7b-4444-b2a9-3508bd8ae13e/" data-cat="Lencería" data-text="Lenceria A.C.A Lencería ">
-      <span class="emoji">🏪</span>
-      <span><strong>Lenceria A.C.A</strong><em>Lencería</em></span>
-    </a><a class="biz" href="negocio/a315115d-25bd-41ef-b311-0b8e119c9ce9/" data-cat="Moda y Calzado" data-text="Mi estilo Moda y Calzado ">
-      <span class="emoji">🏪</span>
-      <span><strong>Mi estilo</strong><em>Moda y Calzado</em></span>
-    </a><a class="biz" href="negocio/c526ece4-d1c0-4002-afb8-fd1dfe6b688a/" data-cat="Supermercado y Almacén" data-text="Minimarket Salem Supermercado y Almacén ">
-      <span class="emoji">🏪</span>
-      <span><strong>Minimarket Salem</strong><em>Supermercado y Almacén</em></span>
-    </a><a class="biz" href="negocio/467c6f31-9fd0-4a82-8c4e-ad366fcfb250/" data-cat="Salud, Belleza y Cuidado Personal" data-text="No existe la mujer fea. Sino mal arreglada Salud, Belleza y Cuidado Personal ">
-      <span class="emoji">🏪</span>
-      <span><strong>No existe la mujer fea. Sino mal arreglada</strong><em>Salud, Belleza y Cuidado Personal</em></span>
-    </a><a class="biz" href="negocio/815f69aa-d376-4333-8011-ec2c42fd7629/" data-cat="Gastronomía y Delivery" data-text="Que delicias EyE Gastronomía y Delivery ">
-      <span class="emoji">🏪</span>
-      <span><strong>Que delicias EyE</strong><em>Gastronomía y Delivery</em></span>
-    </a><a class="biz" href="negocio/22d2b1d6-77ee-40e3-a8ae-89472a9baae2/" data-cat="Gastronomía y Delivery" data-text="Todo casero Gastronomía y Delivery ">
-      <span class="emoji">🏪</span>
-      <span><strong>Todo casero</strong><em>Gastronomía y Delivery</em></span>
-    </a><a class="biz" href="negocio/1a03fee8-8462-41a9-b3af-b3da5415145f/" data-cat="Supermercado y Almacén" data-text="Verdulería los nietos Supermercado y Almacén ">
-      <span class="emoji">🏪</span>
-      <span><strong>Verdulería los nietos</strong><em>Supermercado y Almacén</em></span>
     </a></div>
   <p id="empty" class="lead hidden">No encontramos negocios con esa búsqueda.</p>
 </div></section>
@@ -423,6 +398,7 @@ Devolvemos la transparencia, el brillo y la máxima potencia de iluminación a l
   <h2>Preguntas frecuentes</h2>
   <details><summary>¿Cuánto cuesta la app?</summary><p>Descargarla y usarla como vecino es gratis. Pagás solo lo que comprás y el envío si lo pedís.</p></details>
   <details><summary>¿Cuánto cuesta para un comercio?</summary><p>Los primeros 30 días son gratis y después el plan sale $20.000 por mes.</p></details>
+  <details><summary>¿Cobran comisión por las ventas?</summary><p>No. Activa no cobra comisión por tus ventas.</p></details>
   <details><summary>¿Qué es un Boost?</summary><p>Es un crédito para publicar un producto como oferta del día, en la pantalla principal, durante 24 horas. Sale $1.500, o menos comprando de a 5 o de a 10.</p></details>
   <details><summary>¿Dónde funciona?</summary><p>En la app podés elegir tu ciudad y ver sus comercios.</p></details>
   <details><summary>¿Cómo sé que el cadete es el correcto?</summary><p>Cada pedido con envío tiene un número y un código de retiro.</p></details>
