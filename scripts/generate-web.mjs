@@ -98,7 +98,7 @@ function page({ title, description, bodyHtml }) {
 <body>
 <div class="wrap">
 ${bodyHtml}
-<p class="footer">Powered by <a href="https://github.com/josiasbongiovanni-cmd/activa-local-web">Activa Local</a></p>
+<p class="footer">Powered by <a href="${WEB_URL}">Activa Local</a></p>
 </div>
 </body>
 </html>`;
@@ -146,7 +146,7 @@ ${whatsapp}
 
 // ---- Página principal (index.html) ---------------------------------------------------------------
 // Se regenera cada hora junto con las páginas de negocios. Las imágenes están en /assets del repo de la web.
-const WEB_URL = 'https://josiasbongiovanni-cmd.github.io/activa-local-web/';
+const WEB_URL = 'https://activalocal.github.io/';
 const IOS_URL = 'https://apps.apple.com/ar/app/id6818667181';
 const ANDROID_URL = 'https://play.google.com/store/apps/details?id=com.activalocal.app';
 
@@ -193,6 +193,7 @@ function indexPage(businesses) {
 <meta property="og:description" content="${description}" />
 <meta property="og:url" content="${WEB_URL}" />
 <meta property="og:image" content="${WEB_URL}assets/compartir.jpg" />
+<link rel="canonical" href="${WEB_URL}" />
 <link rel="icon" href="assets/icon.png" />
 <link rel="apple-touch-icon" href="assets/icon.png" />
 <style>
